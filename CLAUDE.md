@@ -63,9 +63,13 @@ Wikisource pages downloaded, 20 hand-checked pairs in `data/pairs/pairs.jsonl` (
 each from Shelley, Coleridge, Whitman and James). A prior-art check found no existing
 benchmark of this kind (`docs/prior-art.md`).
 
-Next is milestone 2 in `docs/spec.md`. Before starting it, settle the spec changes
-proposed in `docs/milestone-1-report.md` with the owner: how to treat authorial spelling,
-how passages may merge or split blocks, and what to do about the two sources whose
-edition is unstated (Gutenberg #1322 and #177).
+The spec was revised on 2026-11-14 with the ten changes from that report: baselines
+per author, a spelling-levelled text variant, passages that merge or split blocks,
+an `edition_stated` flag, random sampling with a cap per author, fame by rule, and a
+transcription check.
+
+Next is milestone 2 in `docs/spec.md`. Still open: the four suggestions at the end of
+`docs/prior-art.md`, and finding sources that state their edition to replace Gutenberg
+#1322 and #177.
 
 Run scripts that read `data/raw/` with `python3 -I`.

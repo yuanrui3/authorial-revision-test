@@ -35,5 +35,6 @@ English Wikisource; `data/sources.md` records each edition, its copyright status
 the site's terms. Passages transcribed on Wikisource are credited there and may be
 reused under CC BY-SA 4.0. Raw files are not stored in this repository.
 
+- `docs/milestone-1-report.md` has what milestone 1 found.
 - `docs/prior-art.md` compares this benchmark with the closest existing work.
 - `docs/decisions.md` logs the judgment calls.

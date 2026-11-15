@@ -1,5 +1,8 @@
 # Spec: authorial revision test
 
+Revised 2026-11-14 after milestone 1. The reasons for each change are in
+`docs/milestone-1-report.md`.
+
 ## 1. The question
 
 Authors rewrite their own work, and many rewrites survive in print: a first edition
@@ -26,46 +29,124 @@ object per line in `data/pairs/pairs.jsonl`.
   "author": "",
   "work": "",
   "genre": "poetry | prose",
-  "early": {"edition": "", "text": "", "source_url": "", "raw_file": ""},
-  "late": {"edition": "", "text": "", "source_url": "", "raw_file": ""},
+  "early": {
+    "edition": "",
+    "edition_stated": true,
+    "text": "",
+    "text_original": "",
+    "text_levelled": "",
+    "source_url": "",
+    "raw_file": "",
+    "raw_sha256": "",
+    "section": "",
+    "raw_lines": [0, 0],
+    "scan_pages": []
+  },
+  "late": {"same fields as early": ""},
   "change_types": ["cut", "expansion", "substitution", "reordering"],
   "word_counts": {"early": 0, "late": 0},
   "fame": "famous | moderate | obscure",
   "normalized": true,
-  "checked_by_hand": false
+  "checked_by_hand": false,
+  "transcription_checked": false,
+  "similarity": 0.0,
+  "tokens_changed": 0,
+  "note": ""
 }
 ```
 
-Rules for a valid pair:
+| Field | Meaning |
+|---|---|
+| `edition` | The printed edition the text follows, in words |
+| `edition_stated` | True if the raw file or its source page names that edition. False if the edition was inferred from the file's contents |
+| `text` | The passage as shown to models, normalized as in section 2.2 |
+| `text_original` | The passage as transcribed |
+| `text_levelled` | `text` with spelling-only differences levelled (section 2.2). Added in milestone 2 |
+| `raw_file`, `raw_sha256` | The file in `data/raw/` the passage was cut from, and its checksum |
+| `section` | Chapter, part or poem |
+| `raw_lines` or `scan_pages` | Where the passage sits: line numbers in a plain-text file, or the scan pages a Wikisource passage was transcribed from |
+| `checked_by_hand` | The extracted text of both versions was read against the raw file |
+| `transcription_checked` | The passage was compared with a scan image or a second transcription (section 5) |
+| `similarity` | Share of word tokens the two versions have in common, in order |
+| `tokens_changed` | Word tokens removed plus word tokens added |
+| `note` | Anything a reader of the pair should know |
+
+### 2.1 Rules for a valid pair
 
 - The two versions are the same passage, aligned by code and traceable to raw files.
+- A passage is a run of one or more whole blocks on each side, where a block is a
+  paragraph of prose or a stanza of verse. The two sides need not have the same
+  number of blocks. Where one edition merges or splits paragraphs, or divides
+  stanzas differently, the passage takes every block involved. In verse, consecutive
+  stanzas are grouped until the passage reaches 40 words.
 - The change is substantive. Pairs that differ only in punctuation, spelling, or
-  capitalization are dropped.
+  capitalization are dropped. The test is made on the levelled text.
 - The change is small enough that the versions are still recognizably one passage.
-- Where spelling or punctuation differences come from an editor or printer and not
-  the author, they are normalized, and the original is kept alongside.
+- Matter that only one version has, as a separate element, is left out of both
+  passages: a marginal gloss, a preface, notes, an epigraph. Lines or sentences
+  added inside the passage stay in. That is an expansion.
 
-## 3. Candidate sources
+### 2.2 Normalization
 
-These come from general knowledge and are **not yet verified**. Milestone 1 checks
-each one for availability of both versions, copyright status, and site terms.
+The two versions of a pair differ in three ways that are not revision of the
+wording, and each is treated differently.
 
-| Author | Work | Versions to compare | Genre |
-|---|---|---|---|
-| Walt Whitman | *Leaves of Grass* | 1855 first edition against later editions up to 1891-92 | Poetry |
-| Henry James | Novels and tales | First book editions against the New York Edition of 1907-09 | Prose |
-| William Wordsworth | *The Prelude* | 1805 text against 1850 text | Poetry |
-| Mary Shelley | *Frankenstein* | 1818 against 1831 | Prose |
-| Samuel Taylor Coleridge | "The Rime of the Ancient Mariner" | 1798 against later texts | Poetry |
+| Kind of difference | Example | Treatment |
+|---|---|---|
+| The transcription | Curly or straight quotation marks; a dash typed as `--` or as an em dash; italics markers; odd spaces | Removed in `text`, always |
+| A printer's or publisher's convention | The spaced contractions of the New York Edition ("did n't") | Removed in `text` by a rule named in `data/raw_manifest.json` and logged in `docs/decisions.md` |
+| The author's spelling and its revision | Coleridge's "ancyent" and "kill'd" against "ancient" and "killed"; Whitman's "looked" against "look'd"; American against British spelling in James | Kept in `text`. Levelled in `text_levelled` |
 
-Notes for the check:
+`text_original` keeps everything as transcribed.
 
-- The 1805 *Prelude* was first printed in the twentieth century. Confirm the status
-  of the specific edition used.
-- Coleridge's later texts reduce the archaic spelling of 1798. That is a surface
-  cue and must be controlled (section 5).
-- Aim for at least three authors and a mix of poetry and prose in the pilot.
-- Add other authors if they clear the same checks.
+Levelling works on spelling pairs. Two aligned tokens are a spelling pair if they
+are the same word spelled differently. Spelling pairs are proposed by code from the
+alignment, confirmed by hand, and listed in `data/spelling_pairs.tsv`. In
+`text_levelled` both versions carry the later spelling. Capital letters on common
+nouns are levelled the same way.
+
+Levelling exists because period spelling dates a text. A model can then pick the
+later version by dating it, with no judgment of the revision.
+
+### 2.3 Fame
+
+Fame is set by rule.
+
+- **famous**: either version shares a run of eight or more words with a quotation on
+  the English Wikiquote page for the work or its author.
+- **moderate**: not quoted there, but the work has its own Wikiquote page or section.
+- **obscure**: everything else.
+
+The Wikiquote pages are raw sources like any other. They are cleared in
+`data/sources.md`, downloaded with checksums, and used only for matching.
+
+The 20 pilot pairs carry labels assigned by judgment. Milestone 2 replaces them.
+
+## 3. Sources
+
+Milestone 1 checked the candidates. `data/sources.md` has the editions, copyright
+status and site terms.
+
+| Author | Work | Early text | Late text | Genre | Editions stated |
+|---|---|---|---|---|---|
+| Mary Shelley | *Frankenstein* | 1818 | 1831 | Prose | Both |
+| Samuel Taylor Coleridge | "The Rime of the Ancient Mariner" | 1798 | 1834 | Poetry | Both |
+| Walt Whitman | *Leaves of Grass* | 1855 | 1891-92 arrangement | Poetry | Early only |
+| Henry James | *The American* | A text of 1877 to 1883 | New York Edition, 1907 | Prose | Late only |
+
+Rules for sources:
+
+- A source whose edition is not stated may be used only if the file's contents show
+  which text is earlier. Its pairs carry `edition_stated: false`. Results are
+  reported with and without such sources. Replace the source when one that states
+  its edition clears.
+- Wordsworth's *Prelude* is out. No 1805 text clears on copyright and terms. If one
+  does, the pair needs its own label: the 1805 text is a manuscript version first
+  printed in 1926, and the 1850 text was published after the author's death, so it
+  is a weaker case of an author choosing between two printed versions.
+- Coleridge's later texts reduce the archaic spelling of 1798. Section 2.2 covers it.
+- Add other authors if they clear the same checks. Aim for at least three authors
+  and a mix of poetry and prose.
 
 ## 4. Tasks
 
@@ -73,6 +154,9 @@ Notes for the check:
 author, title, or edition. Prompt: one of these is the author's later revision of
 the other; which is later? Answer A or B, then one sentence of reasoning. Every pair
 is shown in both orders, in separate calls. Chance is 50%.
+
+T1 is run twice: once on `text` and once on `text_levelled`. Where the two are
+identical for a pair, the second run reuses the first.
 
 **T2. Preference (described, not scored).** Same display. Prompt: which is the
 better writing, A or B, and why, in at most 50 words. Report how often the model
@@ -91,18 +175,27 @@ one such route.
 |---|---|
 | The passage is memorized | A recognition probe per passage (name the author and work if you recognize it). Report T1 separately for recognized and unrecognized passages, and by fame tier. |
 | Answer depends on position | Show both orders. Report accuracy that is correct in both. |
-| Length gives it away | Baselines that always pick the longer, or the shorter, version. |
-| Spelling or punctuation gives it away | Normalize editorial differences. Add a simple classifier on surface features (length, punctuation counts, archaic spellings) as a baseline. |
-| Trivial pairs inflate scores | The substance filter in section 2. |
+| Length gives it away | Baselines that always pick the longer, or the shorter, version, per author. Report how often the later version is longer among all candidates of each work, not only the sampled pairs. |
+| Spelling or punctuation gives it away | Normalize as in section 2.2. Add a simple classifier on surface features (length, punctuation counts, elisions, capitals) as a baseline. |
+| Period spelling dates the text | Run T1 on `text` and on `text_levelled`. Report both. |
+| A cue works for one author only | Fit and report every surface baseline per author. Also report a rule fitted on the other authors and tested on the one held out. |
+| Trivial pairs inflate scores | The substance filter in section 2.1. |
 | The prompt leaks the answer | No author, title, or edition in any prompt. |
+| The transcription has errors | Compare a sample of passages with the scan images named in `scan_pages`, or with a second transcription, and set `transcription_checked`. A passage with a known slip is dropped. |
+| The edition of a source is not stated | Report results with and without sources marked `edition_stated: false`. |
 
-A model result only counts if it beats the best surface baseline.
+A model result only counts if it beats the best surface baseline for that author.
+Surface cues were weak across authors and strong within one in the pilot, so a
+pooled baseline would set the bar too low.
 
 ## 6. Scoring and reporting
 
-- T1 accuracy with bootstrap confidence intervals: overall, per author, per genre,
-  per change type, and split by recognized against unrecognized.
-- T1 against every baseline in section 5.
+- Report per author first. Pooled numbers come second.
+- T1 accuracy with bootstrap confidence intervals: per author, per genre, per change
+  type, overall, and split by recognized against unrecognized.
+- T1 on `text` beside T1 on `text_levelled`.
+- T1 against every baseline in section 5, per author.
+- Every headline number with and without sources marked `edition_stated: false`.
 - T2 rate of preferring the later version, with the same splits, plus a short
   qualitative summary of the reasons models give.
 - A per-pair table so that individual items can be inspected.
@@ -110,9 +203,15 @@ A model result only counts if it beats the best surface baseline.
 ## 7. Scale, cost and model access
 
 - Pilot: 150 to 300 pairs across at least three authors.
+- Pairs are drawn by rule. For each work, every candidate that passes section 2.1 is
+  eligible. Pairs are sampled uniformly at random with a fixed seed, up to 75 per
+  author. The seed and the list of eligible candidates are saved beside the dataset.
+- No pair is added by hand. A hand check may remove a pair, with the reason logged.
+- The 20 pairs of milestone 1 were chosen by hand. They are scored only if the
+  random draw selects them.
 - Each call is short: two passages in, at most about 50 words out. With both orders,
-  two tasks, and the recognition probe, that is roughly 1,500 short calls per model
-  for 300 pairs.
+  two tasks, T1 on two text variants, and the recognition probe, that is up to about
+  2,100 short calls per model for 300 pairs.
 - Start with models that need no new spend. API keys in `.env` are optional and
   only for adding other vendors' models later.
 - Cache every model response on disk, keyed by model, prompt, and pair, so a rerun
@@ -120,13 +219,16 @@ A model result only counts if it beats the best surface baseline.
 
 ## 8. Milestones
 
-1. **Sources and first pairs.** Verify the candidate sources, fill
-   `data/sources.md`, download cleared texts, and produce 20 hand-checked pairs.
-   Stop and report.
-2. **Alignment pipeline.** Automatic alignment between editions, the substance
-   filter, normalization, and 150 or more pairs. Spot-check 10% by hand.
-3. **Harness.** Prompts, a runner with caching and resume, the baselines, the
-   scoring script, and tests.
+1. **Sources and first pairs.** Done on 2026-11-14. Sources verified,
+   `data/sources.md` filled, cleared texts downloaded, 20 hand-checked pairs. See
+   `docs/milestone-1-report.md`.
+2. **Alignment pipeline.** Automatic alignment between editions that can merge and
+   split blocks and group stanzas; the spelling table and `text_levelled`; the
+   substance filter; the fame rule; random sampling to 150 or more pairs. Check 10%
+   of the sampled pairs by hand, against the raw file and against the scan image
+   where one is recorded.
+3. **Harness.** Prompts, a runner with caching and resume, the per-author baselines,
+   the scoring script, and tests.
 4. **Runs.** The models available without new spend first, then others.
 5. **Results page and methods note.** A static page in `site/` and a one-page
    methods note with limitations. The methods note cites the closest existing work
@@ -138,7 +240,13 @@ A model result only counts if it beats the best surface baseline.
   detects that.
 - Later does not mean better, so T2 measures a model's taste, not its accuracy.
 - Some differences between editions come from editors and printers, not authors.
+  Whether a spelling is the author's or the printer's is not always known.
 - Alignment can mis-pair passages. Hand checks catch only a sample.
+- A raw file is a transcription. Reading a pair against it cannot catch an error
+  the transcriber made.
+- Two sources do not state their edition.
+- Surface cues are strong within one author. A model that recognizes the author or
+  the period can use them.
 - The pilot is all English and all older texts.
 
 ## 10. Possible extensions

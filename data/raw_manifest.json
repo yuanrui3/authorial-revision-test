@@ -1,5 +1,5 @@
 {
-  "note": "Every raw source file. sha256, bytes and retrieved are written by `python3 -I src/download.py --record` on first fetch and checked on every later run. Paths in dest are relative to data/raw/. parser names the reader in src/texts.py.",
+  "note": "Every raw source file. sha256, bytes and retrieved are written by `python3 -I src/download.py --record` on first fetch and checked on every later run. Paths in dest are relative to data/raw/. parser names the reader in src/texts.py. edition_stated is false where the edition was inferred from the file's contents.",
   "items": [
     {
       "id": "pg41445",
@@ -11,7 +11,8 @@
       "bytes": 410868,
       "retrieved": "2026-11-14",
       "parser": "gutenberg_prose",
-      "edition": "1818, first edition, London: Lackington, Hughes, Harding, Mavor, & Jones. Transcribed from a photo-reprint (stated in the file)."
+      "edition": "1818, first edition, London: Lackington, Hughes, Harding, Mavor, & Jones. Transcribed from a photo-reprint (stated in the file).",
+      "edition_stated": true
     },
     {
       "id": "pg42324",
@@ -23,7 +24,8 @@
       "bytes": 438367,
       "retrieved": "2026-11-14",
       "parser": "gutenberg_prose",
-      "edition": "1831, revised edition, London: Colburn and Bentley. Transcribed from a photo-reprint (stated in the file)."
+      "edition": "1831, revised edition, London: Colburn and Bentley. Transcribed from a photo-reprint (stated in the file).",
+      "edition_stated": true
     },
     {
       "id": "pg9622",
@@ -35,7 +37,8 @@
       "bytes": 153266,
       "retrieved": "2026-11-14",
       "parser": "rime_1798",
-      "edition": "Lyrical Ballads, London: J. & A. Arch, 1798 (title page in the file)."
+      "edition": "Lyrical Ballads, London: J. & A. Arch, 1798 (title page in the file).",
+      "edition_stated": true
     },
     {
       "id": "pg29091",
@@ -47,7 +50,8 @@
       "bytes": 1208449,
       "retrieved": "2026-11-14",
       "parser": "rime_1834",
-      "edition": "1834 text, as printed in The Complete Poetical Works, ed. E. H. Coleridge, Oxford: Clarendon Press, 1912, vol. 1 (title page and preface in the file)."
+      "edition": "1834 text, as printed in The Complete Poetical Works, ed. E. H. Coleridge, Oxford: Clarendon Press, 1912, vol. 1 (title page and preface in the file).",
+      "edition_stated": true
     },
     {
       "id": "pg1322",
@@ -59,7 +63,8 @@
       "bytes": 760829,
       "retrieved": "2026-11-14",
       "parser": "gutenberg_whitman",
-      "edition": "Edition not stated by the transcription. The file ends with the book 'Good-Bye my Fancy', so it follows the 1891-92 arrangement or a later reprint of it."
+      "edition": "Edition not stated by the transcription. The file ends with the book 'Good-Bye my Fancy', so it follows the 1891-92 arrangement or a later reprint of it.",
+      "edition_stated": false
     },
     {
       "id": "pg177",
@@ -71,7 +76,8 @@
       "bytes": 794196,
       "retrieved": "2026-11-14",
       "parser": "gutenberg_prose",
-      "edition": "Edition not stated by the transcription. The title area is dated 1877. A text earlier than the New York Edition; which printing is not established."
+      "edition": "Edition not stated by the transcription. The title area is dated 1877. A text earlier than the New York Edition; which printing is not established.",
+      "edition_stated": false
     },
     {
       "id": "ws_log1855",
@@ -167,7 +173,8 @@
         }
       ],
       "parser": "wikisource_verse",
-      "edition": "Brooklyn, 1855, first edition. Wikisource transcription from the scan Index:Leaves of Grass (1855).djvu."
+      "edition": "Brooklyn, 1855, first edition. Wikisource transcription from the scan Index:Leaves of Grass (1855).djvu.",
+      "edition_stated": true
     },
     {
       "id": "ws_american1907",
@@ -364,7 +371,8 @@
       "edition": "New York Edition, vol. II, New York: Charles Scribner's Sons, 1907. Wikisource transcription from the scan of that volume.",
       "house_style": [
         "spaced_contractions"
-      ]
+      ],
+      "edition_stated": true
     }
   ]
 }

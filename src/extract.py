@@ -90,6 +90,7 @@ def build_side(spec, sources):
     item = source.meta
     side = {
         "edition": item["edition"],
+        "edition_stated": bool(item["edition_stated"]),
         "text": apply_house_style(found["text"], item.get("house_style", [])),
         "text_original": found["text_original"],
         "source_url": source_url(item, found["raw_file"]),
@@ -137,6 +138,7 @@ def build_pair(entry, sources):
         "fame": entry["fame"],
         "normalized": True,
         "checked_by_hand": bool(entry.get("checked_by_hand", False)),
+        "transcription_checked": bool(entry.get("transcription_checked", False)),
         "similarity": round(ratio, 3),
         "tokens_changed": changed,
         "note": entry.get("note", ""),

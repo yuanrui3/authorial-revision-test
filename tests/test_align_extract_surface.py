@@ -98,8 +98,13 @@ def test_pairs_file_obeys_the_spec():
         assert set(pair["change_types"]) <= {"cut", "expansion", "substitution", "reordering"}
         for side in ("early", "late"):
             assert 40 <= pair["word_counts"][side] <= 200
-            for key in ("edition", "text", "text_original", "source_url", "raw_file", "raw_sha256"):
+            for key in ("edition", "text", "text_original", "source_url", "raw_file", "raw_sha256", "section"):
                 assert pair[side][key]
+            assert isinstance(pair[side]["edition_stated"], bool)
+            assert ("raw_lines" in pair[side]) != ("scan_pages" in pair[side])
+        for key in ("checked_by_hand", "transcription_checked", "normalized"):
+            assert isinstance(pair[key], bool)
+        assert 0.0 < pair["similarity"] < 1.0 and pair["tokens_changed"] >= 3
         assert pair["early"]["text"] != pair["late"]["text"]
 
 

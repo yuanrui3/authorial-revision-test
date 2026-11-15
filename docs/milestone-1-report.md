@@ -89,6 +89,9 @@ Not measured yet: spelling as a general feature, and memorization.
 
 ## 4. Proposed changes to the spec before milestone 2
 
+Items 1 to 10 were applied to `docs/spec.md` on 2026-11-14. The four suggestions from
+the prior-art check, listed after them, were not.
+
 1. **Compute baselines per author.** "Beats the best surface baseline" should mean the
    best baseline for that author, and results should be reported per author before
    any pooled number.
