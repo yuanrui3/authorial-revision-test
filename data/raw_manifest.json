@@ -1,0 +1,370 @@
+{
+  "note": "Every raw source file. sha256, bytes and retrieved are written by `python3 -I src/download.py --record` on first fetch and checked on every later run. Paths in dest are relative to data/raw/. parser names the reader in src/texts.py.",
+  "items": [
+    {
+      "id": "pg41445",
+      "kind": "file",
+      "url": "https://gutenberg.pglaf.org/4/1/4/4/41445/41445-0.txt",
+      "landing": "https://www.gutenberg.org/ebooks/41445",
+      "dest": "pg41445/41445-0.txt",
+      "sha256": "437932903c55ffe1c06f06275abf94539d3a98b5d307bc9062f1155e48b96f1e",
+      "bytes": 410868,
+      "retrieved": "2026-11-14",
+      "parser": "gutenberg_prose",
+      "edition": "1818, first edition, London: Lackington, Hughes, Harding, Mavor, & Jones. Transcribed from a photo-reprint (stated in the file)."
+    },
+    {
+      "id": "pg42324",
+      "kind": "file",
+      "url": "https://gutenberg.pglaf.org/4/2/3/2/42324/42324-0.txt",
+      "landing": "https://www.gutenberg.org/ebooks/42324",
+      "dest": "pg42324/42324-0.txt",
+      "sha256": "d5ad3999c7b39d58ed689b1455878ec393b97ea5c658166c69f7c25830fa7cf1",
+      "bytes": 438367,
+      "retrieved": "2026-11-14",
+      "parser": "gutenberg_prose",
+      "edition": "1831, revised edition, London: Colburn and Bentley. Transcribed from a photo-reprint (stated in the file)."
+    },
+    {
+      "id": "pg9622",
+      "kind": "file",
+      "url": "https://gutenberg.pglaf.org/9/6/2/9622/9622-0.txt",
+      "landing": "https://www.gutenberg.org/ebooks/9622",
+      "dest": "pg9622/9622-0.txt",
+      "sha256": "08f5bde779d7eff9bb69487cee04dfe2fb93e39fcf618814530f745f205b4f1a",
+      "bytes": 153266,
+      "retrieved": "2026-11-14",
+      "parser": "rime_1798",
+      "edition": "Lyrical Ballads, London: J. & A. Arch, 1798 (title page in the file)."
+    },
+    {
+      "id": "pg29091",
+      "kind": "file",
+      "url": "https://gutenberg.pglaf.org/2/9/0/9/29091/29091-0.txt",
+      "landing": "https://www.gutenberg.org/ebooks/29091",
+      "dest": "pg29091/29091-0.txt",
+      "sha256": "a144179467a446d90e569ecea5c1e64f167978cfa662c5de969ba6eaa9623ed1",
+      "bytes": 1208449,
+      "retrieved": "2026-11-14",
+      "parser": "rime_1834",
+      "edition": "1834 text, as printed in The Complete Poetical Works, ed. E. H. Coleridge, Oxford: Clarendon Press, 1912, vol. 1 (title page and preface in the file)."
+    },
+    {
+      "id": "pg1322",
+      "kind": "file",
+      "url": "https://gutenberg.pglaf.org/1/3/2/1322/1322-0.txt",
+      "landing": "https://www.gutenberg.org/ebooks/1322",
+      "dest": "pg1322/1322-0.txt",
+      "sha256": "5c4221e465249cac0e5e2f93fedfbd619f25f213210ae5622ae9245cfe3b285d",
+      "bytes": 760829,
+      "retrieved": "2026-11-14",
+      "parser": "gutenberg_whitman",
+      "edition": "Edition not stated by the transcription. The file ends with the book 'Good-Bye my Fancy', so it follows the 1891-92 arrangement or a later reprint of it."
+    },
+    {
+      "id": "pg177",
+      "kind": "file",
+      "url": "https://gutenberg.pglaf.org/1/7/177/177-0.txt",
+      "landing": "https://www.gutenberg.org/ebooks/177",
+      "dest": "pg177/177-0.txt",
+      "sha256": "fe6a228fd70ac67c493414fe8b8bff85af7fd6bdbfdc8a0bc5d9e906645fd33b",
+      "bytes": 794196,
+      "retrieved": "2026-11-14",
+      "parser": "gutenberg_prose",
+      "edition": "Edition not stated by the transcription. The title area is dated 1877. A text earlier than the New York Edition; which printing is not established."
+    },
+    {
+      "id": "ws_log1855",
+      "kind": "mediawiki",
+      "api": "https://en.wikisource.org/w/api.php",
+      "landing": "https://en.wikisource.org/wiki/Leaves_of_Grass_(1855)",
+      "title_prefix": "Leaves of Grass (1855)/",
+      "dest_dir": "ws_log1855",
+      "pages": [
+        {
+          "title": "I celebrate myself",
+          "file": "01_i_celebrate_myself.html",
+          "sha256": "f9089a472148cb42916b24d66657eec97d7b704084967de173ae32ce82b7db93",
+          "bytes": 251542,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Come closer to me",
+          "file": "02_come_closer_to_me.html",
+          "sha256": "514270c76efb0aa3b6721e19b9c1c4965cbdab2c6c0a9e66db1bd4a6325c308b",
+          "bytes": 46202,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "To think of time",
+          "file": "03_to_think_of_time.html",
+          "sha256": "3c02be719d8bd7ceed17221ec2a11925d772e0c886661a25bf1d8a2279b40025",
+          "bytes": 36380,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "I wander all night in my vision",
+          "file": "04_i_wander_all_night.html",
+          "sha256": "cd577f64ad05b59a38f711a7df286e3904dde0e69549a1acf197b104d8466a83",
+          "bytes": 48496,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "The bodies of men and women engirth me",
+          "file": "05_the_bodies_of_men_and_women.html",
+          "sha256": "3bc22ab1e923e2bbb573589c940d8f358d637fc9a68d50e841fe44573507b04c",
+          "bytes": 35062,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Sauntering the pavement or riding the country byroad here",
+          "file": "06_sauntering_the_pavement.html",
+          "sha256": "4816e34c3fedda4a5ab5a9b71543ef7df2c0e982d2ff5f0a69e7e3aba1d7d422",
+          "bytes": 25886,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "A young man came to me",
+          "file": "07_a_young_man_came_to_me.html",
+          "sha256": "70152764f05bc523df17f3f088f4ceb0b366aa3c8fa43a0c5701a1bd89aa107d",
+          "bytes": 20589,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Suddenly out of its stale and drowsy lair",
+          "file": "08_suddenly_out_of_its_stale.html",
+          "sha256": "caee0b035ffba12e50c20e3e5bab366a162d47d5699c84057b6c4af437a15b0c",
+          "bytes": 16065,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Clear the way there Jonathan!",
+          "file": "09_clear_the_way_there_jonathan.html",
+          "sha256": "70e60eeb1c45d579928e36c729e771d5189c1b989fcc0d0fe99f4b112d5421e1",
+          "bytes": 17548,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "There was a child went forth every day",
+          "file": "10_there_was_a_child_went_forth.html",
+          "sha256": "644b494cb0d911cce72f3c239c49a488ec79ee724b94bec7c2b4d8dd93f8a608",
+          "bytes": 16153,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Who learns my lesson complete?",
+          "file": "11_who_learns_my_lesson_complete.html",
+          "sha256": "e02953cbd0294c0016967dce4f3d5adb72af6e60e04b4db61a02f6d81c23a72d",
+          "bytes": 15593,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Great are the myths",
+          "file": "12_great_are_the_myths.html",
+          "sha256": "640a51029dd6a5c5f8d540dd582489d51cbc27b602e621d0bf26a31d2b952243",
+          "bytes": 22726,
+          "retrieved": "2026-11-14"
+        }
+      ],
+      "parser": "wikisource_verse",
+      "edition": "Brooklyn, 1855, first edition. Wikisource transcription from the scan Index:Leaves of Grass (1855).djvu."
+    },
+    {
+      "id": "ws_american1907",
+      "kind": "mediawiki",
+      "api": "https://en.wikisource.org/w/api.php",
+      "landing": "https://en.wikisource.org/wiki/The_American_(New_York:_Charles_Scribner's_Sons,_1907)",
+      "title_prefix": "The American (New York: Charles Scribner's Sons, 1907)/",
+      "dest_dir": "ws_american1907",
+      "pages": [
+        {
+          "title": "Chapter 1",
+          "file": "chapter_01.html",
+          "sha256": "560b683e7dc234812279462957b30ebcd51b97b7307e3199593250551e825ea5",
+          "bytes": 35424,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 2",
+          "file": "chapter_02.html",
+          "sha256": "30c6096b5d658d23b1c48f1f83718d12218868130fcf8065458da9b8723a0785",
+          "bytes": 41446,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 3",
+          "file": "chapter_03.html",
+          "sha256": "b842931637fdb6cd1e107388f0991995e00175b9065ca7cd9e4872bee9c0ffd7",
+          "bytes": 58346,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 4",
+          "file": "chapter_04.html",
+          "sha256": "f95a7da83de041058295e739fe6a946bcde7c00f28f956c24007b6251fa8766b",
+          "bytes": 50024,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 5",
+          "file": "chapter_05.html",
+          "sha256": "bdeb074412897e4281852000e6cad7553e8ab904a58911b0dab797f2041bdc68",
+          "bytes": 47581,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 6",
+          "file": "chapter_06.html",
+          "sha256": "fc7162acf8100524b3e9b8a12b6141a96116f652d228873b057308ac86dcdc35",
+          "bytes": 43982,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 7",
+          "file": "chapter_07.html",
+          "sha256": "efa5c736764e32d2d9706dc4f0d0ba65a154423bc835bbfed18e360fc10e9294",
+          "bytes": 50662,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 8",
+          "file": "chapter_08.html",
+          "sha256": "d290d8b74d21a348bccaa8d86e3c28fff33165da2cdf281dce2c773e25723872",
+          "bytes": 33563,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 9",
+          "file": "chapter_09.html",
+          "sha256": "effeb4a89442dfa1e56fbcf5a4b8c27d1fd21aade619530c2225784a2c8fb1d1",
+          "bytes": 28747,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 10",
+          "file": "chapter_10.html",
+          "sha256": "13c3fd33e8edc00724d5675975b87bf34203fb859a1e6e2e4254697299de7976",
+          "bytes": 49671,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 11",
+          "file": "chapter_11.html",
+          "sha256": "ffe21c0cb3c2bbbf015baa6d7d255959d2af62b6200a81eb573166a423a2675a",
+          "bytes": 35600,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 12",
+          "file": "chapter_12.html",
+          "sha256": "85fd42b999c4742894e10f71c8e2c597170335e7a25ccccfc3c5e5fbafaed6f6",
+          "bytes": 51918,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 13",
+          "file": "chapter_13.html",
+          "sha256": "eef83b86a46a829d4af04f60277434251481270ad1c1b6947320ce97ead1562b",
+          "bytes": 65009,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 14",
+          "file": "chapter_14.html",
+          "sha256": "cce9a6f011b92d8eb356eb760d702631ba6d4e3e270d83fb27b189f83ffe8cb4",
+          "bytes": 39442,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 15",
+          "file": "chapter_15.html",
+          "sha256": "0aee9e749fd00b2c64e823005e70e1e7adb26cc2ef9c881ffe4b4831aefe878f",
+          "bytes": 43380,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 16",
+          "file": "chapter_16.html",
+          "sha256": "c9457d4c3fbd4b6179c66d08561821f1d7ef78e4e424600e5e092bb741606389",
+          "bytes": 58905,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 17",
+          "file": "chapter_17.html",
+          "sha256": "79fcad450548d188018e72244d07c42c5e9babb6c1d70d4fe3b7d5922bc49bf2",
+          "bytes": 60144,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 18",
+          "file": "chapter_18.html",
+          "sha256": "a1f505b8cda8a1e76e1d59a7f31f732cb4ad4eaf5e89a0d5a15f4f0d2fe4620b",
+          "bytes": 41738,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 19",
+          "file": "chapter_19.html",
+          "sha256": "69112776b1871e6888b62b3c20143cf9d6839205d76e1671d3f5a27ab847cc0b",
+          "bytes": 51559,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 20",
+          "file": "chapter_20.html",
+          "sha256": "6e62ad350cf79aab7de87227ad183419220604ccf51c7ee33926ee35d1af786e",
+          "bytes": 39219,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 21",
+          "file": "chapter_21.html",
+          "sha256": "194bf6b8314236066cbdbc9717b16e25119a5bc7a1b5b526b6291aa4c2c79a99",
+          "bytes": 40901,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 22",
+          "file": "chapter_22.html",
+          "sha256": "e4530ac3d0b127df68217ab50da9632638bbb5ee27d30676dfa9512c0107c28e",
+          "bytes": 59784,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 23",
+          "file": "chapter_23.html",
+          "sha256": "3214d738753209cea2c1b1b8e0fff02f6de42af02d853990990c9d184c48e82b",
+          "bytes": 29364,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 24",
+          "file": "chapter_24.html",
+          "sha256": "6adbb6e9d0e8653d787d29127b38c6586f32eaa3f6a4706ce725d78435f62495",
+          "bytes": 54510,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 25",
+          "file": "chapter_25.html",
+          "sha256": "f11abded59cc7cf5badab40c39d5c18587cba1f7020143d66d222deec2b28046",
+          "bytes": 47901,
+          "retrieved": "2026-11-14"
+        },
+        {
+          "title": "Chapter 26",
+          "file": "chapter_26.html",
+          "sha256": "4093b8cf9e47b785cc4c6f685821b3b79e8114a749bbb8f00c6c787ee02081ba",
+          "bytes": 38589,
+          "retrieved": "2026-11-14"
+        }
+      ],
+      "parser": "wikisource_prose",
+      "edition": "New York Edition, vol. II, New York: Charles Scribner's Sons, 1907. Wikisource transcription from the scan of that volume.",
+      "house_style": [
+        "spaced_contractions"
+      ]
+    }
+  ]
+}

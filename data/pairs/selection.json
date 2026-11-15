@@ -1,0 +1,497 @@
+{
+  "note": "The 20 pilot pairs for milestone 1. Anchors were produced by src/pick.py from the raw files; genre, fame, change_types, checked_by_hand and note are judgments made by hand. checked_by_hand means the extracted text of both versions was read against the raw file on 2026-11-14 and matched it. src/extract.py turns this file into pairs.jsonl.",
+  "pairs": [
+    {
+      "pair_id": "shelley-frankenstein-0001",
+      "author": "Mary Shelley",
+      "work": "Frankenstein",
+      "genre": "prose",
+      "fame": "famous",
+      "change_types": [
+        "cut",
+        "substitution"
+      ],
+      "early": {
+        "source": "pg41445",
+        "section": null,
+        "start": "I am by birth",
+        "end": "down to posterity."
+      },
+      "late": {
+        "source": "pg42324",
+        "section": null,
+        "start": "I am by birth",
+        "end": "of a family."
+      },
+      "checked_by_hand": true,
+      "note": ""
+    },
+    {
+      "pair_id": "shelley-frankenstein-0002",
+      "author": "Mary Shelley",
+      "work": "Frankenstein",
+      "genre": "prose",
+      "fame": "moderate",
+      "change_types": [
+        "expansion",
+        "substitution"
+      ],
+      "early": {
+        "source": "pg41445",
+        "section": null,
+        "start": "\"I agree with you,\"",
+        "end": "begin life anew.\""
+      },
+      "late": {
+        "source": "pg42324",
+        "section": null,
+        "start": "\"I agree with you,\"",
+        "end": "begin life anew.\""
+      },
+      "checked_by_hand": true,
+      "note": ""
+    },
+    {
+      "pair_id": "shelley-frankenstein-0003",
+      "author": "Mary Shelley",
+      "work": "Frankenstein",
+      "genre": "prose",
+      "fame": "obscure",
+      "change_types": [
+        "expansion",
+        "substitution"
+      ],
+      "early": {
+        "source": "pg41445",
+        "section": null,
+        "start": "My father observed with",
+        "end": "fit for society.\""
+      },
+      "late": {
+        "source": "pg42324",
+        "section": null,
+        "start": "My father observed with",
+        "end": "fit for society.\""
+      },
+      "checked_by_hand": true,
+      "note": ""
+    },
+    {
+      "pair_id": "shelley-frankenstein-0004",
+      "author": "Mary Shelley",
+      "work": "Frankenstein",
+      "genre": "prose",
+      "fame": "moderate",
+      "change_types": [
+        "substitution"
+      ],
+      "early": {
+        "source": "pg41445",
+        "section": null,
+        "start": "\"While I was overcome",
+        "end": "of her dress."
+      },
+      "late": {
+        "source": "pg42324",
+        "section": null,
+        "start": "\"While I was overcome",
+        "end": "my beloved, awake!'"
+      },
+      "checked_by_hand": true,
+      "note": "Both versions open a quotation that closes later in the chapter."
+    },
+    {
+      "pair_id": "shelley-frankenstein-0005",
+      "author": "Mary Shelley",
+      "work": "Frankenstein",
+      "genre": "prose",
+      "fame": "moderate",
+      "change_types": [
+        "cut",
+        "substitution"
+      ],
+      "early": {
+        "source": "pg41445",
+        "section": null,
+        "start": "\"How is this? I",
+        "end": "am now excluded.\""
+      },
+      "late": {
+        "source": "pg42324",
+        "section": null,
+        "start": "\"How is this? I",
+        "end": "am now excluded.\""
+      },
+      "checked_by_hand": true,
+      "note": ""
+    },
+    {
+      "pair_id": "coleridge-ancient-mariner-0001",
+      "author": "Samuel Taylor Coleridge",
+      "work": "The Rime of the Ancient Mariner",
+      "genre": "poetry",
+      "fame": "famous",
+      "change_types": [
+        "cut",
+        "substitution"
+      ],
+      "early": {
+        "source": "pg9622",
+        "section": null,
+        "start": "It is an ancyent",
+        "end": "make thee skip.\""
+      },
+      "late": {
+        "source": "pg29091",
+        "section": null,
+        "start": "It is an ancient",
+        "end": "hand dropt he."
+      },
+      "checked_by_hand": true,
+      "note": "Four stanzas in 1798 against three in 1834. The 1798 text repeats the opening quotation mark at the start of each line of speech."
+    },
+    {
+      "pair_id": "coleridge-ancient-mariner-0002",
+      "author": "Samuel Taylor Coleridge",
+      "work": "The Rime of the Ancient Mariner",
+      "genre": "poetry",
+      "fame": "moderate",
+      "change_types": [
+        "expansion",
+        "substitution"
+      ],
+      "early": {
+        "source": "pg9622",
+        "section": null,
+        "start": "Listen, Stranger! Storm and",
+        "end": "was all between."
+      },
+      "late": {
+        "source": "pg29091",
+        "section": null,
+        "start": "'And now the STORM-BLAST",
+        "end": "was all between."
+      },
+      "checked_by_hand": true,
+      "note": "The six-line stanza in the late text has no counterpart in 1798."
+    },
+    {
+      "pair_id": "coleridge-ancient-mariner-0003",
+      "author": "Samuel Taylor Coleridge",
+      "work": "The Rime of the Ancient Mariner",
+      "genre": "poetry",
+      "fame": "famous",
+      "change_types": [
+        "expansion",
+        "substitution"
+      ],
+      "early": {
+        "source": "pg9622",
+        "section": null,
+        "start": "The Sun came up upon the right,\nOut",
+        "end": "Breeze to blow."
+      },
+      "late": {
+        "source": "pg29091",
+        "section": null,
+        "start": "The Sun now rose",
+        "end": "breeze to blow!"
+      },
+      "checked_by_hand": true,
+      "note": "The late text adds two lines to the third stanza. A marginal gloss between stanzas was removed by code."
+    },
+    {
+      "pair_id": "coleridge-ancient-mariner-0004",
+      "author": "Samuel Taylor Coleridge",
+      "work": "The Rime of the Ancient Mariner",
+      "genre": "poetry",
+      "fame": "famous",
+      "change_types": [
+        "cut",
+        "substitution"
+      ],
+      "early": {
+        "source": "pg9622",
+        "section": null,
+        "start": "Are these her naked",
+        "end": "still air cold."
+      },
+      "late": {
+        "source": "pg29091",
+        "section": null,
+        "start": "Are those her ribs",
+        "end": "blood with cold."
+      },
+      "checked_by_hand": true,
+      "note": "The middle stanza of 1798 was cut. Two marginal glosses were removed by code. Capitals in DEATH and LIFE-IN-DEATH are the transcription's rendering of small capitals."
+    },
+    {
+      "pair_id": "coleridge-ancient-mariner-0005",
+      "author": "Samuel Taylor Coleridge",
+      "work": "The Rime of the Ancient Mariner",
+      "genre": "poetry",
+      "fame": "moderate",
+      "change_types": [
+        "substitution"
+      ],
+      "early": {
+        "source": "pg9622",
+        "section": null,
+        "start": "The roaring wind! it",
+        "end": "gave a groan."
+      },
+      "late": {
+        "source": "pg29091",
+        "section": null,
+        "start": "And soon I heard",
+        "end": "gave a groan."
+      },
+      "checked_by_hand": true,
+      "note": "Present tense in 1798, past tense in 1834. A marginal gloss was removed by code."
+    },
+    {
+      "pair_id": "whitman-leaves-of-grass-0001",
+      "author": "Walt Whitman",
+      "work": "Leaves of Grass",
+      "genre": "poetry",
+      "fame": "famous",
+      "change_types": [
+        "cut",
+        "substitution",
+        "reordering"
+      ],
+      "early": {
+        "source": "ws_log1855",
+        "section": null,
+        "start": "Through me many long",
+        "end": "balls of dung."
+      },
+      "late": {
+        "source": "pg1322",
+        "section": null,
+        "start": "Through me many long",
+        "end": "balls of dung."
+      },
+      "checked_by_hand": true,
+      "note": "One line of 1855 was cut and its word 'deformed' moved into a later line."
+    },
+    {
+      "pair_id": "whitman-leaves-of-grass-0002",
+      "author": "Walt Whitman",
+      "work": "Leaves of Grass",
+      "genre": "poetry",
+      "fame": "moderate",
+      "change_types": [
+        "substitution"
+      ],
+      "early": {
+        "source": "ws_log1855",
+        "section": null,
+        "start": "Swift wind! Space! My",
+        "end": "of the morning."
+      },
+      "late": {
+        "source": "pg1322",
+        "section": null,
+        "start": "Space and Time! now",
+        "end": "of the morning."
+      },
+      "checked_by_hand": true,
+      "note": "The long third line of 1855 is two lines in the late text."
+    },
+    {
+      "pair_id": "whitman-leaves-of-grass-0003",
+      "author": "Walt Whitman",
+      "work": "Leaves of Grass",
+      "genre": "poetry",
+      "fame": "famous",
+      "change_types": [
+        "cut"
+      ],
+      "early": {
+        "source": "ws_log1855",
+        "section": null,
+        "start": "There was a child",
+        "end": "cycles of years."
+      },
+      "late": {
+        "source": "pg1322",
+        "section": null,
+        "start": "There was a child",
+        "end": "cycles of years."
+      },
+      "checked_by_hand": true,
+      "note": "The long third line of 1855 is two lines in the late text."
+    },
+    {
+      "pair_id": "whitman-leaves-of-grass-0004",
+      "author": "Walt Whitman",
+      "work": "Leaves of Grass",
+      "genre": "poetry",
+      "fame": "moderate",
+      "change_types": [
+        "substitution"
+      ],
+      "early": {
+        "source": "ws_log1855",
+        "section": null,
+        "start": "If life and the",
+        "end": "most beautiful face."
+      },
+      "late": {
+        "source": "pg1322",
+        "section": null,
+        "start": "If any thing is",
+        "end": "most beautiful face."
+      },
+      "checked_by_hand": true,
+      "note": ""
+    },
+    {
+      "pair_id": "whitman-leaves-of-grass-0005",
+      "author": "Walt Whitman",
+      "work": "Leaves of Grass",
+      "genre": "poetry",
+      "fame": "obscure",
+      "change_types": [
+        "cut",
+        "substitution"
+      ],
+      "early": {
+        "source": "ws_log1855",
+        "section": null,
+        "start": "Is it wonderful that",
+        "end": "all equally wonderful."
+      },
+      "late": {
+        "source": "pg1322",
+        "section": null,
+        "start": "Is it wonderful that",
+        "end": "is equally wonderful."
+      },
+      "checked_by_hand": true,
+      "note": "The clause giving the poet's birth date was cut."
+    },
+    {
+      "pair_id": "james-the-american-0001",
+      "author": "Henry James",
+      "work": "The American",
+      "genre": "prose",
+      "fame": "obscure",
+      "change_types": [
+        "substitution"
+      ],
+      "early": {
+        "source": "pg177",
+        "section": null,
+        "start": "Newman looked at the young",
+        "end": "are you serious?\""
+      },
+      "late": {
+        "source": "ws_american1907",
+        "section": null,
+        "start": "Newman considered her in",
+        "end": "joking or serious?\""
+      },
+      "checked_by_hand": true,
+      "note": "The early side is two paragraphs that the New York Edition prints as one."
+    },
+    {
+      "pair_id": "james-the-american-0002",
+      "author": "Henry James",
+      "work": "The American",
+      "genre": "prose",
+      "fame": "obscure",
+      "change_types": [
+        "substitution"
+      ],
+      "early": {
+        "source": "pg177",
+        "section": null,
+        "start": "Newman slowly brought down",
+        "end": "see the house."
+      },
+      "late": {
+        "source": "ws_american1907",
+        "section": null,
+        "start": "Our friend slowly brought",
+        "end": "see the house."
+      },
+      "checked_by_hand": true,
+      "note": ""
+    },
+    {
+      "pair_id": "james-the-american-0003",
+      "author": "Henry James",
+      "work": "The American",
+      "genre": "prose",
+      "fame": "obscure",
+      "change_types": [
+        "substitution"
+      ],
+      "early": {
+        "source": "pg177",
+        "section": null,
+        "start": "Madame de Cintré stood there",
+        "end": "to come back.\""
+      },
+      "late": {
+        "source": "ws_american1907",
+        "section": null,
+        "start": "The young woman waited,",
+        "end": "to come back.\""
+      },
+      "checked_by_hand": true,
+      "note": "The early side is two paragraphs that the New York Edition prints as one. The New York Edition's spaced contractions ('should n't', 'it 's') are joined in text and kept in text_original."
+    },
+    {
+      "pair_id": "james-the-american-0004",
+      "author": "Henry James",
+      "work": "The American",
+      "genre": "prose",
+      "fame": "obscure",
+      "change_types": [
+        "substitution"
+      ],
+      "early": {
+        "source": "pg177",
+        "section": null,
+        "start": "The next ten days",
+        "end": "this she laughed."
+      },
+      "late": {
+        "source": "ws_american1907",
+        "section": null,
+        "start": "The next ten days",
+        "end": "she strangely smiled."
+      },
+      "checked_by_hand": true,
+      "note": ""
+    },
+    {
+      "pair_id": "james-the-american-0005",
+      "author": "Henry James",
+      "work": "The American",
+      "genre": "prose",
+      "fame": "moderate",
+      "change_types": [
+        "expansion",
+        "substitution"
+      ],
+      "early": {
+        "source": "pg177",
+        "section": null,
+        "start": "This time he took",
+        "end": "as he could."
+      },
+      "late": {
+        "source": "ws_american1907",
+        "section": null,
+        "start": "This time he took",
+        "end": "as he could."
+      },
+      "checked_by_hand": true,
+      "note": "The early side is two paragraphs that the New York Edition prints as one."
+    }
+  ]
+}
