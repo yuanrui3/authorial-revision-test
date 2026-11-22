@@ -37,6 +37,7 @@ the rules.
 | `docs/prior-art.md` | Prior-art check, closest existing work, verdict |
 | `docs/milestone-1-report.md` | What milestone 1 found, and proposed spec changes |
 | `docs/milestone-2-report.md` | What milestone 2 built and found, and proposed spec changes |
+| `docs/milestone-3-report.md` | The harness, the baselines, cost estimates, and decisions for milestone 4 |
 | `data/sources.md` | Source registry with copyright status and terms |
 | `data/raw/` | Downloaded source texts, kept out of git |
 | `data/raw_manifest.json` | Every raw file: URL, checksum, retrieval date, edition, parser |
@@ -46,7 +47,7 @@ the rules.
 | `data/pairs/` | The dataset `pairs.jsonl`; `candidates.jsonl`, `sample.json`, `checks.json` and `transcription_check.json` behind it; the milestone 1 pilot, `pilot.jsonl`, built from `selection.json` |
 | `src/` | Download, alignment, runner and scoring code |
 | `tests/` | Tests; run with `python3 -m pytest` |
-| `results/` | Model judgments and score tables |
+| `results/` | Baselines, model judgments (`judgments.csv`), scores, `summary.md`, the run log; the reply cache `results/cache/` stays out of git |
 | `site/` | Static results page |
 
 ## Working style
@@ -86,11 +87,26 @@ Wikisource's 1798 Rime now serve as second transcriptions. 11 sampled pairs with
 slip or unresolved reading were replaced from the kept draw order. 156 of 261 pairs
 are transcription-checked on both sides.
 
-Next is milestone 3: prompts, a cached runner, per-author baselines, the held-out
-n-gram classifier, scoring, tests.
+Milestone 3 finished on 2026-11-22 (`docs/milestone-3-report.md`).
+- `src/prompts.py` holds the prompts and the reply parsers; `src/models.py` the model
+  settings.
+- `src/run.py` is the runner: cache, resume, batches, and a cost estimate in
+  `results/run_log.md`. It refuses runs estimated above $2.00 unless given
+  `--max-cost`.
+- `src/baselines.py` fits eight surface baselines per author, the held-out n-gram
+  classifier among them.
+- `src/score.py` writes the scores and `results/summary.md`.
+
+Within one author the surface baselines reach 96% (Whitman) and 89% (Coleridge,
+James), so the summary also shows a transfer bar, fitted without the author's pairs.
+No model has been called: there is no key in `.env`.
+
+Next is milestone 4: runs. The owner first decides which bar counts, which models to
+run and how to pay, and the thinking settings (report section 8).
 
 Rebuild order after any change: `src/candidates.py`, `src/transcheck.py`,
-`src/sample.py`, `src/editioncheck.py`, `src/build.py`. The system `python3` has no pytest; run the tests
+`src/sample.py`, `src/editioncheck.py`, `src/build.py`, then `src/baselines.py` and
+`src/score.py`. After a model run, only `src/score.py`. The system `python3` has no pytest; run the tests
 with `~/opt/anaconda3/bin/python3 -m pytest`.
 
 Run scripts that read `data/raw/` with `python3 -I`.

@@ -18,8 +18,8 @@ three tables:
 3. The same count on the text as transcribed, before typographic normalization,
    for the quotation-mark style that normalization removes.
 
-No model is called. These describe the pairs given; they are not a baseline
-fitted for scoring, which is milestone 3.
+No model is called. These describe the pairs given. The baselines that scoring
+compares models with are fitted by src/baselines.py, which reuses these counts.
 """
 
 import argparse

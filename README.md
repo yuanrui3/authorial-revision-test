@@ -11,10 +11,15 @@ survive in an early and a revised edition.
 - `CLAUDE.md` has the working rules for Claude Code.
 - `docs/first-prompt.md` has the prompt that starts milestone 1.
 
-Status: milestone 2 of 5 is done. The dataset has 261 pairs from four authors
-(Shelley, Coleridge, Whitman, James), drawn at random from 821 eligible aligned
-passages; 27 were checked by hand and 156 are checked against a second transcription
-on both sides. No model has been run yet.
+Status: milestone 3 of 5 is done.
+- The dataset has 261 pairs from four authors (Shelley, Coleridge, Whitman, James),
+  drawn at random from 821 eligible aligned passages.
+- 27 pairs were checked by hand, and 156 against a second transcription on both
+  sides.
+- The harness is built: prompts, a cached runner, surface baselines and scoring.
+- No model has been run yet. Within one author, shallow surface cues already pick the
+  later version in 89% to 96% of pairs for three of the four authors
+  (`results/summary.md`).
 
 ## Run it
 
@@ -29,8 +34,17 @@ python3 -I src/editioncheck.py # compare James's early text with the 1877 scan's
 python3 -I src/build.py        # build data/pairs/pairs.jsonl from the raw files
 python3 -I src/surface.py      # surface cues on the sample (add --levelled)
 python3 -I src/extract.py      # rebuild the 20 milestone 1 pairs, data/pairs/pilot.jsonl
+python3 -I src/baselines.py    # surface baselines, results/baselines.csv
+python3 -I src/run.py --model haiku-5.5 --estimate   # cost of a model run; send nothing
+python3 -I src/run.py --model haiku-5.5 --batch      # submit, then rerun to collect
+python3 -I src/score.py        # scores and results/summary.md
 python3 -m pytest              # tests
 ```
+
+Model runs need an Anthropic API key in `.env` (`ANTHROPIC_API_KEY=...`), which is
+never committed. The runner caches every reply under `results/cache/`, writes its
+cost estimate to `results/run_log.md` before sending anything, and refuses a run
+estimated above $2.00 unless given a higher `--max-cost`.
 
 The hand-made inputs are `data/works.json` (which sources make a work),
 `data/spelling_pairs.tsv` (each proposed spelling pair, decided by hand),
@@ -49,7 +63,7 @@ Wikiquote pages are used only to decide which passages are famous, and the Frank
 Variorum, Wikisource's 1798 *Lyrical Ballads* and the Internet Archive's 1877 scan of
 *The American* only to check transcriptions; none of their text is in the dataset. Raw files are not stored in this repository.
 
-- `docs/milestone-1-report.md` and `docs/milestone-2-report.md` have what each
-  milestone found.
+- `docs/milestone-1-report.md`, `docs/milestone-2-report.md` and
+  `docs/milestone-3-report.md` have what each milestone found.
 - `docs/prior-art.md` compares this benchmark with the closest existing work.
 - `docs/decisions.md` logs the judgment calls.

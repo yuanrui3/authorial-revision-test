@@ -1,0 +1,81 @@
+variant,group,baseline,label,accuracy,ci_low,ci_high,pairs,detail,pairs_sha256
+text,Mary Shelley,longer,always the longer version,0.6333,0.5333,0.7267,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Samuel Taylor Coleridge,longer,always the longer version,0.6111,0.4722,0.7361,36,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Walt Whitman,longer,always the longer version,0.3,0.2,0.4,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Henry James,longer,always the longer version,0.5733,0.4667,0.68,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,all,longer,always the longer version,0.5172,0.4617,0.5747,261,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Mary Shelley,shorter,always the shorter version,0.3667,0.2733,0.46,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Samuel Taylor Coleridge,shorter,always the shorter version,0.3889,0.2639,0.5139,36,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Walt Whitman,shorter,always the shorter version,0.7,0.6,0.8,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Henry James,shorter,always the shorter version,0.4267,0.32,0.54,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,all,shorter,always the shorter version,0.4828,0.4272,0.5364,261,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Mary Shelley,best_cue,"best single cue, in sample",0.6333,0.54,0.7267,75,later has more words,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Samuel Taylor Coleridge,best_cue,"best single cue, in sample",0.8889,0.8194,0.9583,36,later has fewer elided_d,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Walt Whitman,best_cue,"best single cue, in sample",0.9133,0.8533,0.9667,75,later has more commas,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Henry James,best_cue,"best single cue, in sample",0.7533,0.6867,0.8133,75,later has more contractions,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,all,best_cue,"best single cue, in sample",0.7835,0.7433,0.8218,261,later has more commas (pooled); the 'all' row uses each author's own best cue,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Mary Shelley,cue_other_authors,best single cue of the other authors,0.5,0.5,0.5,75,later has fewer dot_runs,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Samuel Taylor Coleridge,cue_other_authors,best single cue of the other authors,0.5,0.5,0.5,36,later has fewer dot_runs,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Walt Whitman,cue_other_authors,best single cue of the other authors,0.2267,0.14,0.32,75,later has more characters,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Henry James,cue_other_authors,best single cue of the other authors,0.3333,0.24,0.42,75,later has more commas,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,all,cue_other_authors,best single cue of the other authors,0.3736,0.3372,0.4138,261,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Mary Shelley,surface_within,"surface model, within author (5-fold)",0.6,0.4933,0.7133,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Samuel Taylor Coleridge,surface_within,"surface model, within author (5-fold)",0.8889,0.7778,0.9722,36,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Walt Whitman,surface_within,"surface model, within author (5-fold)",0.96,0.9067,1.0,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Henry James,surface_within,"surface model, within author (5-fold)",0.8933,0.8133,0.96,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,all,surface_within,"surface model, within author (5-fold)",0.8276,0.7816,0.8716,261,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Mary Shelley,surface_other_authors,"surface model, other authors",0.5867,0.4733,0.6933,75,"largest weights: more contractions, fewer line_initial_quotes",54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Samuel Taylor Coleridge,surface_other_authors,"surface model, other authors",0.1667,0.0556,0.3056,36,"largest weights: more elided_d, fewer line_initial_quotes",54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Walt Whitman,surface_other_authors,"surface model, other authors",0.0933,0.04,0.16,75,"largest weights: fewer line_initial_quotes, fewer elided_d",54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Henry James,surface_other_authors,"surface model, other authors",0.32,0.2133,0.4267,75,"largest weights: more line_initial_quotes, fewer dot_runs",54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,all,surface_other_authors,"surface model, other authors",0.3103,0.2548,0.3659,261,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Mary Shelley,ngram_within,"n-gram model, within author (5-fold)",0.56,0.46,0.66,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Samuel Taylor Coleridge,ngram_within,"n-gram model, within author (5-fold)",0.7361,0.6111,0.8611,36,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Walt Whitman,ngram_within,"n-gram model, within author (5-fold)",0.6067,0.5133,0.7,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Henry James,ngram_within,"n-gram model, within author (5-fold)",0.8933,0.8267,0.96,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,all,ngram_within,"n-gram model, within author (5-fold)",0.6935,0.6379,0.7414,261,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Mary Shelley,ngram_other_authors,"n-gram model, other authors",0.5933,0.4933,0.6933,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Samuel Taylor Coleridge,ngram_other_authors,"n-gram model, other authors",0.5417,0.3889,0.6944,36,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Walt Whitman,ngram_other_authors,"n-gram model, other authors",0.5067,0.4,0.6133,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,Henry James,ngram_other_authors,"n-gram model, other authors",0.72,0.6133,0.8133,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+text,all,ngram_other_authors,"n-gram model, other authors",0.5977,0.5402,0.6533,261,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Mary Shelley,longer,always the longer version,0.6333,0.5333,0.7267,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Samuel Taylor Coleridge,longer,always the longer version,0.625,0.5139,0.7361,36,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Walt Whitman,longer,always the longer version,0.2867,0.1933,0.38,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Henry James,longer,always the longer version,0.5733,0.4667,0.68,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,all,longer,always the longer version,0.5153,0.4579,0.5728,261,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Mary Shelley,shorter,always the shorter version,0.3667,0.2733,0.4667,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Samuel Taylor Coleridge,shorter,always the shorter version,0.375,0.2639,0.4861,36,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Walt Whitman,shorter,always the shorter version,0.7133,0.6133,0.8067,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Henry James,shorter,always the shorter version,0.4267,0.3133,0.54,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,all,shorter,always the shorter version,0.4847,0.4272,0.5383,261,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Mary Shelley,best_cue,"best single cue, in sample",0.6333,0.54,0.7267,75,later has more words,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Samuel Taylor Coleridge,best_cue,"best single cue, in sample",0.8611,0.75,0.9722,36,later has more characters,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Walt Whitman,best_cue,"best single cue, in sample",0.9133,0.8533,0.9667,75,later has more commas,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Henry James,best_cue,"best single cue, in sample",0.7533,0.6933,0.8133,75,later has more contractions,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,all,best_cue,"best single cue, in sample",0.7797,0.7356,0.8199,261,later has more commas (pooled); the 'all' row uses each author's own best cue,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Mary Shelley,cue_other_authors,best single cue of the other authors,0.5,0.5,0.5,75,later has fewer dot_runs,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Samuel Taylor Coleridge,cue_other_authors,best single cue of the other authors,0.5,0.5,0.5,36,later has fewer dot_runs,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Walt Whitman,cue_other_authors,best single cue of the other authors,0.2067,0.12,0.3067,75,later has more characters,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Henry James,cue_other_authors,best single cue of the other authors,0.3333,0.2467,0.42,75,later has more commas,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,all,cue_other_authors,best single cue of the other authors,0.3678,0.3295,0.408,261,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Mary Shelley,surface_within,"surface model, within author (5-fold)",0.5467,0.4333,0.6533,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Samuel Taylor Coleridge,surface_within,"surface model, within author (5-fold)",0.8056,0.6944,0.9167,36,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Walt Whitman,surface_within,"surface model, within author (5-fold)",0.9467,0.8933,0.9867,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Henry James,surface_within,"surface model, within author (5-fold)",0.92,0.8533,0.9733,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,all,surface_within,"surface model, within author (5-fold)",0.8046,0.7567,0.8525,261,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Mary Shelley,surface_other_authors,"surface model, other authors",0.6267,0.5133,0.7333,75,"largest weights: more contractions, fewer dot_runs",54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Samuel Taylor Coleridge,surface_other_authors,"surface model, other authors",0.4722,0.3056,0.6389,36,"largest weights: more elided_d, fewer line_initial_quotes",54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Walt Whitman,surface_other_authors,"surface model, other authors",0.3867,0.2667,0.4933,75,"largest weights: more contractions, fewer elided_d",54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Henry James,surface_other_authors,"surface model, other authors",0.4,0.2933,0.5067,75,"largest weights: more line_initial_quotes, fewer dot_runs",54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,all,surface_other_authors,"surface model, other authors",0.4713,0.41,0.5307,261,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Mary Shelley,ngram_within,"n-gram model, within author (5-fold)",0.5667,0.4667,0.66,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Samuel Taylor Coleridge,ngram_within,"n-gram model, within author (5-fold)",0.6944,0.5556,0.8194,36,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Walt Whitman,ngram_within,"n-gram model, within author (5-fold)",0.56,0.4667,0.6533,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Henry James,ngram_within,"n-gram model, within author (5-fold)",0.8933,0.8267,0.96,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,all,ngram_within,"n-gram model, within author (5-fold)",0.6762,0.6207,0.7261,261,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Mary Shelley,ngram_other_authors,"n-gram model, other authors",0.5933,0.4933,0.6933,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Samuel Taylor Coleridge,ngram_other_authors,"n-gram model, other authors",0.5417,0.375,0.6944,36,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Walt Whitman,ngram_other_authors,"n-gram model, other authors",0.54,0.4267,0.6467,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,Henry James,ngram_other_authors,"n-gram model, other authors",0.7067,0.6,0.8,75,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d
+levelled,all,ngram_other_authors,"n-gram model, other authors",0.6034,0.546,0.6552,261,,54a39f94bf06a8df554ec866f36d3d31c4636d7a115e64623f99926c3df96d9d

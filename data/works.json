@@ -1,5 +1,5 @@
 {
-  "note": "One entry per work in the benchmark. Read by src/candidates.py, src/fame.py and src/build.py. Source ids are those of data/raw_manifest.json. 'segments' is 'whole' when the two editions keep the same order throughout, and 'poem' when poems were reordered between editions, so each early poem is aligned with the late poem it became. 'shingle' is the word n-gram size used to find anchor blocks. 'wikiquote' lists the pages in source wq_fame used by the fame rule (docs/spec.md section 2.3).",
+  "note": "One entry per work in the benchmark. Read by src/candidates.py, src/fame.py and src/build.py. Source ids are those of data/raw_manifest.json. 'segments' is 'whole' when the two editions keep the same order throughout, and 'poem' when poems were reordered between editions, so each early poem is aligned with the late poem it became. 'shingle' is the word n-gram size used to find anchor blocks. 'wikiquote' lists the pages in source wq_fame used by the fame rule (docs/spec.md section 2.3). 'recognition' holds the regular expressions (case-insensitive) that count as naming the author or the work in a reply to the recognition probe (src/prompts.py); a bare 'Shelley' or 'James' is not enough, since it could be another writer.",
   "works": [
     {
       "id": "shelley-frankenstein",
@@ -10,7 +10,11 @@
       "late": "pg42324",
       "segments": "whole",
       "shingle": 3,
-      "wikiquote": ["Mary Shelley", "Frankenstein (novel)"]
+      "wikiquote": ["Mary Shelley", "Frankenstein (novel)"],
+      "recognition": {
+        "author": ["\\bMary\\b.*\\bShelley\\b", "\\bWollstonecraft\\b"],
+        "work": ["\\bFrankenstein\\b"]
+      }
     },
     {
       "id": "coleridge-ancient-mariner",
@@ -21,7 +25,11 @@
       "late": "pg29091",
       "segments": "whole",
       "shingle": 2,
-      "wikiquote": ["Samuel Taylor Coleridge", "The Rime of the Ancient Mariner"]
+      "wikiquote": ["Samuel Taylor Coleridge", "The Rime of the Ancient Mariner"],
+      "recognition": {
+        "author": ["\\bColeridge\\b"],
+        "work": ["\\bAncient\\s+Mariner\\b", "\\bAncyent\\s+Marinere\\b", "\\bRime\\b"]
+      }
     },
     {
       "id": "whitman-leaves-of-grass",
@@ -32,7 +40,11 @@
       "late": "wa_lg1891",
       "segments": "poem",
       "shingle": 3,
-      "wikiquote": ["Walt Whitman", "Leaves of Grass"]
+      "wikiquote": ["Walt Whitman", "Leaves of Grass"],
+      "recognition": {
+        "author": ["\\bWhitman\\b"],
+        "work": ["\\bLeaves\\s+of\\s+Grass\\b"]
+      }
     },
     {
       "id": "james-the-american",
@@ -43,7 +55,11 @@
       "late": "ws_american1907",
       "segments": "whole",
       "shingle": 3,
-      "wikiquote": ["Henry James"]
+      "wikiquote": ["Henry James"],
+      "recognition": {
+        "author": ["\\bHenry\\s+James\\b"],
+        "work": ["\\bThe\\s+American\\b(?!s)"]
+      }
     }
   ]
 }

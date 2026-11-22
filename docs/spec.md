@@ -3,7 +3,7 @@
 Revised 2026-11-14 after milestone 1. The reasons for each change are in
 `docs/milestone-1-report.md` and `docs/prior-art.md`. The owner's decisions on the
 open points are logged in `docs/decisions.md`. Updated 2026-11-22 to match what
-milestone 2 built (`docs/milestone-2-report.md`).
+milestones 2 and 3 built (`docs/milestone-2-report.md`, `docs/milestone-3-report.md`).
 
 ## 1. The question
 
@@ -184,9 +184,14 @@ is shown in both orders, in separate calls. Chance is 50%.
 T1 is run twice: once on `text` and once on `text_levelled`. Where the two are
 identical for a pair, the second run reuses the first.
 
-**T2. Preference (described, not scored).** Same display. Prompt: which is the
-better writing, A or B, and why, in at most 50 words. Report how often the model
-prefers the later text, by author and by change type.
+**T2. Preference (described, not scored).** Same display, in both orders. Prompt:
+which is the better writing, A or B, and why, in at most 50 words. The prompt does
+not say that one version is a revision. Report how often the model prefers the later
+text, by author and by change type.
+
+The prompts are in `src/prompts.py`. Each shows the two versions as "Version A" and
+"Version B" and nothing else about them. A reply is read from its first line; a call
+with no readable answer counts as wrong and is reported.
 
 **T3. Spot the author (stretch).** Three options: the early text, the author's
 revision, and a model-written revision of the early text. Can the model pick the
@@ -199,7 +204,7 @@ one such route.
 
 | Risk | Control |
 |---|---|
-| The passage is memorized | A recognition probe per passage (name the author and work if you recognize it). Report T1 separately for recognized and unrecognized passages, and for famous against not famous. |
+| The passage is memorized | A recognition probe per passage (name the author and work if you recognize it). It shows both versions; a pair counts as recognized if the author is named, by the patterns in `data/works.json`. Report T1 separately for recognized and unrecognized passages, and for famous against not famous. |
 | Answer depends on position | Show both orders. Report accuracy that is correct in both. |
 | Length gives it away | Baselines that always pick the longer, or the shorter, version, per author. Report how often the later version is longer among all candidates of each work, not only the sampled pairs. |
 | Spelling or punctuation gives it away | Normalize as in section 2.2. Add a simple classifier on surface features (length, punctuation counts, elisions, capitals) as a baseline. |
@@ -219,9 +224,22 @@ cue already reaches about 90% for Whitman (commas) and Coleridge, after levellin
 Punctuation is the author's and is not levelled; instead each author's bar is shown
 beside the model's score wherever that score appears (owner's decision, 2026-11-22).
 
+The baselines are in `src/baselines.py`: always the longer or the shorter version; the
+best single cue, chosen on the author's own pairs or on the other authors'; a
+logistic regression on the surface counts and one on word unigrams and bigrams, each
+cross-validated within the author and trained on the other authors. The bar is the
+best of these on the same pairs. Built in milestone 3, the within-author models reach
+96% for Whitman and 89% for Coleridge and James, so beside the bar the summary shows a
+**transfer bar**: the best baseline fitted without the author's own pairs, since a
+model sees no labelled pairs either (`docs/milestone-3-report.md`, section 5).
+
 ## 6. Scoring and reporting
 
 - Report per author first. Pooled numbers come second.
+- A pair's T1 score is the mean of its two calls (1 for the later version, 0 for the
+  earlier one or no answer), so position bias alone cannot lift it above 50%.
+  Accuracy is the mean over pairs. A score is "clearly above" a bar when the lower
+  end of its interval is above it.
 - T1 accuracy with bootstrap confidence intervals: per author, per genre, per change
   type, overall, and split by recognized against unrecognized.
 - T1 on `text` beside T1 on `text_levelled`.
@@ -245,12 +263,17 @@ beside the model's score wherever that score appears (owner's decision, 2026-11-
 - The 20 pairs of milestone 1 were chosen by hand. They are scored only if the
   random draw selects them.
 - Each call is short: two passages in, at most about 50 words out. With both orders,
-  two tasks, T1 on two text variants, and the recognition probe, that is up to about
-  2,100 short calls per model for 300 pairs.
+  two tasks, T1 on two text variants, and the recognition probe, that is 7 calls per
+  pair: 1,827 for the 261 pairs, of which 1,549 are distinct requests (for 139 pairs
+  the levelled text is the plain text, and the reply is reused).
+- Before a run, `src/run.py` writes its cost estimate to `results/run_log.md` and
+  refuses a run estimated above `--max-cost` (default $2.00). The Batches API halves
+  the price.
 - Start with models that need no new spend. API keys in `.env` are optional and
   only for adding other vendors' models later.
-- Cache every model response on disk, keyed by model, prompt, and pair, so a rerun
-  costs nothing.
+- Cache every model response on disk, keyed by a hash of the whole request, so a
+  rerun costs nothing and an interrupted run resumes. The cache is not in git;
+  `results/judgments.csv`, rebuilt from it, is.
 
 ## 8. Milestones
 
@@ -277,8 +300,10 @@ beside the model's score wherever that score appears (owner's decision, 2026-11-
      Gutenberg #177 at the sampled James passages. If #177 follows that edition, its
      `edition` field says so and says how this was established; `edition_stated`
      stays false, because the file itself still names no edition.
-3. **Harness.** Prompts, a runner with caching and resume, the per-author baselines,
-   the held-out n-gram classifier, the scoring script, and tests.
+3. **Harness.** Done on 2026-11-22. Prompts, a runner with caching, resume, batches
+   and a cost check, the per-author baselines with the held-out n-gram classifier,
+   the scoring script, and tests. No model was called: there is no API key. See
+   `docs/milestone-3-report.md`.
 4. **Runs.** The models available without new spend first, then others.
 5. **Results page and methods note.** A static page in `site/` and a one-page
    methods note with limitations. The methods note cites the closest existing work
@@ -310,7 +335,9 @@ beside the model's score wherever that score appears (owner's decision, 2026-11-
 - No James passage is famous (*The American* is not quoted on Wikiquote), so in James's
   results fame cannot be separated from author; the recognition probe has to do that.
 - Surface cues are strong within one author. A model that recognizes the author or
-  the period can use them.
+  the period can use them. Fitted within an author, a surface-count model picks the
+  later version in 96% of Whitman pairs and 89% of Coleridge and James pairs.
+- Each prompt has one wording. How much scores depend on the wording is untested.
 - A model can pick the later text by dating it. Levelling the spelling removes one
   clue to date. Vocabulary and syntax remain.
 - The pilot is all English and all older texts.
