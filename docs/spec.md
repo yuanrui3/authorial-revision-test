@@ -216,8 +216,9 @@ one such route.
 | The transcription has errors | Compare a sample of passages with the scan images named in `scan_pages`, or with a second transcription, and set `transcription_checked`. A passage with a known slip is dropped. Second transcriptions: Wikisource and Gutenberg #1322 for Whitman; the Frankenstein Variorum for Shelley, publishing agreement figures only; for Coleridge, whatever a bounded search finds (section 8). |
 | The edition of a source is not stated | Report results with and without sources marked `edition_stated: false`. |
 
-A model result only counts if it beats the best surface baseline for that author,
-the n-gram classifier included.
+A model result is judged against the best surface baseline for that author, the
+n-gram classifier included, and against the transfer bar described below; it gets a
+verdict against each (owner's decision, 2026-11-22).
 Surface cues were weak across authors and strong within one in the pilot, so a
 pooled baseline would set the bar too low. In the milestone 2 sample the best single
 cue already reaches about 90% for Whitman (commas) and Coleridge, after levelling.
@@ -229,9 +230,13 @@ best single cue, chosen on the author's own pairs or on the other authors'; a
 logistic regression on the surface counts and one on word unigrams and bigrams, each
 cross-validated within the author and trained on the other authors. The bar is the
 best of these on the same pairs. Built in milestone 3, the within-author models reach
-96% for Whitman and 89% for Coleridge and James, so beside the bar the summary shows a
-**transfer bar**: the best baseline fitted without the author's own pairs, since a
-model sees no labelled pairs either (`docs/milestone-3-report.md`, section 5).
+96% for Whitman and 89% for Coleridge and James. So there is also a **transfer bar**:
+the best baseline fitted without the author's own pairs, since a model sees no
+labelled pairs either (`docs/milestone-3-report.md`, section 5). Every T1 score gets
+two verdicts, one against each bar: "clearly above" (the lower end of its interval is
+above the bar), "above, within noise", or "not above". Neither replaces the other.
+Beating the bar means beating every shallow cue measured here; beating the transfer
+bar means beating the cues a model could use without labelled pairs.
 
 ## 6. Scoring and reporting
 
@@ -304,7 +309,12 @@ model sees no labelled pairs either (`docs/milestone-3-report.md`, section 5).
    and a cost check, the per-author baselines with the held-out n-gram classifier,
    the scoring script, and tests. No model was called: there is no API key. See
    `docs/milestone-3-report.md`.
-4. **Runs.** The models available without new spend first, then others.
+4. **Runs.** The owner's plan (2026-11-22): an Anthropic API key in `.env`; a smoke
+   run of Haiku 5.5 on two pairs per author; then all pairs by batch for Haiku 5.5
+   (about $0.05) and Sonnet 5.5 (about $1.09), both with thinking off. Opus 5.5 runs
+   at effort `low`, and only after the owner approves an estimate based on the
+   measured replies (about $6.83 by batch before measurement). Then a qualitative
+   summary of the T2 reasons.
 5. **Results page and methods note.** A static page in `site/` and a one-page
    methods note with limitations. The methods note cites the closest existing work
    listed in `docs/prior-art.md` and compares the T2 result with it.

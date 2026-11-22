@@ -1,6 +1,6 @@
 # Results summary
 
-Written by `src/score.py` from `data/pairs/pairs.jsonl`, `results/judgments.csv` and the baselines (`src/baselines.py`). Do not edit by hand. Percentages are per pair: each pair is shown in both orders and scores the mean of its two calls (chance 50%). The bar is the best baseline on the same pairs; the transfer bar is the best baseline fitted without that author's pairs. A bar at 85% or more is marked with a warning sign (!).
+Written by `src/score.py` from `data/pairs/pairs.jsonl`, `results/judgments.csv` and the baselines (`src/baselines.py`). Do not edit by hand. Percentages are per pair: each pair is shown in both orders and scores the mean of its two calls (chance 50%). Every T1 score has two verdicts. The bar is the best baseline on the same pairs, including models trained on the author's own labelled pairs. The transfer bar is the best baseline fitted without that author's pairs; a model sees no labelled pairs either. "Clearly above" means the lower end of the 95% interval is above the bar. A bar at 85% or more is marked with a warning sign (!).
 
 ## The bars
 

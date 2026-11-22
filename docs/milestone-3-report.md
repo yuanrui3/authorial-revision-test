@@ -222,6 +222,11 @@ scores for every author, on both variants.
 
 ## 8. Decisions for the owner before milestone 4
 
+The owner settled all three on 2026-11-22 (`docs/decisions.md`). Every T1 score now
+gets a verdict against both bars (1c); `src/score.py` was changed to match. Haiku 5.5
+and then Sonnet 5.5 run first, with an API key the owner adds to `.env` (2, as
+proposed). Thinking stays off, and Opus would run at low effort (3, as proposed).
+
 1. **Which bar decides whether a score counts?**
    - The spec's bar is the best baseline per author. Here that includes models trained
      on the same author's labelled pairs, which reach about 90% for Coleridge, Whitman

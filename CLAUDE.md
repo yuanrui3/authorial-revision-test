@@ -101,8 +101,12 @@ Within one author the surface baselines reach 96% (Whitman) and 89% (Coleridge,
 James), so the summary also shows a transfer bar, fitted without the author's pairs.
 No model has been called: there is no key in `.env`.
 
-Next is milestone 4: runs. The owner first decides which bar counts, which models to
-run and how to pay, and the thinking settings (report section 8).
+The owner settled the report's three questions the same day. Every T1 score gets a
+verdict against both bars. Milestone 4 runs Haiku 5.5 and then Sonnet 5.5 by batch,
+with thinking off, once the owner has put an API key in `.env`. Opus 5.5 at low
+effort waits for the owner's approval of its measured estimate.
+
+Next is milestone 4: runs.
 
 Rebuild order after any change: `src/candidates.py`, `src/transcheck.py`,
 `src/sample.py`, `src/editioncheck.py`, `src/build.py`, then `src/baselines.py` and

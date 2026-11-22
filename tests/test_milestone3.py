@@ -406,3 +406,20 @@ def test_committed_baselines_reproduce_from_pairs(tmp_path):
         with open(str(tmp_path / mine), encoding="utf-8") as a, \
                 open(os.path.join(ROOT, "results", theirs), encoding="utf-8") as b:
             assert a.read() == b.read(), theirs
+
+
+def test_every_t1_score_gets_a_verdict_against_both_bars(tmp_path):
+    assert score.verdict(0.80, 0.70, 0.65) == "clearly above"
+    assert score.verdict(0.70, 0.60, 0.65) == "above, within noise"
+    assert score.verdict(0.60, 0.50, 0.65) == "not above"
+    results = tmp_path / "results"
+    results.mkdir()
+    baselines.main(["--out", str(results / "baselines.csv"), "--out-pairs", str(results / "baseline_pairs.csv")])
+    run.main(["--model", "fake-longer", "--tasks", "t1", "--per-author", "5", "--judgments", str(tmp_path / "j.csv"),
+              "--cache", str(tmp_path / "cache")], progress=lambda *a: None)
+    score.main(["--judgments", str(tmp_path / "j.csv"), "--results", str(results)])
+    with open(str(results / "scores_t1.csv"), encoding="utf-8") as handle:
+        rows = list(csv.DictReader(handle))
+    assert rows and all(r["verdict"] and r["transfer_verdict"] for r in rows)
+    summary = (results / "summary.md").read_text(encoding="utf-8")
+    assert "Against the transfer bar" in summary

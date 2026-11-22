@@ -26,12 +26,19 @@ above 50% on its own. Accuracy is the mean over pairs (chance 50%); "both
 orders" is the share of pairs answered right both times (chance 25%). Intervals
 come from resampling pairs.
 
-The bar. For each group, the bar is the best baseline on the same pairs and the
-same text variant (docs/spec.md section 5). A model's score counts only if it
-is above the bar; "clearly" means the lower end of its interval is above too.
-The transfer bar is the best baseline fitted without the group's own author
-(the "other authors" baselines). It is the fairer comparison for a model, which
-sees no labelled pairs, and it is shown beside the bar, not instead of it.
+Two bars, two verdicts (owner's decision, 2026-11-22). For each group and text
+variant:
+
+- the bar is the best baseline on the same pairs (docs/spec.md section 5),
+  including models trained on the author's own labelled pairs. Beating it
+  means beating every shallow cue this benchmark measures;
+- the transfer bar is the best baseline fitted without the group's own author
+  (the "other authors" baselines). A model sees no labelled pairs either, so
+  beating it means doing better than cues that need none.
+
+Every T1 score gets a verdict against each: "clearly above" when the lower end
+of its interval is above the bar, "above, within noise" when only the point is,
+and "not above". Neither verdict replaces the other.
 """
 
 import argparse
@@ -205,7 +212,9 @@ def score(pairs, rows, per_pair, labels, works):
                 b, b_name = bar(per_pair, variant, scored)
                 tb, tb_name = bar(per_pair, variant, scored, TRANSFER)
                 t1.append(dict(s, model=model, variant=variant, kind=kind, group=group, bar=b, bar_baseline=b_name,
-                               transfer_bar=tb, transfer_baseline=tb_name))
+                               verdict=verdict(s["accuracy"], s["ci_low"], b), transfer_bar=tb,
+                               transfer_baseline=tb_name,
+                               transfer_verdict=verdict(s["accuracy"], s["ci_low"], tb)))
             s = t2_summary(judged, ids, "%s:t2:%s" % (model, group))
             if s["pairs"]:
                 t2.append(dict(s, model=model, kind=kind, group=group))
@@ -250,9 +259,12 @@ def summary(pairs, t1, t2, rec, per_pair, labels, details):
     lines = ["# Results summary", "",
              "Written by `src/score.py` from `data/pairs/pairs.jsonl`, `results/judgments.csv` and the "
              "baselines (`src/baselines.py`). Do not edit by hand. Percentages are per pair: each pair is shown "
-             "in both orders and scores the mean of its two calls (chance 50%%). The bar is the best baseline on "
-             "the same pairs; the transfer bar is the best baseline fitted without that author's pairs. A bar "
-             "at %d%% or more is marked with a warning sign (!)." % (100 * NEAR_CEILING), ""]
+             "in both orders and scores the mean of its two calls (chance 50%%). Every T1 score has two "
+             "verdicts. The bar is the best baseline on the same pairs, including models trained on the "
+             "author's own labelled pairs. The transfer bar is the best baseline fitted without that author's "
+             "pairs; a model sees no labelled pairs either. \"Clearly above\" means the lower end of the 95%% "
+             "interval is above the bar. A bar at %d%% or more is marked with a warning sign (!)."
+             % (100 * NEAR_CEILING), ""]
     authors = []
     for p in pairs:
         if p["author"] not in authors:
@@ -280,8 +292,9 @@ def summary(pairs, t1, t2, rec, per_pair, labels, details):
         return "\n".join(lines)
     for model in models:
         lines += ["## %s" % model, "", "### T1, direction", "",
-                  "| Group | Pairs | `text` | Bar | Verdict | `text_levelled` | Bar | Verdict | Both orders, `text` | "
-                  "Picks A | No answer |", "|---|---|---|---|---|---|---|---|---|---|---|"]
+                  "| Group | Pairs | `text` | Against the bar | Against the transfer bar | `text_levelled` | "
+                  "Against the bar | Against the transfer bar | Both orders, `text` | Picks A | No answer |",
+                  "|---|---|---|---|---|---|---|---|---|---|---|"]
         rows = [r for r in t1 if r["model"] == model]
         keyed = dict(((r["kind"], r["group"], r["variant"]), r) for r in rows)
         order = [("author", a) for a in authors] + [("all", "all pairs"), ("editions", "both editions stated")]
@@ -291,15 +304,14 @@ def summary(pairs, t1, t2, rec, per_pair, labels, details):
             a, b = keyed.get((kind, group, "text")), keyed.get((kind, group, "levelled"))
             if not a:
                 continue
-            cells = ["%s [%s, %s]" % (pct(a["accuracy"]), pct(a["ci_low"]), pct(a["ci_high"])),
-                     "%s%s" % (pct(a["bar"]), " (!)" if a["bar"] >= NEAR_CEILING else ""),
-                     verdict(a["accuracy"], a["ci_low"], a["bar"])]
-            if b:
-                cells += ["%s [%s, %s]" % (pct(b["accuracy"]), pct(b["ci_low"]), pct(b["ci_high"])),
-                          "%s%s" % (pct(b["bar"]), " (!)" if b["bar"] >= NEAR_CEILING else ""),
-                          verdict(b["accuracy"], b["ci_low"], b["bar"])]
-            else:
-                cells += ["", "", ""]
+            cells = []
+            for r in (a, b):
+                if not r:
+                    cells += ["", "", ""]
+                    continue
+                cells += ["%s [%s, %s]" % (pct(r["accuracy"]), pct(r["ci_low"]), pct(r["ci_high"])),
+                          "%s, bar %s%s" % (r["verdict"], pct(r["bar"]), " (!)" if r["bar"] >= NEAR_CEILING else ""),
+                          "%s, bar %s" % (r["transfer_verdict"], pct(r["transfer_bar"]))]
             label = group if kind in ("author", "all", "editions") else "%s: %s" % (kind.replace("_", " "), group)
             lines.append("| %s | %d | %s | %s | %s | %s |" % (label, a["pairs"], " | ".join(cells), pct(a["both_orders"]),
                                                            pct(a["picks_a"]), a["unanswered"]))
@@ -320,7 +332,7 @@ def summary(pairs, t1, t2, rec, per_pair, labels, details):
 
 
 T1_FIELDS = ["model", "variant", "kind", "group", "pairs", "accuracy", "ci_low", "ci_high", "both_orders", "picks_a",
-             "unanswered", "bar", "bar_baseline", "transfer_bar", "transfer_baseline"]
+             "unanswered", "bar", "bar_baseline", "verdict", "transfer_bar", "transfer_baseline", "transfer_verdict"]
 T2_FIELDS = ["model", "kind", "group", "pairs", "prefers_later", "ci_low", "ci_high", "later_both_orders",
              "earlier_both_orders", "picks_a", "unanswered"]
 REC_FIELDS = ["model", "author", "pairs", "author_named", "work_named"]
