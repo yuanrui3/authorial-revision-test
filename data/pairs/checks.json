@@ -145,12 +145,15 @@
    "date": "2026-11-22",
    "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match.",
    "late_scan": "read against the scan, Wikisource djvu page(s) 312, 313, on 2026-11-22; matches word for word (spaced contractions joined by the house-style rule)"
-  },
+  }
+ },
+ "dropped": {
   "james-the-american-c1733": {
    "checked_by_hand": true,
    "date": "2026-11-22",
    "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match.",
-   "late_scan": "read against the scan, Wikisource djvu page(s) 411, 412, on 2026-11-22; matches word for word (spaced contractions joined by the house-style rule)"
+   "late_scan": "read against the scan, Wikisource djvu page(s) 411, 412, on 2026-11-22; matches word for word (spaced contractions joined by the house-style rule)",
+   "dropped": "2026-11-22: left the sample because the early side has a transcription slip ('adversary was not shot'; the 1877 and 1907 editions read 'no shot'), found by comparing Gutenberg #177 with the 1877 scan. Reading against the raw file could not catch it."
   }
  }
 }

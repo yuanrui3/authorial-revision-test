@@ -1,0 +1,1073 @@
+{
+ "source": "ia_american1877",
+ "compared_with": "pg177",
+ "pairs": {
+  "james-the-american-c0013": {
+   "found": true,
+   "words": 77,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c0033": {
+   "found": true,
+   "words": 43,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c0034": {
+   "found": true,
+   "words": 171,
+   "agreement": 0.9767,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "unfeatured",
+     "ocr": "unfeatthe american 138 ured",
+     "context": "hardly more expressive than the"
+    },
+    {
+     "kind": "word",
+     "gutenberg": "scant",
+     "ocr": "little",
+     "context": "image of shabby gentility his"
+    },
+    {
+     "kind": "word",
+     "gutenberg": "even",
+     "ocr": "",
+     "context": "the spirit of nice habits"
+    }
+   ]
+  },
+  "james-the-american-c0092": {
+   "found": true,
+   "words": 72,
+   "agreement": 0.9396,
+   "disagreements": [
+    {
+     "kind": "form",
+     "gutenberg": "shouldn",
+     "ocr": "should n",
+     "context": "you learned my language why"
+    },
+    {
+     "kind": "ocr",
+     "gutenberg": "laugh",
+     "ocr": "langh",
+     "context": "yours and his frank friendly"
+    },
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "2 18 the american",
+     "context": "the jest only if we"
+    }
+   ]
+  },
+  "james-the-american-c0100": {
+   "found": true,
+   "words": 50,
+   "agreement": 0.9703,
+   "disagreements": [
+    {
+     "kind": "form",
+     "gutenberg": "haven",
+     "ocr": "have n",
+     "context": "know you have changed you"
+    }
+   ]
+  },
+  "james-the-american-c0155": {
+   "found": true,
+   "words": 171,
+   "agreement": 0.9796,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "oh",
+     "ocr": "",
+     "context": ""
+    },
+    {
+     "kind": "form",
+     "gutenberg": "wouldn",
+     "ocr": "would n",
+     "context": "oh no you"
+    },
+    {
+     "kind": "form",
+     "gutenberg": "wouldn",
+     "ocr": "would n",
+     "context": "but you wouldn t you"
+    }
+   ]
+  },
+  "james-the-american-c0164": {
+   "found": true,
+   "words": 47,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c0337": {
+   "found": true,
+   "words": 81,
+   "agreement": 0.963,
+   "disagreements": [
+    {
+     "kind": "form",
+     "gutenberg": "high pitched",
+     "ocr": "highpitched",
+     "context": "full force of an extraordinarily"
+    },
+    {
+     "kind": "form",
+     "gutenberg": "presently",
+     "ocr": "pres ently",
+     "context": "voice newman gazed and attended"
+    }
+   ]
+  },
+  "james-the-american-c0374": {
+   "found": true,
+   "words": 77,
+   "agreement": 0.9935,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "i",
+     "ocr": "",
+     "context": ""
+    }
+   ]
+  },
+  "james-the-american-c0381": {
+   "found": true,
+   "words": 78,
+   "agreement": 0.8125,
+   "disagreements": [
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "owe you then with the frame asked newman t will make in all three thousand francs said the old man smiling agreeably but folding his hands in instinctive suppliance can you give me a receipt t",
+     "context": "i"
+    }
+   ]
+  },
+  "james-the-american-c0425": {
+   "found": true,
+   "words": 78,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c0501": {
+   "found": true,
+   "words": 60,
+   "agreement": 0.9752,
+   "disagreements": [
+    {
+     "kind": "form",
+     "gutenberg": "whalebones",
+     "ocr": "whale bones",
+     "context": "court or selling buttons and"
+    }
+   ]
+  },
+  "james-the-american-c0559": {
+   "found": true,
+   "words": 57,
+   "agreement": 0.9825,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "sulpice",
+     "ocr": "sulpicé",
+     "context": "of the church of st"
+    }
+   ]
+  },
+  "james-the-american-c0600": {
+   "found": true,
+   "words": 125,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c0614": {
+   "found": true,
+   "words": 126,
+   "agreement": 0.9804,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "figures",
+     "ocr": "figares",
+     "context": "tarnished on the top the"
+    },
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "108 the american",
+     "context": "sort of shield on which"
+    }
+   ]
+  },
+  "james-the-american-c0715": {
+   "found": true,
+   "words": 42,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c0739": {
+   "found": true,
+   "words": 94,
+   "agreement": 0.9579,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "i",
+     "ocr": "",
+     "context": ""
+    },
+    {
+     "kind": "ocr",
+     "gutenberg": "madame",
+     "ocr": "matame",
+     "context": "go again and listen to"
+    },
+    {
+     "kind": "ocr",
+     "gutenberg": "i",
+     "ocr": "the american 135 t",
+     "context": "her sorrows and her bruises"
+    }
+   ]
+  },
+  "james-the-american-c0776": {
+   "found": true,
+   "words": 50,
+   "agreement": 0.98,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "much",
+     "ocr": "mugh",
+     "context": "you i should like very"
+    }
+   ]
+  },
+  "james-the-american-c0790": {
+   "found": true,
+   "words": 95,
+   "agreement": 0.9841,
+   "disagreements": [
+    {
+     "kind": "form",
+     "gutenberg": "m imposez",
+     "ocr": "mimposez",
+     "context": "that i envy you vous"
+    }
+   ]
+  },
+  "james-the-american-c0810": {
+   "found": true,
+   "words": 44,
+   "agreement": 0.9663,
+   "disagreements": [
+    {
+     "kind": "form",
+     "gutenberg": "someone",
+     "ocr": "some one",
+     "context": "luck for me i hope"
+    }
+   ]
+  },
+  "james-the-american-c0828": {
+   "found": true,
+   "words": 132,
+   "agreement": 0.9888,
+   "disagreements": [
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "the american 157",
+     "context": "the longest that newman had"
+    }
+   ]
+  },
+  "james-the-american-c0830": {
+   "found": true,
+   "words": 166,
+   "agreement": 0.976,
+   "disagreements": [
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "158 the american",
+     "context": "loved child he stood watching"
+    },
+    {
+     "kind": "form",
+     "gutenberg": "i am",
+     "ocr": "iam",
+     "context": "you as for my happiness"
+    },
+    {
+     "kind": "ocr",
+     "gutenberg": "right",
+     "ocr": "rght",
+     "context": "course you have a perfect"
+    }
+   ]
+  },
+  "james-the-american-c0860": {
+   "found": true,
+   "words": 91,
+   "agreement": 0.9677,
+   "disagreements": [
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "had with her t",
+     "context": "i"
+    },
+    {
+     "kind": "ocr",
+     "gutenberg": "is",
+     "ocr": "18",
+     "context": "de cachet my mother therefore"
+    }
+   ]
+  },
+  "james-the-american-c0905": {
+   "found": true,
+   "words": 57,
+   "agreement": 0.9912,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "oh",
+     "ocr": "",
+     "context": ""
+    }
+   ]
+  },
+  "james-the-american-c0906": {
+   "found": true,
+   "words": 85,
+   "agreement": 0.9711,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "observation",
+     "ocr": "ob174 the american servation",
+     "context": "which a particular ray of"
+    }
+   ]
+  },
+  "james-the-american-c0964": {
+   "found": true,
+   "words": 151,
+   "agreement": 0.9901,
+   "disagreements": [
+    {
+     "kind": "form",
+     "gutenberg": "someone",
+     "ocr": "some one",
+     "context": "of humors and he wanted"
+    }
+   ]
+  },
+  "james-the-american-c1022": {
+   "found": true,
+   "words": 46,
+   "agreement": 0.9684,
+   "disagreements": [
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "196 the american",
+     "context": "to measure narrowly the extent"
+    }
+   ]
+  },
+  "james-the-american-c1037": {
+   "found": true,
+   "words": 69,
+   "agreement": 0.9855,
+   "disagreements": [
+    {
+     "kind": "word",
+     "gutenberg": "i",
+     "ocr": "t",
+     "context": "true she replied at last"
+    }
+   ]
+  },
+  "james-the-american-c1039": {
+   "found": true,
+   "words": 137,
+   "agreement": 0.9819,
+   "disagreements": [
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "200 the american",
+     "context": "leather and trophies of rusty"
+    },
+    {
+     "kind": "word",
+     "gutenberg": "i",
+     "ocr": "t",
+     "context": "from one to the other"
+    }
+   ]
+  },
+  "james-the-american-c1062": {
+   "found": true,
+   "words": 105,
+   "agreement": 0.9856,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "it is",
+     "ocr": "ttis",
+     "context": "far said m de bellegarde"
+    }
+   ]
+  },
+  "james-the-american-c1145": {
+   "found": true,
+   "words": 107,
+   "agreement": 0.8468,
+   "disagreements": [
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "have taken the liberty of noticing that you come often oh yes i come very often said newman laughing you need not have been very wide awake to notice that 224 the american t",
+     "context": "i"
+    },
+    {
+     "kind": "ocr",
+     "gutenberg": "deference",
+     "ocr": "deferencé",
+     "context": "face the old instinct of"
+    },
+    {
+     "kind": "ocr",
+     "gutenberg": "approachableness",
+     "ocr": "approachablehess",
+     "context": "probably of newman s unprecedented"
+    }
+   ]
+  },
+  "james-the-american-c1162": {
+   "found": true,
+   "words": 97,
+   "agreement": 0.9637,
+   "disagreements": [
+    {
+     "kind": "word",
+     "gutenberg": "if",
+     "ocr": "jf",
+     "context": "not a frenchwoman she said"
+    },
+    {
+     "kind": "form",
+     "gutenberg": "so in",
+     "ocr": "soin",
+     "context": "something let me tell you"
+    },
+    {
+     "kind": "ocr",
+     "gutenberg": "is",
+     "ocr": "2s",
+     "context": "own decent english way it"
+    }
+   ]
+  },
+  "james-the-american-c1187": {
+   "found": true,
+   "words": 178,
+   "agreement": 0.9861,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "uplifted",
+     "ocr": "up230 the american lifted",
+     "context": "for some time within the"
+    }
+   ]
+  },
+  "james-the-american-c1218": {
+   "found": true,
+   "words": 46,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c1234": {
+   "found": true,
+   "words": 172,
+   "agreement": 0.9739,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "i",
+     "ocr": "",
+     "context": ""
+    },
+    {
+     "kind": "ocr",
+     "gutenberg": "i",
+     "ocr": "ji",
+     "context": "continued i care very little"
+    },
+    {
+     "kind": "form",
+     "gutenberg": "i am",
+     "ocr": "iam",
+     "context": "have a brilliant worldly life"
+    },
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "the american 239",
+     "context": "glad you were different and"
+    }
+   ]
+  },
+  "james-the-american-c1254": {
+   "found": true,
+   "words": 157,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c1291": {
+   "found": true,
+   "words": 45,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c1318": {
+   "found": true,
+   "words": 86,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c1335": {
+   "found": true,
+   "words": 110,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c1393": {
+   "found": true,
+   "words": 85,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c1396": {
+   "found": true,
+   "words": 62,
+   "agreement": 0.976,
+   "disagreements": [
+    {
+     "kind": "form",
+     "gutenberg": "doesn",
+     "ocr": "does n",
+     "context": "the justice to suppose he"
+    }
+   ]
+  },
+  "james-the-american-c1411": {
+   "found": true,
+   "words": 104,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c1475": {
+   "found": true,
+   "words": 66,
+   "agreement": 0.9846,
+   "disagreements": [
+    {
+     "kind": "word",
+     "gutenberg": "a lamp",
+     "ocr": "",
+     "context": "could separate them knock over"
+    }
+   ]
+  },
+  "james-the-american-c1479": {
+   "found": true,
+   "words": 47,
+   "agreement": 0.9677,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "if",
+     "ocr": "",
+     "context": ""
+    },
+    {
+     "kind": "ocr",
+     "gutenberg": "is",
+     "ocr": "1s",
+     "context": "society said valentin besides it"
+    }
+   ]
+  },
+  "james-the-american-c1485": {
+   "found": true,
+   "words": 49,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c1492": {
+   "found": true,
+   "words": 41,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c1534": {
+   "found": true,
+   "words": 54,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c1580": {
+   "found": true,
+   "words": 145,
+   "agreement": 0.9795,
+   "disagreements": [
+    {
+     "kind": "form",
+     "gutenberg": "pocket handkerchief",
+     "ocr": "pockethandkerchief",
+     "context": "face very emphatically with his"
+    },
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "the american 305",
+     "context": "time newman was abreast of"
+    }
+   ]
+  },
+  "james-the-american-c1663": {
+   "found": true,
+   "words": 54,
+   "agreement": 0.9434,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "peace",
+     "ocr": "peacd",
+     "context": "i can t call it"
+    },
+    {
+     "kind": "form",
+     "gutenberg": "s death",
+     "ocr": "sdeath",
+     "context": "t call it peace it"
+    },
+    {
+     "kind": "word",
+     "gutenberg": "bye",
+     "ocr": "",
+     "context": "me bury myself so good"
+    }
+   ]
+  },
+  "james-the-american-c1721": {
+   "found": true,
+   "words": 69,
+   "agreement": 0.9116,
+   "disagreements": [
+    {
+     "kind": "form",
+     "gutenberg": "couldn",
+     "ocr": "could n",
+     "context": "said mrs tristram they really"
+    },
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "se goes oomme milaentnee the american 329",
+     "context": "t endure you any longer"
+    },
+    {
+     "kind": "form",
+     "gutenberg": "couldn",
+     "ocr": "could n",
+     "context": "quality in the abstract they"
+    }
+   ]
+  },
+  "james-the-american-c1756": {
+   "found": true,
+   "words": 48,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c1784": {
+   "found": true,
+   "words": 96,
+   "agreement": 0.949,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "know",
+     "ocr": "krow",
+     "context": "me up i don t"
+    },
+    {
+     "kind": "ocr",
+     "gutenberg": "her",
+     "ocr": "he",
+     "context": "pretty bad in justice to"
+    },
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "the american 347",
+     "context": "ought to know it they"
+    },
+    {
+     "kind": "form",
+     "gutenberg": "haven",
+     "ocr": "have n",
+     "context": "have made her suffer i"
+    }
+   ]
+  },
+  "james-the-american-c1823": {
+   "found": true,
+   "words": 140,
+   "agreement": 0.9823,
+   "disagreements": [
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "308 the american",
+     "context": "say that after what i"
+    },
+    {
+     "kind": "ocr",
+     "gutenberg": "say",
+     "ocr": "pay",
+     "context": "impudent but what can i"
+    }
+   ]
+  },
+  "james-the-american-c1843": {
+   "found": true,
+   "words": 138,
+   "agreement": 0.9892,
+   "disagreements": [
+    {
+     "kind": "form",
+     "gutenberg": "isn",
+     "ocr": "is n",
+     "context": "you overshoot the mark there"
+    }
+   ]
+  },
+  "james-the-american-c1844": {
+   "found": true,
+   "words": 50,
+   "agreement": 0.98,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "i",
+     "ocr": "ti",
+     "context": "cintré looked a little frightened"
+    }
+   ]
+  },
+  "james-the-american-c1854": {
+   "found": true,
+   "words": 144,
+   "agreement": 0.9759,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "i",
+     "ocr": "",
+     "context": ""
+    },
+    {
+     "kind": "form",
+     "gutenberg": "deepmere",
+     "ocr": "deep mere",
+     "context": "we should talk of lord"
+    },
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "the american 368",
+     "context": "live each as we can"
+    }
+   ]
+  },
+  "james-the-american-c1855": {
+   "found": true,
+   "words": 100,
+   "agreement": 0.825,
+   "disagreements": [
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "have things to reckon with that you don t know i mean i have feelings i must do as they force me i must i must they would haunt me otherwise she cried with vehemence they would kill me t",
+     "context": "i"
+    },
+    {
+     "kind": "ocr",
+     "gutenberg": "is",
+     "ocr": "73",
+     "context": "makes my blood boil that"
+    }
+   ]
+  },
+  "james-the-american-c1916": {
+   "found": true,
+   "words": 88,
+   "agreement": 0.9556,
+   "disagreements": [
+    {
+     "kind": "form",
+     "gutenberg": "objection",
+     "ocr": "objec tion",
+     "context": "most cases newman answered your"
+    },
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "378 the american",
+     "context": "see no connection between you"
+    },
+    {
+     "kind": "word",
+     "gutenberg": "of",
+     "ocr": "vf",
+     "context": "apologized to me for that"
+    }
+   ]
+  },
+  "james-the-american-c1921": {
+   "found": true,
+   "words": 68,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c1975": {
+   "found": true,
+   "words": 48,
+   "agreement": 0.9184,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "was",
+     "ocr": "wag",
+     "context": "a mild head shake he"
+    },
+    {
+     "kind": "form",
+     "gutenberg": "didn",
+     "ocr": "did n",
+     "context": "he knew things that he"
+    },
+    {
+     "kind": "form",
+     "gutenberg": "didn",
+     "ocr": "did n",
+     "context": "didn t and that he"
+    }
+   ]
+  },
+  "james-the-american-c1981": {
+   "found": true,
+   "words": 86,
+   "agreement": 0.9655,
+   "disagreements": [
+    {
+     "kind": "form",
+     "gutenberg": "say all",
+     "ocr": "sayall",
+     "context": "had had a chance to"
+    },
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "388 the american",
+     "context": "this aloud kindled two small"
+    }
+   ]
+  },
+  "james-the-american-c1998": {
+   "found": true,
+   "words": 158,
+   "agreement": 0.9779,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "i",
+     "ocr": "",
+     "context": "you have your idea and"
+    },
+    {
+     "kind": "form",
+     "gutenberg": "anyone",
+     "ocr": "any one",
+     "context": "for the living what is"
+    },
+    {
+     "kind": "form",
+     "gutenberg": "wouldn",
+     "ocr": "would n",
+     "context": "i was too young they"
+    }
+   ]
+  },
+  "james-the-american-c2047": {
+   "found": true,
+   "words": 52,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c2067": {
+   "found": true,
+   "words": 60,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c2073": {
+   "found": true,
+   "words": 84,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c2086": {
+   "found": true,
+   "words": 115,
+   "agreement": 0.9956,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "i",
+     "ocr": "",
+     "context": ""
+    }
+   ]
+  },
+  "james-the-american-c2090": {
+   "found": true,
+   "words": 72,
+   "agreement": 0.9467,
+   "disagreements": [
+    {
+     "kind": "word",
+     "gutenberg": "i",
+     "ocr": "t",
+     "context": "expression to the liveliest joy"
+    },
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "a7 i pe 418 the american",
+     "context": "in it and two days"
+    }
+   ]
+  },
+  "james-the-american-c2106": {
+   "found": true,
+   "words": 135,
+   "agreement": 0.989,
+   "disagreements": [
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "the american 427",
+     "context": "said to myself oh heaven"
+    }
+   ]
+  },
+  "james-the-american-c2136": {
+   "found": true,
+   "words": 43,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c2149": {
+   "found": true,
+   "words": 112,
+   "agreement": 0.9911,
+   "disagreements": [
+    {
+     "kind": "word",
+     "gutenberg": "is",
+     "ocr": "zs",
+     "context": "her grandchild damn it she"
+    }
+   ]
+  },
+  "james-the-american-c2159": {
+   "found": true,
+   "words": 84,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c2165": {
+   "found": true,
+   "words": 123,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c2193": {
+   "found": true,
+   "words": 74,
+   "agreement": 1.0,
+   "disagreements": []
+  },
+  "james-the-american-c2194": {
+   "found": true,
+   "words": 72,
+   "agreement": 0.966,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "beside",
+     "ocr": "bezide",
+     "context": "consolation of going to stand"
+    },
+    {
+     "kind": "word",
+     "gutenberg": "",
+     "ocr": "448 the american",
+     "context": "has not the right to"
+    }
+   ]
+  },
+  "james-the-american-c2250": {
+   "found": true,
+   "words": 160,
+   "agreement": 0.9906,
+   "disagreements": [
+    {
+     "kind": "form",
+     "gutenberg": "franco american",
+     "ocr": "francoamerican",
+     "context": "a convenient résumé of the"
+    }
+   ]
+  }
+ },
+ "summary": {
+  "pairs": 75,
+  "words": 6801,
+  "disagreements": {
+   "form": 28,
+   "ocr": 34,
+   "word": 31
+  }
+ }
+}

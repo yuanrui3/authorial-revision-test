@@ -48,7 +48,7 @@ object per line in `data/pairs/pairs.jsonl`.
   "late": {"same fields as early": ""},
   "change_types": ["cut", "expansion", "substitution", "reordering"],
   "word_counts": {"early": 0, "late": 0},
-  "fame": "famous | moderate | obscure",
+  "fame": "famous | not famous",
   "fame_evidence": "",
   "normalized": true,
   "checked_by_hand": false,
@@ -130,20 +130,23 @@ spelling is the easiest clue to a date.
 
 ### 2.3 Fame
 
-Fame is set by rule.
+Fame is set by rule, and it has two values.
 
 - **famous**: either version shares a run of eight or more words with a quotation on
   the English Wikiquote page for the work or its author.
-- **moderate**: not quoted there, but the work has its own Wikiquote page or section.
-- **obscure**: everything else.
+- **not famous**: everything else.
+
+Whether a model remembers a passage that is not quoted is measured by the
+recognition probe (section 5), passage by passage.
 
 The Wikiquote pages are raw sources like any other. They are cleared in
 `data/sources.md`, downloaded with checksums, and used only for matching.
 
-The 20 pilot pairs carry labels assigned by judgment. Milestone 2 applied the rule
-to every candidate. Applied, it sorts by work: *The American* has no Wikiquote page or
-section, so all James passages are obscure and no other passage is. A replacement is
-proposed in `docs/milestone-2-report.md`.
+Changed on 2026-11-22 (owner's decision). The first rule had three tiers, with
+"moderate" for a passage whose work has its own Wikiquote page or section and
+"obscure" for the rest. Applied in milestone 2, it sorted by work: *The American* has
+no page or section, so every James passage was obscure and no other passage could
+be. The 20 pilot pairs keep the labels assigned by judgment in milestone 1.
 
 ## 3. Sources
 
@@ -155,7 +158,7 @@ status and site terms.
 | Mary Shelley | *Frankenstein* | 1818 | 1831 | Prose | Both |
 | Samuel Taylor Coleridge | "The Rime of the Ancient Mariner" | 1798 | 1834 | Poetry | Both |
 | Walt Whitman | *Leaves of Grass* | 1855 (Whitman Archive) | 1891-92 (Whitman Archive) | Poetry | Both |
-| Henry James | *The American* | A text of 1877 to 1883 | New York Edition, 1907 | Prose | Late only |
+| Henry James | *The American* | A text of 1877 to 1883, not the 1877 first edition | New York Edition, 1907 | Prose | Late only |
 
 Rules for sources:
 
@@ -196,7 +199,7 @@ one such route.
 
 | Risk | Control |
 |---|---|
-| The passage is memorized | A recognition probe per passage (name the author and work if you recognize it). Report T1 separately for recognized and unrecognized passages, and by fame tier. |
+| The passage is memorized | A recognition probe per passage (name the author and work if you recognize it). Report T1 separately for recognized and unrecognized passages, and for famous against not famous. |
 | Answer depends on position | Show both orders. Report accuracy that is correct in both. |
 | Length gives it away | Baselines that always pick the longer, or the shorter, version, per author. Report how often the later version is longer among all candidates of each work, not only the sampled pairs. |
 | Spelling or punctuation gives it away | Normalize as in section 2.2. Add a simple classifier on surface features (length, punctuation counts, elisions, capitals) as a baseline. |
@@ -205,13 +208,16 @@ one such route.
 | Hand-picked features understate what shallow cues can do | A word n-gram classifier trained on the other authors and tested on the one held out, beside the hand-built rules. Earlier work on telling older from newer versions reached 58% to 74% with such models (`docs/prior-art.md`). |
 | Trivial pairs inflate scores | The substance filter in section 2.1. |
 | The prompt leaks the answer | No author, title, or edition in any prompt. |
-| The transcription has errors | Compare a sample of passages with the scan images named in `scan_pages`, or with a second transcription, and set `transcription_checked`. A passage with a known slip is dropped. |
+| The transcription has errors | Compare a sample of passages with the scan images named in `scan_pages`, or with a second transcription, and set `transcription_checked`. A passage with a known slip is dropped. Second transcriptions: Wikisource and Gutenberg #1322 for Whitman; the Frankenstein Variorum for Shelley, publishing agreement figures only; for Coleridge, whatever a bounded search finds (section 8). |
 | The edition of a source is not stated | Report results with and without sources marked `edition_stated: false`. |
 
 A model result only counts if it beats the best surface baseline for that author,
 the n-gram classifier included.
 Surface cues were weak across authors and strong within one in the pilot, so a
-pooled baseline would set the bar too low.
+pooled baseline would set the bar too low. In the milestone 2 sample the best single
+cue already reaches about 90% for Whitman (commas) and Coleridge, after levelling.
+Punctuation is the author's and is not levelled; instead each author's bar is shown
+beside the model's score wherever that score appears (owner's decision, 2026-11-22).
 
 ## 6. Scoring and reporting
 
@@ -219,7 +225,9 @@ pooled baseline would set the bar too low.
 - T1 accuracy with bootstrap confidence intervals: per author, per genre, per change
   type, overall, and split by recognized against unrecognized.
 - T1 on `text` beside T1 on `text_levelled`.
-- T1 against every baseline in section 5, per author.
+- T1 against every baseline in section 5, per author. The headline table carries
+  each author's best baseline in the same row as the model's score, with a warning
+  where that baseline is near 90%.
 - Every headline number with and without sources marked `edition_stated: false`.
 - T2 rate of preferring the later version, with the same splits, plus a short
   qualitative summary of the reasons models give. Set this rate beside published
@@ -256,6 +264,19 @@ pooled baseline would set the bar too low.
    transcription. The Frankenstein Variorum is not a source of text (its licences
    conflict); no early text of *The American* that states its edition was found.
    See `docs/milestone-2-report.md`.
+
+   Three checks followed, on the owner's decisions of 2026-11-22. All three were
+   done the same day (`docs/milestone-2-report.md`, section 10):
+   - Compare both Frankenstein texts word by word with the Frankenstein Variorum's
+     transcriptions. Publish agreement figures only; none of its text enters the
+     dataset.
+   - Make a bounded search, on Wikisource and Project Gutenberg, for a second
+     transcription of the 1798 and the 1834 "Ancient Mariner".
+   - Read the Internet Archive's terms in a browser. If they allow it, download the
+     OCR text of its 1877 Osgood scan (`jamesamerican`) and compare it with
+     Gutenberg #177 at the sampled James passages. If #177 follows that edition, its
+     `edition` field says so and says how this was established; `edition_stated`
+     stays false, because the file itself still names no edition.
 3. **Harness.** Prompts, a runner with caching and resume, the per-author baselines,
    the held-out n-gram classifier, the scoring script, and tests.
 4. **Runs.** The models available without new spend first, then others.
@@ -274,16 +295,20 @@ pooled baseline would set the bar too low.
   milestone 2 were all right.
 - A raw file is a transcription. Reading a pair against it cannot catch an error
   the transcriber made.
-- One source does not state its edition: James's early text, Gutenberg #177.
+- One source does not state its edition: James's early text, Gutenberg #177. A comparison
+  with the 1877 first edition shows it is a later printing, probably 1879 or 1883, which
+  already has a few of the readings James kept in 1907.
 - Copies of one edition can differ. The Whitman Archive and Wikisource transcribed
   different copies of the 1855 edition, and they differ in at least one line.
-- Transcriptions are checked against a second witness only for Whitman (all pairs)
-  and for eight James late sides. Shelley, Coleridge and James's early text have no
-  second witness yet.
+- Not every side has a second witness. Both sides are checked for all Whitman pairs
+  and for 74 of 75 Shelley pairs. James's early sides are checked against the OCR of
+  the 1877 scan, and seven late sides against the 1907 scans. Coleridge's 1798 sides are
+  checked against Wikisource and the scan, but his 1834 sides have no second witness.
 - Punctuation and wording cues stay after levelling: in the sample, the later
   Whitman version has more commas in 91% of pairs, and the later James version has
   more contractions in 75%.
-- Fame as defined sorts by work, so fame and author cannot be told apart in results.
+- No James passage is famous (*The American* is not quoted on Wikiquote), so in James's
+  results fame cannot be separated from author; the recognition probe has to do that.
 - Surface cues are strong within one author. A model that recognizes the author or
   the period can use them.
 - A model can pick the later text by dating it. Levelling the spelling removes one

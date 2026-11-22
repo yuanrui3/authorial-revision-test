@@ -365,9 +365,8 @@ def main(argv=None):
                   s["units_two_sided"], s["units_merging_blocks"], s["units_early_only"],
                   s["units_late_only"], s["windows_skipped"]))
         reasons = collections.Counter(r["reason"] for r in records if not r["eligible"])
-        print("    candidates %d, eligible %d (famous %d, moderate %d, obscure %d)" % (
-            len(records), len(eligible), *[sum(1 for r in eligible if r["fame"] == f)
-                                           for f in ("famous", "moderate", "obscure")]))
+        print("    candidates %d, eligible %d (famous %d)" % (
+            len(records), len(eligible), sum(1 for r in eligible if r["fame"] == "famous")))
         for reason, n in reasons.most_common():
             print("      %4d  %s" % (n, reason))
         for e_key, l_key, n, total in aligned["segments"]:

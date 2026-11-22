@@ -37,7 +37,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MANIFEST = os.path.join(ROOT, "data", "raw_manifest.json")
 RAW_DIR = os.path.join(ROOT, "data", "raw")
 
-PAUSE_SECONDS = {"file": 2.0, "mediawiki": 1.0}
+PAUSE_SECONDS = {"file": 2.0, "mediawiki": 1.0, "files": 2.0}
 TIMEOUT = 60
 MAX_TRIES = 4
 
@@ -118,6 +118,11 @@ def expand(manifest):
     for item in manifest["items"]:
         if item["kind"] == "file":
             records.append((item, "file", item["dest"], {"url": item["url"]}))
+        elif item["kind"] == "files":
+            # Several files under one base URL, each with its own checksum.
+            for f in item["files"]:
+                records.append((f, "files", item["dest_dir"] + "/" + f["file"],
+                                {"url": item["base_url"] + f["file"]}))
         elif item["kind"] == "mediawiki":
             for page in item["pages"]:
                 dest = item["dest_dir"] + "/" + page["file"]
@@ -196,7 +201,7 @@ def run(manifest, args, state):
         wait = PAUSE_SECONDS[kind] - (time.time() - last_fetch.get(kind, 0.0))
         if wait > 0:
             time.sleep(wait)
-        if kind == "file":
+        if kind in ("file", "files"):
             data = http_get(fetch_args["url"])
         else:
             data = fetch_mediawiki(fetch_args["api"], fetch_args["title"], fetch_args["oldid"])

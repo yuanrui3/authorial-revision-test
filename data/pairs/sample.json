@@ -1,13 +1,13 @@
 {
- "note": "Random draw of pairs per author (docs/spec.md section 7). 'order' is every eligible candidate in random order; the sample is the first 'cap' of each order that are not in 'removed'. Rebuilt by src/sample.py; 'removed' is edited by hand after a hand check, with the reason.",
+ "note": "Random draw of pairs per author (docs/spec.md section 7). 'order' is every eligible candidate in random order, kept once drawn; the sample is the first 'cap' of each order that are in neither 'removed' nor 'skipped'. 'skipped' lists candidates no longer eligible, with the reason. Rebuilt by src/sample.py; 'removed' is edited by hand after a hand check, with the reason.",
  "seed": 20261122,
  "cap": 75,
  "drawn": "2026-11-22",
- "candidates_sha256": "9f3683f0c7838cde47c56a4659e93891e9ec1c724d37195565c027bed4d7ac60",
+ "candidates_sha256": "72e84f49071dcf337731047bc4db391d92bf2ab54b0fa9958f132230daf8a00c",
  "works": {
   "shelley-frankenstein": {
    "author": "Mary Shelley",
-   "eligible": 84,
+   "eligible": 76,
    "order": [
     "shelley-frankenstein-c0027",
     "shelley-frankenstein-c0673",
@@ -330,7 +330,7 @@
   },
   "james-the-american": {
    "author": "Henry James",
-   "eligible": 527,
+   "eligible": 524,
    "order": [
     "james-the-american-c0164",
     "james-the-american-c1855",
@@ -862,5 +862,18 @@
    ]
   }
  },
- "removed": {}
+ "removed": {},
+ "skipped": {
+  "shelley-frankenstein-c0344": "known transcription slip or unresolved reading",
+  "shelley-frankenstein-c0260": "known transcription slip or unresolved reading",
+  "shelley-frankenstein-c0355": "known transcription slip or unresolved reading",
+  "shelley-frankenstein-c0098": "known transcription slip or unresolved reading",
+  "shelley-frankenstein-c0543": "known transcription slip or unresolved reading",
+  "shelley-frankenstein-c0603": "known transcription slip or unresolved reading",
+  "shelley-frankenstein-c0005": "known transcription slip or unresolved reading",
+  "shelley-frankenstein-c0696": "known transcription slip or unresolved reading",
+  "james-the-american-c1082": "known transcription slip or unresolved reading",
+  "james-the-american-c0635": "known transcription slip or unresolved reading",
+  "james-the-american-c1733": "known transcription slip or unresolved reading"
+ }
 }

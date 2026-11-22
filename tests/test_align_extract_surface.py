@@ -97,7 +97,8 @@ def test_pairs_files_obey_the_spec(path):
     assert len(ids) == len(set(ids))
     for pair in pairs:
         assert pair["genre"] in ("poetry", "prose")
-        assert pair["fame"] in ("famous", "moderate", "obscure")
+        # The pilot keeps milestone 1's three labels; the sample has two (spec 2.3).
+        assert pair["fame"] in ("famous", "moderate", "obscure", "not famous")
         assert set(pair["change_types"]) <= {"cut", "expansion", "substitution", "reordering"}
         for side in ("early", "late"):
             assert 40 <= pair["word_counts"][side] <= 200

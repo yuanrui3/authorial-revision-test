@@ -259,6 +259,13 @@ counts if it beats the best per-author baseline matters most for these two autho
 
 ## 8. Proposed changes before milestone 3
 
+The owner settled these on 2026-11-22 (`docs/decisions.md`). Fame becomes famous
+against not famous (1). Punctuation is not levelled, and each author's baseline is
+reported beside the score (2, the first option). The Variorum check and a bounded
+Rime search go ahead (3). The Internet Archive's terms are read first, then #177 is
+compared with the 1877 scan if they allow it (4). The note on the 1855 copies is
+already in the spec (5).
+
 1. **Replace the moderate and obscure tiers.** Either rank fame within each work
    (by the number of Wikiquote runs matched, say) or report only famous against
    not famous, next to the recognition probe.
@@ -278,3 +285,69 @@ counts if it beats the best per-author baseline matters most for these two autho
 No benchmark model was called, so there is no run log entry. Two research
 subagents did the source tasks. The downloads were one Whitman Archive file and
 seven Wikiquote pages; 16 scan page images were viewed for checking and not kept.
+
+## 10. Checks after the owner's decisions, 2026-11-22
+
+The owner chose fame as famous or not famous, punctuation left as printed, and three
+checks before milestone 3. All three were done the same day.
+
+**Gutenberg #177 is not the 1877 first edition.**
+
+- The Internet Archive's terms were read in a browser. They allow research use, so
+  the OCR of the 1877 Osgood scan was fetched (with the owner's approval) and
+  compared with #177 at every sampled James passage (`src/editioncheck.py`).
+- Agreement is 97.6% word for word, and every disagreement was read. Most are OCR
+  noise and running heads.
+- One passage has two readings that 1877 lacks and the New York Edition has: "His
+  scant ill-made coat", where 1877 has "little", and "even though", where 1877 has
+  "though". So #177 probably follows a revised printing of 1879 or 1883, which
+  cannot be named without scans of those.
+- Two other spots are slips in #177, because 1877 and 1907 agree against it: "and
+  begun to unpin", and "Bellegarde's adversary was not shot" (both editions: "no
+  shot"). A third, "conversations", is unresolved.
+- `edition_stated` stays false, and the edition text now says what was found.
+
+**Frankenstein against the Frankenstein Variorum.**
+
+- 766 of 808 paragraphs of 1818 and 782 of 803 of 1831 were compared. There are
+  28 and 18 word disagreements in all.
+- Eight fall inside sampled passages. None can be settled without a scan, so they
+  are listed as unresolved.
+- Only figures and our own words are written out, never the Variorum's readings,
+  and a test checks that.
+
+**The 1798 Rime against Wikisource.** Wikisource's scan-backed transcription is
+validated on every page.
+
+- Over the whole poem, Wikisource and Gutenberg #9622 disagree in three words. The
+  1798 scan confirms #9622's "wither'd" and "dawn'd", so the validated Wikisource
+  text is wrong at both.
+- At the third, #9622 takes the reading of the 1798 printed errata.
+- No second transcription of the 1834 text exists on Wikisource or Gutenberg.
+
+**Effect on the sample.**
+
+- The 11 sampled passages with a slip or unresolved reading (3 James, 8 Shelley)
+  became ineligible. The sampler now keeps a drawn order, so each was replaced by
+  the next in that order and the rest of the sample did not move. The 11
+  replacements were read the same way, and they show no word disagreements.
+- One hand-checked pair left with them, so the hand check covers 27 of 261 pairs
+  (10.3%), all passed.
+- Eligible candidates are now 821: 76, 36, 185 and 524.
+- The surface cues barely moved. The best single cue per author still reaches 63%
+  for Shelley, 89% for Coleridge, 91% for Whitman and 75% for James; a rule from the
+  other authors averages 39%.
+
+**Transcription coverage now:**
+
+| | Early sides | Late sides | Both |
+|---|---|---|---|
+| Shelley | 74 | 75 | 74 |
+| Coleridge | 36 | 0 | 0 |
+| Whitman | 75 | 75 | 75 |
+| James | 75 | 7 | 7 |
+| All | 260 | 157 | 156 of 261 |
+
+Coleridge's 1834 sides and 68 of James's New York Edition sides are what remains
+unchecked. The New York Edition sides could be read against the Wikisource scans
+page by page, at about 1.5 pages per passage.

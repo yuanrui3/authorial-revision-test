@@ -6,8 +6,8 @@ Usage (from the project root):
     python3 -I src/fame.py          # summary of the Wikiquote pages per work
 
 A passage is "famous" if either version shares a run of eight or more words with
-the English Wikiquote page for its work or its author; "moderate" if not, but the
-work has its own Wikiquote page or section; "obscure" otherwise. The pages are
+the English Wikiquote page for its work or its author, and "not famous" otherwise
+(the owner's decision of 2026-11-22 replaced an earlier three-tier rule). The pages are
 the raw source wq_fame in data/raw_manifest.json, fetched at fixed revisions.
 They are used only for matching. No Wikiquote text enters the dataset.
 
@@ -75,7 +75,6 @@ class Fame(object):
         item = next(i for i in manifest["items"] if i["id"] == "wq_fame")
         by_title = dict((p["title"], p) for p in item["pages"])
         self.runs = {}
-        self.has_work = {}
         for work in works:
             runs = {}
             for title in work["wikiquote"]:
@@ -84,7 +83,6 @@ class Fame(object):
                 for run in ngrams(words(page_text(html))):
                     runs.setdefault(run, title)
             self.runs[work["id"]] = runs
-            self.has_work[work["id"]] = bool(work["wikiquote_has_work"])
 
     def label(self, work_id, early_text, late_text):
         """(fame, evidence): the label and, if famous, the page and the run matched."""
@@ -93,7 +91,7 @@ class Fame(object):
             for run in sorted(ngrams(words(text))):
                 if run in runs:
                     return "famous", "%s: %s" % (runs[run], " ".join(run))
-        return ("moderate" if self.has_work[work_id] else "obscure"), ""
+        return "not famous", ""
 
 
 def main(argv=None):
@@ -103,8 +101,8 @@ def main(argv=None):
     works = candidates.load_works()
     fame = Fame(works)
     for work in works:
-        print("%-26s pages %-55s runs %6d  own page or section: %s" % (
-            work["id"], ", ".join(work["wikiquote"]), len(fame.runs[work["id"]]), work["wikiquote_has_work"]))
+        print("%-26s pages %-55s runs %6d" % (
+            work["id"], ", ".join(work["wikiquote"]), len(fame.runs[work["id"]])))
     return 0
 
 

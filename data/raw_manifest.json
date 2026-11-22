@@ -96,7 +96,7 @@
       "bytes": 794196,
       "retrieved": "2026-11-14",
       "parser": "gutenberg_prose",
-      "edition": "Edition not stated by the transcription. The title area is dated 1877. A text earlier than the New York Edition; which printing is not established.",
+      "edition": "Edition not stated by the transcription; the title area is dated 1877. Not the 1877 Osgood first edition: compared with a scan of that edition (2026-11-22), it has later readings also found in the New York Edition, so it probably follows a revised printing of 1879 or 1883. Earlier than the New York Edition throughout.",
       "edition_stated": false
     },
     {
@@ -472,6 +472,398 @@
           "file": "james_henry.html",
           "sha256": "1bc7a5385735107ca0c3354c19713191e15eb708f29eb14387bc506a2e1a470c",
           "bytes": 61769,
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "ia_american1877",
+      "kind": "file",
+      "url": "https://archive.org/download/jamesamerican/jamesamerican_djvu.txt",
+      "landing": "https://archive.org/details/jamesamerican",
+      "dest": "ia_american1877/jamesamerican_djvu.txt",
+      "parser": "ocr_check_only",
+      "edition": "The American, Boston: James R. Osgood and Company, 1877 (first American book edition, 473 pp.), as stated on the item page. Internet Archive upload of Google Books scan pewYAAAAYAAJ; OCR by Tesseract.",
+      "edition_stated": true,
+      "use": "Check only: compared with Gutenberg #177 to establish which edition #177 follows. No text from this file enters the dataset.",
+      "licence": "Public Domain Mark 1.0 declared on the item page; Internet Archive terms of use (31 Dec 2014) allow scholarship and research, noninfringing use.",
+      "sha256": "bd0c4cd399a1c7f2218d27d4f1808ee8a8206002b6195b5031bb17e1b038ffef",
+      "bytes": 803957,
+      "retrieved": "2026-11-22"
+    },
+    {
+      "id": "fv_chapters",
+      "kind": "files",
+      "base_url": "https://raw.githubusercontent.com/FrankensteinVariorum/fv-data/2debfb706fbe0c1cc2c90b5a75d41b5591aef9c4/2023-variorum-chapters/",
+      "landing": "https://frankensteinvariorum.org",
+      "dest_dir": "fv_chapters",
+      "parser": "tei_variorum",
+      "edition": "Frankenstein Variorum transcriptions of the 1818 and 1831 editions (from the Pennsylvania Electronic Edition, corrected against print and facsimile editions); no copy is named.",
+      "edition_stated": false,
+      "use": "Check only: second transcription of Gutenberg #41445 and #42324. Only agreement figures are published; no Variorum text enters the dataset or any committed file.",
+      "licence": "Conflicting statements: site CC BY-NC 4.0; repository Unlicense; file headers CC BY-SA 3.0. See data/sources.md.",
+      "files": [
+        {
+          "file": "f1818_vol_1_chapter_i.xml",
+          "sha256": "b70352e98a3dff1cd39ce0e89d48c0e2a9c490ed7383f381f9811dfe4f661188",
+          "bytes": 51656,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_1_chapter_ii.xml",
+          "sha256": "bb19237ee08c1c9f6b8d176913dd8fa06434091f14c5f2b9e5fc038d1bfff21d",
+          "bytes": 46139,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_1_chapter_iii.xml",
+          "sha256": "d15e6fb5f5cbe426e91946032cbbe072b1fe8d5d435e9f6e0eb973ac482221a7",
+          "bytes": 48677,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_1_chapter_iv.xml",
+          "sha256": "914f61f15e8c7876d782c0040ac9de6386ba706e57a15f32546befb00d45d45f",
+          "bytes": 47800,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_1_chapter_v.xml",
+          "sha256": "cf52950c78297ebd16afbf0cdcfa9a7fbcb627d754b3537d2a1b465293eff1de",
+          "bytes": 63786,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_1_chapter_vi.xml",
+          "sha256": "e1567f598222be9104a7c3649b02ffe9b074d52d1cd839710810f7ac7539b3e8",
+          "bytes": 74139,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_1_chapter_vii.xml",
+          "sha256": "4c7d173a43a6007c4d95368b90ed5c3cb88e18d6e6bd73e4d1abf8ca08886a63",
+          "bytes": 65966,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_1_letter_i.xml",
+          "sha256": "3ae29bbb640352faae3120e897b172e1f8af4cd20f92ba36187ab4b9cf4fb9b1",
+          "bytes": 12212,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_1_letter_ii.xml",
+          "sha256": "f5372492c8db31728811eadda02f0bfbeaddcdac8fdaeb8601b82e2fb22d7a1a",
+          "bytes": 12292,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_1_letter_iii.xml",
+          "sha256": "e4b2f836c1063d6179d6567069767bb8dc0c941369e9cbe3a789529809c19e2e",
+          "bytes": 6482,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_1_letter_iv.xml",
+          "sha256": "1471593fe4ab82429a345264ed78942f31f1eea2a1853716b6c7358a772b77c1",
+          "bytes": 24190,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_1_preface.xml",
+          "sha256": "f497c1c132e2f3685562fbd55373c53ba9a95d725ff6ff6db21e82a52960ce6d",
+          "bytes": 12445,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_2_chapter_i.xml",
+          "sha256": "43323c99e3359112c8c21a7cc9d130f04221f63ef1f2875548152b22f064c37f",
+          "bytes": 45768,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_2_chapter_ii.xml",
+          "sha256": "6c903c8900916e607630baccf8280154b1d21e3b02df18731f036c3fc0e1b27b",
+          "bytes": 52953,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_2_chapter_iii.xml",
+          "sha256": "8007c68e2fd27af459dc6081fff7a7371f09211b2aaee233986a21eba66fe7d6",
+          "bytes": 63050,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_2_chapter_iv.xml",
+          "sha256": "de291e3e06aff6365683fd986b7b54f096c93b36abc22ead119223603c7961b1",
+          "bytes": 36693,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_2_chapter_ix.xml",
+          "sha256": "5e985437ca79a692f7b5db1a9f101c15e6e8f6cbdf04fc679479d70a32bdf007",
+          "bytes": 41055,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_2_chapter_v.xml",
+          "sha256": "d1a889abfc0485ce9764b4942efa53ea37e0d6f79fc240c68ef9dfdda584f965",
+          "bytes": 20494,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_2_chapter_vi.xml",
+          "sha256": "6135465fff1d78dfb18489e0a991188050277bcc9a58b412784ae927552b228c",
+          "bytes": 27044,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_2_chapter_vii.xml",
+          "sha256": "3f1d96f47486e5725c4ead07513ee27329251ac45f5449e27cf4673c53304dc7",
+          "bytes": 66683,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_2_chapter_viii.xml",
+          "sha256": "c909c73540f218556dadd2a46e89effbfc9b5a2f190a551cc4c8a210296196ae",
+          "bytes": 63211,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_3_chapter_i.xml",
+          "sha256": "b99f5457dc1cb211d1ab7c18afd43a59658f9b00c1aab4b8991224be626aca07",
+          "bytes": 48911,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_3_chapter_ii.xml",
+          "sha256": "f57c83d6ecb346799ebc78690dd11d356736d608204e1ecd1425b86d36b7ce56",
+          "bytes": 47660,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_3_chapter_iii.xml",
+          "sha256": "16bf38e8a92badd47d781e2d9ec90eac3534164c4a075e51c3b840ea90befd99",
+          "bytes": 65029,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_3_chapter_iv.xml",
+          "sha256": "176293ea109580374733f896be18165798ca6e2bc4457df260de16ab35cbadfa",
+          "bytes": 72217,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_3_chapter_v.xml",
+          "sha256": "2f384a2bad08d6c0e5b4b3eb4f696373e604f3a7a9cdc7ee17b8e41dc0cdf878",
+          "bytes": 66706,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_3_chapter_vi.xml",
+          "sha256": "96bec5453f28f9d23a5e5d359cab568600242ba0baf88376a88f657041bd11f2",
+          "bytes": 50819,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1818_vol_3_chapter_vii.xml",
+          "sha256": "c09b36b124d159745f52cb6857219841f50aa6d3c161db70ca593c0146869676",
+          "bytes": 166941,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_i.xml",
+          "sha256": "9055067d730c4a11a96bb3a518618b51e8c1bbf9eb73c865ac2c7136b7e02437",
+          "bytes": 14093,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_ii.xml",
+          "sha256": "f72a42055d8fd9844c009ba342ca4871eff42d518ce3d05e017ce297a96b930f",
+          "bytes": 27428,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_iii.xml",
+          "sha256": "01283fc438435449b7f70ddf4d5733d65437292f022ec5bae9e9942fd107f963",
+          "bytes": 44620,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_iv.xml",
+          "sha256": "3327cfcbe22754ce5fce30261dfdf6a86c39e36d0adc4a58c529f161a78fca8f",
+          "bytes": 46276,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_ix.xml",
+          "sha256": "21ed90b0ca50287e45af1d10434a2058a5d9cb23aca96205b53c3cb0def7dd18",
+          "bytes": 37820,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_v.xml",
+          "sha256": "13c5e04aaf6a452989106288b43d965ab6e7e90dfd9039c8e2cf516bbaa5d0fa",
+          "bytes": 47271,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_vi.xml",
+          "sha256": "de6d30a274a04c51d32fc682a5e27f80595f336af7aa45d5500646b397a6edab",
+          "bytes": 51367,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_vii.xml",
+          "sha256": "a831289e337dd7311afead892d39aaaed0ad99ddd986c662bebf174ded7ce1c8",
+          "bytes": 69389,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_viii.xml",
+          "sha256": "58348f1491f11ca7133241e820dd5f5e2038e6a87a56f6df9648564b86b14217",
+          "bytes": 56907,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_x.xml",
+          "sha256": "b83438e26f6d1b5d92e101ad251c20e144abb9203839163a02045de1e959a618",
+          "bytes": 49296,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_xi.xml",
+          "sha256": "51438f8584493b85d6abf0172cace9f66a03c69306a9028075a79fc9420f5989",
+          "bytes": 62247,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_xii.xml",
+          "sha256": "d2175bd45ceacb8dd334ec1d1edf741f8054e49ff21bfe52abea62e78cb6a0df",
+          "bytes": 36150,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_xiii.xml",
+          "sha256": "a68c1ca7b0055ed4516d0d04778f3b134d6025a178dee61d2a03b36de8031017",
+          "bytes": 19864,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_xiv.xml",
+          "sha256": "b6e36298806365a2b2063712c56124306d3909c6b758504ba87c2e189509c8f3",
+          "bytes": 26388,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_xix.xml",
+          "sha256": "23114e1d6894182cbec214334f664fc2d5af97e53a0d5435b54454583d93162b",
+          "bytes": 47589,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_xv.xml",
+          "sha256": "f6e4d8439e53a429041c27bc2f99864a9a3bc84b9ed7148b5b9b46e0b5c4784a",
+          "bytes": 65159,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_xvi.xml",
+          "sha256": "3457c4e5842b74ae44726212204c6781691b0bcfda607d33da9eb0b1f7affddb",
+          "bytes": 63204,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_xvii.xml",
+          "sha256": "b6eb305664e6cace42b00d901279621eb72b3733ccbdef24241cc3e0eac79599",
+          "bytes": 35037,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_xviii.xml",
+          "sha256": "5ca0748dccbe39d99ba55f11a08cdd0ff05448144092a715915ba45cdea6a16c",
+          "bytes": 43101,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_xx.xml",
+          "sha256": "b1fcd8ef18b2a634e26a9b72f844b875d73cfea20bb90096b32cb2772a5ee0bd",
+          "bytes": 64932,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_xxi.xml",
+          "sha256": "233c9fc17fd8062c0410623c021aa965601e6b7f5d10ad07c341d18a59f839b9",
+          "bytes": 67811,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_xxii.xml",
+          "sha256": "cf571f6892cbfc1f91b56a93ac42ff5f04ba272b67ff8bea6fd924fa39584644",
+          "bytes": 62745,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_xxiii.xml",
+          "sha256": "03d7a6d0258949bc6bce621f7eec1c2aafe9d0de77102062c2291ade9aaa9fb8",
+          "bytes": 50710,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_chapter_xxiv.xml",
+          "sha256": "5982a30dfd87028f837811deeacdc7598a13c963fe073ba8c08b154f51f79a81",
+          "bytes": 164917,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_introduction_preface.xml",
+          "sha256": "08dd8832e41147399d0a63947f94f356cdc0ed1edbeae662264b7c5f27685f34",
+          "bytes": 26092,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_letter_i.xml",
+          "sha256": "cba5d0215ed650b63cf008718bfc1d181732f29b72c403492f007a7818c82e5a",
+          "bytes": 11776,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_letter_ii.xml",
+          "sha256": "cd98d34ac93833a4431afa228f8f65cdf0ad2cc2d9d4ae1b8fb6540948cfd558",
+          "bytes": 13147,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_letter_iii.xml",
+          "sha256": "898fd83c3cd632146a191b3060d0762f7dd020cc2ca2211529412f11efe525c5",
+          "bytes": 6715,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "file": "f1831_letter_iv.xml",
+          "sha256": "2c42da308feabb015d232f7c33ec548e4b5e94ca56a70846110c63d5aa31d2c5",
+          "bytes": 25616,
+          "retrieved": "2026-11-22"
+        }
+      ]
+    },
+    {
+      "id": "ws_rime1798",
+      "kind": "mediawiki",
+      "api": "https://en.wikisource.org/w/api.php",
+      "landing": "https://en.wikisource.org/wiki/Lyrical_Ballads_(1798)",
+      "title_prefix": "Lyrical Ballads (1798)/",
+      "dest_dir": "ws_rime1798",
+      "parser": "wikisource_verse",
+      "edition": "Lyrical Ballads, London: J. & A. Arch, 1798. Wikisource transcription from Index:Lyrical Ballads (Coleridge).djvu, all pages validated; it follows the 1798 printed errata at three places.",
+      "edition_stated": true,
+      "use": "Check only: second transcription of Gutenberg #9622's Rime.",
+      "pages": [
+        {
+          "title": "The Rime of the Ancyent Marinere",
+          "file": "rime_1798.html",
+          "sha256": "f64b137640fb6af61b2e96741904d552861c6ff7dbac42940ca24aac87965505",
+          "bytes": 94502,
           "retrieved": "2026-11-22"
         }
       ]

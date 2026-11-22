@@ -13,7 +13,8 @@ again from the raw files by the aligner; if a pair no longer measures as its
 candidate record says, the build stops, because the candidate list is stale.
 
 Run in this order after any change to the sources or the code:
-src/candidates.py, src/transcheck.py, src/sample.py, src/build.py.
+src/candidates.py, src/transcheck.py, src/sample.py, src/editioncheck.py,
+src/build.py.
 """
 
 import argparse
@@ -31,6 +32,8 @@ import sample  # noqa: E402
 import spelling  # noqa: E402
 import transcheck  # noqa: E402
 
+EDITION_CHECK = os.path.join(candidates.ROOT, "data", "pairs", "edition_check.json")
+
 ROOT = candidates.ROOT
 PAIRS = os.path.join(ROOT, "data", "pairs", "pairs.jsonl")
 CHECKS = os.path.join(ROOT, "data", "pairs", "checks.json")
@@ -39,6 +42,8 @@ _SAME = ("words", "similarity", "tokens_changed", "tokens_changed_levelled", "el
 
 
 def load_checks(path=CHECKS):
+    """Hand checks of pairs in the sample. Checks of pairs that later left the
+    sample are kept in the file under "dropped" and not used."""
     if not os.path.exists(path):
         return {}
     with open(path, encoding="utf-8") as handle:
@@ -69,7 +74,14 @@ def build_side(source, blocks, text, original, levelled, trans_report, check):
     return side
 
 
-def build_pair(aligned, record, leveller, trans_report, check):
+def load_edition_check(path=EDITION_CHECK):
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def build_pair(aligned, record, leveller, trans_report, check, edition_check=None):
     work = aligned["work"]
     e_ids = list(range(record["early_blocks"][0], record["early_blocks"][1] + 1))
     l_ids = list(range(record["late_blocks"][0], record["late_blocks"][1] + 1))
@@ -80,8 +92,13 @@ def build_pair(aligned, record, leveller, trans_report, check):
                              % (record["candidate_id"], key, again[key], record[key]))
     eb = [aligned["e_blocks"][k] for k in e_ids]
     lb = [aligned["l_blocks"][k] for k in l_ids]
+    early_scan = (check or {}).get("early_scan", "")
+    if edition_check and edition_check.get("compared_with") == aligned["early"].id and \
+            edition_check["pairs"].get(record["candidate_id"], {}).get("found"):
+        early_scan = "; ".join(x for x in (early_scan, "compared word by word with the OCR of the 1877 Osgood "
+                                           "scan (%s); every disagreement read" % edition_check["source"]) if x)
     early = build_side(aligned["early"], eb, t["early"], t["early_original"], t["early_levelled"],
-                       trans_report, (check or {}).get("early_scan", ""))
+                       trans_report, early_scan)
     late = build_side(aligned["late"], lb, t["late"], t["late_original"], t["late"],
                       trans_report, (check or {}).get("late_scan", ""))
     return {
@@ -122,6 +139,7 @@ def main(argv=None):
         raise ValueError("hand checks for pairs not in the sample: %s" % unknown)
     leveller = spelling.Leveller.from_table()
     trans_report = transcheck.load()
+    edition_check = load_edition_check()
 
     pairs = []
     for work in candidates.load_works():
@@ -132,7 +150,7 @@ def main(argv=None):
         for cid in ids:
             if not records[cid]["eligible"]:
                 raise ValueError("%s is in the sample but not eligible" % cid)
-            pairs.append(build_pair(aligned, records[cid], leveller, trans_report, checks.get(cid)))
+            pairs.append(build_pair(aligned, records[cid], leveller, trans_report, checks.get(cid), edition_check))
 
     with open(PAIRS, "w", encoding="utf-8") as handle:
         for pair in pairs:

@@ -5717,5 +5717,3893 @@
     "second": ""
    }
   ]
+ },
+ "pg41445": {
+  "second": "fv_chapters:f1818",
+  "paired_by": "blocks",
+  "blocks_compared": 766,
+  "blocks": 808,
+  "poems_compared": [
+   {
+    "lines": [
+     51,
+     105
+    ]
+   },
+   {
+    "lines": [
+     124,
+     238
+    ]
+   },
+   {
+    "lines": [
+     248,
+     345
+    ]
+   },
+   {
+    "lines": [
+     355,
+     386
+    ]
+   },
+   {
+    "lines": [
+     396,
+     635
+    ]
+   },
+   {
+    "lines": [
+     652,
+     1891
+    ]
+   },
+   {
+    "lines": [
+     1897,
+     2549
+    ]
+   },
+   {
+    "lines": [
+     2589,
+     4645
+    ]
+   },
+   {
+    "lines": [
+     4685,
+     6735
+    ]
+   },
+   {
+    "lines": [
+     6741,
+     7248
+    ]
+   }
+  ],
+  "disagreements": [
+   {
+    "lines": [
+     51,
+     62
+    ],
+    "kind": "form",
+    "ours": "on which",
+    "context": "of supernatural terrors The event"
+   },
+   {
+    "lines": [
+     75,
+     88
+    ],
+    "kind": "word",
+    "ours": "of",
+    "context": "been limited to the avoiding"
+   },
+   {
+    "lines": [
+     75,
+     88
+    ],
+    "kind": "word",
+    "ours": "exhibitions",
+    "context": "present day and to the"
+   },
+   {
+    "lines": [
+     90,
+     100
+    ],
+    "kind": "form",
+    "ours": "and myself",
+    "context": "can ever hope to produce"
+   },
+   {
+    "lines": [
+     132,
+     163
+    ],
+    "kind": "form",
+    "ours": "wonders and",
+    "context": "to a land surpassing in"
+   },
+   {
+    "lines": [
+     132,
+     163
+    ],
+    "kind": "form",
+    "ours": "embarks in",
+    "context": "a child feels when he"
+   },
+   {
+    "lines": [
+     165,
+     178
+    ],
+    "kind": "form",
+    "ours": "my early",
+    "context": "been the favourite dream of"
+   },
+   {
+    "lines": [
+     189,
+     201
+    ],
+    "kind": "form",
+    "ours": "my nights",
+    "context": "during the day and devoted"
+   },
+   {
+    "lines": [
+     256,
+     281
+    ],
+    "kind": "form",
+    "ours": "I now",
+    "context": "of the object of which"
+   },
+   {
+    "lines": [
+     256,
+     281
+    ],
+    "kind": "form",
+    "ours": "affection enough",
+    "context": "despise me as romantic and"
+   },
+   {
+    "lines": [
+     294,
+     316
+    ],
+    "kind": "form",
+    "ours": "in the",
+    "context": "excellent disposition and is remarkable"
+   },
+   {
+    "lines": [
+     294,
+     316
+    ],
+    "kind": "form",
+    "ours": "had already",
+    "context": "instantly abandoned his pursuit He"
+   },
+   {
+    "lines": [
+     318,
+     326
+    ],
+    "kind": "form",
+    "ours": "I may",
+    "context": "consolation for my toils which"
+   },
+   {
+    "lines": [
+     328,
+     333
+    ],
+    "kind": "form",
+    "ours": "and snow",
+    "context": "to the land of mist"
+   },
+   {
+    "lines": [
+     402,
+     406
+    ],
+    "kind": "form",
+    "ours": "some change",
+    "context": "accordingly lay to hoping that"
+   },
+   {
+    "lines": [
+     432,
+     441
+    ],
+    "kind": "form",
+    "ours": "side of",
+    "context": "the sailors busy on one"
+   },
+   {
+    "lines": [
+     447,
+     452
+    ],
+    "kind": "form",
+    "ours": "astonishment on",
+    "context": "You may conceive my"
+   },
+   {
+    "lines": [
+     454,
+     465
+    ],
+    "kind": "form",
+    "ours": "accordingly brought",
+    "context": "fresh air he fainted We"
+   },
+   {
+    "lines": [
+     467,
+     477
+    ],
+    "kind": "form",
+    "ours": "kindness towards",
+    "context": "one performs an act of"
+   },
+   {
+    "lines": [
+     486,
+     487
+    ],
+    "kind": "form",
+    "ours": "he replied",
+    "context": "of the deepest gloom and"
+   },
+   {
+    "lines": [
+     530,
+     533
+    ],
+    "kind": "form",
+    "ours": "been happy",
+    "context": "by misery I should have"
+   },
+   {
+    "lines": [
+     571,
+     576
+    ],
+    "kind": "form",
+    "ours": "lost every",
+    "context": "despair But I I have"
+   },
+   {
+    "lines": [
+     621,
+     626
+    ],
+    "kind": "form",
+    "ours": "for your",
+    "context": "I thank you he replied"
+   },
+   {
+    "lines": [
+     652,
+     660
+    ],
+    "kind": "form",
+    "ours": "of his",
+    "context": "perpetually occupied by the affairs"
+   },
+   {
+    "lines": [
+     696,
+     704
+    ],
+    "kind": "form",
+    "ours": "time was",
+    "context": "Her father grew worse her"
+   },
+   {
+    "lines": [
+     730,
+     737
+    ],
+    "kind": "form",
+    "ours": "consider Elizabeth",
+    "context": "love determined my mother to"
+   },
+   {
+    "lines": [
+     739,
+     751
+    ],
+    "kind": "form",
+    "ours": "admired her",
+    "context": "in the world While I"
+   },
+   {
+    "lines": [
+     776,
+     789
+    ],
+    "kind": "form",
+    "ours": "more happily",
+    "context": "No youth could have passed"
+   },
+   {
+    "lines": [
+     776,
+     789
+    ],
+    "kind": "form",
+    "ours": "so quickly",
+    "context": "many books or learn languages"
+   },
+   {
+    "lines": [
+     809,
+     823
+    ],
+    "kind": "form",
+    "ours": "the wonderful",
+    "context": "he attempts to demonstrate and"
+   },
+   {
+    "lines": [
+     825,
+     837
+    ],
+    "kind": "form",
+    "ours": "while those",
+    "context": "of the latter were chimerical"
+   },
+   {
+    "lines": [
+     897,
+     901
+    ],
+    "kind": "form",
+    "ours": "overthrow of",
+    "context": "This last stroke completed the"
+   },
+   {
+    "lines": [
+     903,
+     911
+    ],
+    "kind": "form",
+    "ours": "read Pliny",
+    "context": "natural philosophy although I still"
+   },
+   {
+    "lines": [
+     953,
+     970
+    ],
+    "kind": "form",
+    "ours": "future happiness",
+    "context": "said my firmest hopes of"
+   },
+   {
+    "lines": [
+     972,
+     989
+    ],
+    "kind": "form",
+    "ours": "existence appeared",
+    "context": "every day and whose very"
+   },
+   {
+    "lines": [
+     1014,
+     1019
+    ],
+    "kind": "form",
+    "ours": "next morning",
+    "context": "arrangements for the future The"
+   },
+   {
+    "lines": [
+     1082,
+     1087
+    ],
+    "kind": "form",
+    "ours": "the first",
+    "context": "Such were my reflections during"
+   },
+   {
+    "lines": [
+     1089,
+     1101
+    ],
+    "kind": "form",
+    "ours": "his voice",
+    "context": "short but remarkably erect and"
+   },
+   {
+    "lines": [
+     1103,
+     1113
+    ],
+    "kind": "form",
+    "ours": "dabble in",
+    "context": "hands seem only made to"
+   },
+   {
+    "lines": [
+     1115,
+     1132
+    ],
+    "kind": "form",
+    "ours": "greatest affability",
+    "context": "house was replaced by the"
+   },
+   {
+    "lines": [
+     1159,
+     1177
+    ],
+    "kind": "form",
+    "ours": "found a",
+    "context": "valuable In M Waldman I"
+   },
+   {
+    "lines": [
+     1179,
+     1200
+    ],
+    "kind": "form",
+    "ours": "heart-felt",
+    "context": "M Waldman expressed the most"
+   },
+   {
+    "lines": [
+     1202,
+     1235
+    ],
+    "kind": "word",
+    "ours": "phænonema",
+    "context": "One of the"
+   },
+   {
+    "lines": [
+     1202,
+     1235
+    ],
+    "kind": "form",
+    "ours": "the greatest",
+    "context": "education my father had taken"
+   },
+   {
+    "lines": [
+     1202,
+     1235
+    ],
+    "kind": "form",
+    "ours": "I paused",
+    "context": "of the eye and brain"
+   },
+   {
+    "lines": [
+     1245,
+     1258
+    ],
+    "kind": "form",
+    "ours": "towards the",
+    "context": "as I should point them"
+   },
+   {
+    "lines": [
+     1260,
+     1269
+    ],
+    "kind": "form",
+    "ours": "his native",
+    "context": "that man is who believes"
+   },
+   {
+    "lines": [
+     1271,
+     1294
+    ],
+    "kind": "form",
+    "ours": "an undertaking",
+    "context": "appeared adequate to so arduous"
+   },
+   {
+    "lines": [
+     1307,
+     1331
+    ],
+    "kind": "form",
+    "ours": "to have",
+    "context": "urged me forward I seemed"
+   },
+   {
+    "lines": [
+     1395,
+     1402
+    ],
+    "kind": "form",
+    "ours": "breathed hard",
+    "context": "of the creature open it"
+   },
+   {
+    "lines": [
+     1414,
+     1444
+    ],
+    "kind": "form",
+    "ours": "for nearly",
+    "context": "nature I had worked hard"
+   },
+   {
+    "lines": [
+     1414,
+     1444
+    ],
+    "kind": "form",
+    "ours": "was stretched",
+    "context": "did not hear one hand"
+   },
+   {
+    "lines": [
+     1452,
+     1457
+    ],
+    "kind": "form",
+    "ours": "and hardly",
+    "context": "my pulse beat so quickly"
+   },
+   {
+    "lines": [
+     1459,
+     1467
+    ],
+    "kind": "form",
+    "ours": "felt impelled",
+    "context": "apartment which I inhabited but"
+   },
+   {
+    "lines": [
+     1525,
+     1540
+    ],
+    "kind": "form",
+    "ours": "nothing appeared",
+    "context": "on the other side but"
+   },
+   {
+    "lines": [
+     1525,
+     1540
+    ],
+    "kind": "form",
+    "ours": "bedroom",
+    "context": "apartment was empty and my"
+   },
+   {
+    "lines": [
+     1542,
+     1550
+    ],
+    "kind": "form",
+    "ours": "in my",
+    "context": "attentively he saw a wildness"
+   },
+   {
+    "lines": [
+     1575,
+     1582
+    ],
+    "kind": "form",
+    "ours": "before my",
+    "context": "bestowed existence was for ever"
+   },
+   {
+    "lines": [
+     1584,
+     1592
+    ],
+    "kind": "form",
+    "ours": "my gloom",
+    "context": "affection revive in my bosom"
+   },
+   {
+    "lines": [
+     1635,
+     1651
+    ],
+    "kind": "form",
+    "ours": "have been",
+    "context": "Henry Surely Victor you must"
+   },
+   {
+    "lines": [
+     1653,
+     1670
+    ],
+    "kind": "form",
+    "ours": "is the",
+    "context": "accomplice of his vices which"
+   },
+   {
+    "lines": [
+     1691,
+     1705
+    ],
+    "kind": "form",
+    "ours": "ill-humour",
+    "context": "if you were in an"
+   },
+   {
+    "lines": [
+     1691,
+     1705
+    ],
+    "kind": "form",
+    "ours": "the greatest",
+    "context": "respects inconsiderate yet she paid"
+   },
+   {
+    "lines": [
+     1740,
+     1750
+    ],
+    "kind": "form",
+    "ours": "already received",
+    "context": "The pretty Miss Mansfield has"
+   },
+   {
+    "lines": [
+     1752,
+     1756
+    ],
+    "kind": "form",
+    "ours": "all of",
+    "context": "and make your father and"
+   },
+   {
+    "lines": [
+     1770,
+     1798
+    ],
+    "kind": "form",
+    "ours": "the fatal",
+    "context": "mind had sustained Ever since"
+   },
+   {
+    "lines": [
+     1770,
+     1798
+    ],
+    "kind": "form",
+    "ours": "and changed",
+    "context": "attributed my feelings to modesty"
+   },
+   {
+    "lines": [
+     1770,
+     1798
+    ],
+    "kind": "form",
+    "ours": "no bounds",
+    "context": "affection and reverence that knew"
+   },
+   {
+    "lines": [
+     1816,
+     1830
+    ],
+    "kind": "word",
+    "ours": "minutiæ",
+    "context": "was too vivid for the"
+   },
+   {
+    "lines": [
+     1816,
+     1830
+    ],
+    "kind": "form",
+    "ours": "wished to",
+    "context": "me and now that I"
+   },
+   {
+    "lines": [
+     1843,
+     1849
+    ],
+    "kind": "form",
+    "ours": "had taken",
+    "context": "of this nature that I"
+   },
+   {
+    "lines": [
+     1851,
+     1869
+    ],
+    "kind": "word",
+    "ours": "ecstacy",
+    "context": "verdant fields filled me with"
+   },
+   {
+    "lines": [
+     1871,
+     1878
+    ],
+    "kind": "form",
+    "ours": "imitation of",
+    "context": "imagination and very often in"
+   },
+   {
+    "lines": [
+     1917,
+     1925
+    ],
+    "kind": "form",
+    "ours": "was warm",
+    "context": "walk in Plainpalais The evening"
+   },
+   {
+    "lines": [
+     1959,
+     1963
+    ],
+    "kind": "form",
+    "ours": "thoughts of",
+    "context": "Come Victor not brooding"
+   },
+   {
+    "lines": [
+     1978,
+     1980
+    ],
+    "kind": "form",
+    "ours": "be unhappy",
+    "context": "bitterness are you always to"
+   },
+   {
+    "lines": [
+     1991,
+     2001
+    ],
+    "kind": "form",
+    "ours": "not now",
+    "context": "is at rest he does"
+   },
+   {
+    "lines": [
+     2008,
+     2018
+    ],
+    "kind": "form",
+    "ours": "with my",
+    "context": "longed to console and sympathize"
+   },
+   {
+    "lines": [
+     2026,
+     2031
+    ],
+    "kind": "form",
+    "ours": "Blânc",
+    "context": "the bright summit of Mont"
+   },
+   {
+    "lines": [
+     2047,
+     2058
+    ],
+    "kind": "form",
+    "ours": "Blânc",
+    "context": "on the summit of Mont"
+   },
+   {
+    "lines": [
+     2074,
+     2094
+    ],
+    "kind": "form",
+    "ours": "lost it",
+    "context": "passed me quickly and I"
+   },
+   {
+    "lines": [
+     2115,
+     2130
+    ],
+    "kind": "form",
+    "ours": "steps towards",
+    "context": "dawned and I directed my"
+   },
+   {
+    "lines": [
+     2136,
+     2153
+    ],
+    "kind": "form",
+    "ours": "mantle-piece",
+    "context": "mother which stood over the"
+   },
+   {
+    "lines": [
+     2168,
+     2172
+    ],
+    "kind": "form",
+    "ours": "when she",
+    "context": "we were all very unhappy"
+   },
+   {
+    "lines": [
+     2289,
+     2305
+    ],
+    "kind": "form",
+    "ours": "one who",
+    "context": "which might have staggered any"
+   },
+   {
+    "lines": [
+     2289,
+     2305
+    ],
+    "kind": "form",
+    "ours": "in a",
+    "context": "her pocket and when Elizabeth"
+   },
+   {
+    "lines": [
+     2313,
+     2318
+    ],
+    "kind": "form",
+    "ours": "where any",
+    "context": "judges to a favourable interpretation"
+   },
+   {
+    "lines": [
+     2336,
+     2344
+    ],
+    "kind": "form",
+    "ours": "him for",
+    "context": "know of no opportunity afforded"
+   },
+   {
+    "lines": [
+     2382,
+     2395
+    ],
+    "kind": "form",
+    "ours": "whom the",
+    "context": "favour of poor Justine on"
+   },
+   {
+    "lines": [
+     2442,
+     2443
+    ],
+    "kind": "form",
+    "ours": "also join",
+    "context": "very very wicked Do you"
+   },
+   {
+    "lines": [
+     2452,
+     2460
+    ],
+    "kind": "form",
+    "ours": "he said",
+    "context": "I was the monster that"
+   },
+   {
+    "lines": [
+     2496,
+     2499
+    ],
+    "kind": "form",
+    "ours": "that you",
+    "context": "must not learn the lesson"
+   },
+   {
+    "lines": [
+     2510,
+     2512
+    ],
+    "kind": "form",
+    "ours": "for even",
+    "context": "your innocence than I was"
+   },
+   {
+    "lines": [
+     2539,
+     2545
+    ],
+    "kind": "form",
+    "ours": "You know",
+    "context": "As we returned Elizabeth said"
+   },
+   {
+    "lines": [
+     2589,
+     2604
+    ],
+    "kind": "form",
+    "ours": "which nothing",
+    "context": "remorse pressed on my heart"
+   },
+   {
+    "lines": [
+     2606,
+     2609
+    ],
+    "kind": "form",
+    "ours": "recovered from",
+    "context": "my health which had entirely"
+   },
+   {
+    "lines": [
+     2628,
+     2646
+    ],
+    "kind": "form",
+    "ours": "I left",
+    "context": "the middle of the lake"
+   },
+   {
+    "lines": [
+     2648,
+     2664
+    ],
+    "kind": "form",
+    "ours": "and revenge",
+    "context": "crimes and malice my hatred"
+   },
+   {
+    "lines": [
+     2677,
+     2700
+    ],
+    "kind": "form",
+    "ours": "scaffold for",
+    "context": "condemned to suffer on the"
+   },
+   {
+    "lines": [
+     2712,
+     2725
+    ],
+    "kind": "form",
+    "ours": "that she",
+    "context": "the same time she smiled"
+   },
+   {
+    "lines": [
+     2749,
+     2759
+    ],
+    "kind": "form",
+    "ours": "beautiful and",
+    "context": "and sublime but not so"
+   },
+   {
+    "lines": [
+     2749,
+     2759
+    ],
+    "kind": "word",
+    "ours": "avalanche",
+    "context": "rumbling thunder of the falling"
+   },
+   {
+    "lines": [
+     2749,
+     2759
+    ],
+    "kind": "form",
+    "ours": "Blânc",
+    "context": "smoke of its passage Mont"
+   },
+   {
+    "lines": [
+     2749,
+     2759
+    ],
+    "kind": "form",
+    "ours": "Blânc",
+    "context": "the supreme and magnificent Mont"
+   },
+   {
+    "lines": [
+     2773,
+     2776
+    ],
+    "kind": "form",
+    "ours": "Blânc",
+    "context": "lightning that played above Mont"
+   },
+   {
+    "lines": [
+     2784,
+     2795
+    ],
+    "kind": "form",
+    "ours": "had brooded",
+    "context": "the thoughts over which it"
+   },
+   {
+    "lines": [
+     2815,
+     2836
+    ],
+    "kind": "word",
+    "ours": "avalanche",
+    "context": "the traces of the winter"
+   },
+   {
+    "lines": [
+     2847,
+     2864
+    ],
+    "kind": "form",
+    "ours": "Blânc",
+    "context": "and above it rose Mont"
+   },
+   {
+    "lines": [
+     2866,
+     2879
+    ],
+    "kind": "form",
+    "ours": "sight tremendous",
+    "context": "as the shape came nearer"
+   },
+   {
+    "lines": [
+     2927,
+     2951
+    ],
+    "kind": "form",
+    "ours": "favourable eye",
+    "context": "cause thee to turn a"
+   },
+   {
+    "lines": [
+     2927,
+     2951
+    ],
+    "kind": "form",
+    "ours": "and then",
+    "context": "spare me listen to me"
+   },
+   {
+    "lines": [
+     2974,
+     2987
+    ],
+    "kind": "form",
+    "ours": "and compassion",
+    "context": "was partly urged by curiosity"
+   },
+   {
+    "lines": [
+     2995,
+     3014
+    ],
+    "kind": "form",
+    "ours": "my thirst",
+    "context": "on the ground I slaked"
+   },
+   {
+    "lines": [
+     3024,
+     3034
+    ],
+    "kind": "form",
+    "ours": "under one",
+    "context": "I was still cold when"
+   },
+   {
+    "lines": [
+     3077,
+     3087
+    ],
+    "kind": "form",
+    "ours": "as well",
+    "context": "that the fire gave light"
+   },
+   {
+    "lines": [
+     3104,
+     3120
+    ],
+    "kind": "word",
+    "ours": "Then",
+    "context": "however I did not like"
+   },
+   {
+    "lines": [
+     3144,
+     3146
+    ],
+    "kind": "form",
+    "ours": "inclemency of",
+    "context": "shelter however miserable from the"
+   },
+   {
+    "lines": [
+     3158,
+     3166
+    ],
+    "kind": "form",
+    "ours": "too well",
+    "context": "a distance and I remembered"
+   },
+   {
+    "lines": [
+     3168,
+     3187
+    ],
+    "kind": "form",
+    "ours": "looking through",
+    "context": "I heard a step and"
+   },
+   {
+    "lines": [
+     3168,
+     3187
+    ],
+    "kind": "form",
+    "ours": "young man",
+    "context": "disappeared Presently I saw the"
+   },
+   {
+    "lines": [
+     3189,
+     3211
+    ],
+    "kind": "form",
+    "ours": "began to",
+    "context": "who taking up an instrument"
+   },
+   {
+    "lines": [
+     3189,
+     3211
+    ],
+    "kind": "form",
+    "ours": "over-powering",
+    "context": "sensations of a peculiar and"
+   },
+   {
+    "lines": [
+     3346,
+     3363
+    ],
+    "kind": "form",
+    "ours": "the cottagers",
+    "context": "gentle manners and beauty of"
+   },
+   {
+    "lines": [
+     3346,
+     3363
+    ],
+    "kind": "form",
+    "ours": "He was",
+    "context": "was not thus with Felix"
+   },
+   {
+    "lines": [
+     3378,
+     3390
+    ],
+    "kind": "form",
+    "ours": "of conversation",
+    "context": "to follow up any kind"
+   },
+   {
+    "lines": [
+     3413,
+     3423
+    ],
+    "kind": "form",
+    "ours": "these occasions",
+    "context": "twice I heard them on"
+   },
+   {
+    "lines": [
+     3425,
+     3436
+    ],
+    "kind": "form",
+    "ours": "conciliating words",
+    "context": "by my gentle demeanour and"
+   },
+   {
+    "lines": [
+     3480,
+     3490
+    ],
+    "kind": "form",
+    "ours": "of either",
+    "context": "was musical but unlike that"
+   },
+   {
+    "lines": [
+     3506,
+     3522
+    ],
+    "kind": "form",
+    "ours": "seemed peculiarly",
+    "context": "dissipates the morning mists Felix"
+   },
+   {
+    "lines": [
+     3524,
+     3530
+    ],
+    "kind": "form",
+    "ours": "the Arabian",
+    "context": "night came on Agatha and"
+   },
+   {
+    "lines": [
+     3552,
+     3560
+    ],
+    "kind": "form",
+    "ours": "and the",
+    "context": "ground was covered with herbage"
+   },
+   {
+    "lines": [
+     3568,
+     3570
+    ],
+    "kind": "form",
+    "ours": "also learned",
+    "context": "I improved in speech I"
+   },
+   {
+    "lines": [
+     3587,
+     3598
+    ],
+    "kind": "form",
+    "ours": "go forth",
+    "context": "conceive how one man could"
+   },
+   {
+    "lines": [
+     3621,
+     3624
+    ],
+    "kind": "form",
+    "ours": "that I",
+    "context": "only increased with knowledge Oh"
+   },
+   {
+    "lines": [
+     3648,
+     3654
+    ],
+    "kind": "form",
+    "ours": "me with",
+    "context": "days no mother had blessed"
+   },
+   {
+    "lines": [
+     3682,
+     3689
+    ],
+    "kind": "form",
+    "ours": "the crime",
+    "context": "religion and wealth rather than"
+   },
+   {
+    "lines": [
+     3691,
+     3705
+    ],
+    "kind": "form",
+    "ours": "yet when",
+    "context": "rejected his offers with contempt"
+   },
+   {
+    "lines": [
+     3707,
+     3712
+    ],
+    "kind": "word",
+    "ours": "the",
+    "context": "of that event as to"
+   },
+   {
+    "lines": [
+     3714,
+     3720
+    ],
+    "kind": "form",
+    "ours": "letters that",
+    "context": "Felix was warmed by several"
+   },
+   {
+    "lines": [
+     3729,
+     3743
+    ],
+    "kind": "form",
+    "ours": "by her",
+    "context": "slave by the Turks recommended"
+   },
+   {
+    "lines": [
+     3729,
+     3743
+    ],
+    "kind": "word",
+    "ours": "harem",
+    "context": "within the walls of a"
+   },
+   {
+    "lines": [
+     3729,
+     3743
+    ],
+    "kind": "form",
+    "ours": "country where",
+    "context": "Christian and remaining in a"
+   },
+   {
+    "lines": [
+     3766,
+     3775
+    ],
+    "kind": "form",
+    "ours": "betray him",
+    "context": "if he should choose to"
+   },
+   {
+    "lines": [
+     3826,
+     3835
+    ],
+    "kind": "form",
+    "ours": "her own",
+    "context": "When alone Safie resolved in"
+   },
+   {
+    "lines": [
+     3826,
+     3835
+    ],
+    "kind": "word",
+    "ours": "",
+    "context": "to her her religion and"
+   },
+   {
+    "lines": [
+     3837,
+     3845
+    ],
+    "kind": "form",
+    "ours": "the poor",
+    "context": "the most devoted affection but"
+   },
+   {
+    "lines": [
+     3857,
+     3862
+    ],
+    "kind": "form",
+    "ours": "must not",
+    "context": "progress of my intellect I"
+   },
+   {
+    "lines": [
+     3875,
+     3891
+    ],
+    "kind": "word",
+    "ours": "ecstacy",
+    "context": "that sometimes raised me to"
+   },
+   {
+    "lines": [
+     3893,
+     3902
+    ],
+    "kind": "form",
+    "ours": "and my",
+    "context": "annihilation My person was hideous"
+   },
+   {
+    "lines": [
+     3904,
+     3925
+    ],
+    "kind": "form",
+    "ours": "was perfectly",
+    "context": "and boundless seas But I"
+   },
+   {
+    "lines": [
+     3942,
+     3961
+    ],
+    "kind": "form",
+    "ours": "Every thing",
+    "context": "these papers Here they are"
+   },
+   {
+    "lines": [
+     3989,
+     3997
+    ],
+    "kind": "form",
+    "ours": "which in",
+    "context": "fortify myself for the trial"
+   },
+   {
+    "lines": [
+     3999,
+     4017
+    ],
+    "kind": "form",
+    "ours": "chief delights",
+    "context": "cold than heat But my"
+   },
+   {
+    "lines": [
+     3999,
+     4017
+    ],
+    "kind": "form",
+    "ours": "required kindness",
+    "context": "little food or rest I"
+   },
+   {
+    "lines": [
+     4019,
+     4029
+    ],
+    "kind": "word",
+    "ours": "Lacy",
+    "context": "mediation of the old De"
+   },
+   {
+    "lines": [
+     4056,
+     4058
+    ],
+    "kind": "word",
+    "ours": "Lacy",
+    "context": "Enter said De"
+   },
+   {
+    "lines": [
+     4107,
+     4112
+    ],
+    "kind": "form",
+    "ours": "I am",
+    "context": "me that you are sincere"
+   },
+   {
+    "lines": [
+     4124,
+     4127
+    ],
+    "kind": "form",
+    "ours": "success with",
+    "context": "present humanity assures me of"
+   },
+   {
+    "lines": [
+     4167,
+     4177
+    ],
+    "kind": "form",
+    "ours": "the fear",
+    "context": "now no longer restrained by"
+   },
+   {
+    "lines": [
+     4192,
+     4202
+    ],
+    "kind": "word",
+    "ours": "Lacy",
+    "context": "have familiarized the old De"
+   },
+   {
+    "lines": [
+     4192,
+     4202
+    ],
+    "kind": "word",
+    "ours": "",
+    "context": "to me and by degrees"
+   },
+   {
+    "lines": [
+     4233,
+     4237
+    ],
+    "kind": "form",
+    "ours": "the dreadful",
+    "context": "the greatest danger owing to"
+   },
+   {
+    "lines": [
+     4239,
+     4241
+    ],
+    "kind": "word",
+    "ours": "Lacy",
+    "context": "of the family of De"
+   },
+   {
+    "lines": [
+     4243,
+     4257
+    ],
+    "kind": "word",
+    "ours": "Lacy",
+    "context": "the mild voice of De"
+   },
+   {
+    "lines": [
+     4259,
+     4269
+    ],
+    "kind": "word",
+    "ours": "avalanche",
+    "context": "tore along like a mighty"
+   },
+   {
+    "lines": [
+     4297,
+     4314
+    ],
+    "kind": "form",
+    "ours": "were frozen",
+    "context": "poured around me mighty rivers"
+   },
+   {
+    "lines": [
+     4316,
+     4326
+    ],
+    "kind": "form",
+    "ours": "the blessed",
+    "context": "humid eyes with thankfulness towards"
+   },
+   {
+    "lines": [
+     4328,
+     4346
+    ],
+    "kind": "form",
+    "ours": "hiding-place",
+    "context": "stream I rushed from my"
+   },
+   {
+    "lines": [
+     4328,
+     4346
+    ],
+    "kind": "form",
+    "ours": "her to",
+    "context": "current saved her and dragged"
+   },
+   {
+    "lines": [
+     4348,
+     4354
+    ],
+    "kind": "form",
+    "ours": "The feelings",
+    "context": "shattered the flesh and bone"
+   },
+   {
+    "lines": [
+     4380,
+     4387
+    ],
+    "kind": "form",
+    "ours": "relieved me",
+    "context": "this time a slight sleep"
+   },
+   {
+    "lines": [
+     4431,
+     4439
+    ],
+    "kind": "form",
+    "ours": "placed the",
+    "context": "I approached her unperceived and"
+   },
+   {
+    "lines": [
+     4466,
+     4469
+    ],
+    "kind": "form",
+    "ours": "had died",
+    "context": "in me the anger that"
+   },
+   {
+    "lines": [
+     4477,
+     4492
+    ],
+    "kind": "form",
+    "ours": "man more",
+    "context": "me why I should pity"
+   },
+   {
+    "lines": [
+     4498,
+     4511
+    ],
+    "kind": "form",
+    "ours": "be more",
+    "context": "on that account we shall"
+   },
+   {
+    "lines": [
+     4532,
+     4539
+    ],
+    "kind": "form",
+    "ours": "the field",
+    "context": "wilds where the beasts of"
+   },
+   {
+    "lines": [
+     4541,
+     4548
+    ],
+    "kind": "form",
+    "ours": "for I",
+    "context": "evil passions will have fled"
+   },
+   {
+    "lines": [
+     4586,
+     4588
+    ],
+    "kind": "form",
+    "ours": "neighbourhood of",
+    "context": "every other place in the"
+   },
+   {
+    "lines": [
+     4601,
+     4615
+    ],
+    "kind": "form",
+    "ours": "knew that",
+    "context": "horizon when he departed I"
+   },
+   {
+    "lines": [
+     4626,
+     4631
+    ],
+    "kind": "form",
+    "ours": "of misery",
+    "context": "to account for the excess"
+   },
+   {
+    "lines": [
+     4685,
+     4706
+    ],
+    "kind": "form",
+    "ours": "whole days",
+    "context": "most perfect solitude I passed"
+   },
+   {
+    "lines": [
+     4711,
+     4716
+    ],
+    "kind": "form",
+    "ours": "only useless",
+    "context": "a point would be not"
+   },
+   {
+    "lines": [
+     4720,
+     4730
+    ],
+    "kind": "form",
+    "ours": "struggle may",
+    "context": "honour to your cousin this"
+   },
+   {
+    "lines": [
+     4737,
+     4751
+    ],
+    "kind": "form",
+    "ours": "from that",
+    "context": "recent events have drawn us"
+   },
+   {
+    "lines": [
+     4753,
+     4763
+    ],
+    "kind": "form",
+    "ours": "bound by",
+    "context": "horror and dismay I was"
+   },
+   {
+    "lines": [
+     4850,
+     4863
+    ],
+    "kind": "form",
+    "ours": "Rhine in",
+    "context": "had agreed to descend the"
+   },
+   {
+    "lines": [
+     4850,
+     4863
+    ],
+    "kind": "form",
+    "ours": "with green",
+    "context": "of a promontory flourishing vineyards"
+   },
+   {
+    "lines": [
+     4914,
+     4920
+    ],
+    "kind": "form",
+    "ours": "for ever",
+    "context": "gentle and lovely being lost"
+   },
+   {
+    "lines": [
+     4914,
+     4920
+    ],
+    "kind": "form",
+    "ours": "with ideas",
+    "context": "Has this mind so replete"
+   },
+   {
+    "lines": [
+     4931,
+     4938
+    ],
+    "kind": "form",
+    "ours": "interest arising",
+    "context": "Our journey here lost the"
+   },
+   {
+    "lines": [
+     4958,
+     4968
+    ],
+    "kind": "form",
+    "ours": "during my",
+    "context": "this journey had taken place"
+   },
+   {
+    "lines": [
+     4970,
+     4983
+    ],
+    "kind": "form",
+    "ours": "it caused",
+    "context": "I spoke in allusion to"
+   },
+   {
+    "lines": [
+     4994,
+     5001
+    ],
+    "kind": "form",
+    "ours": "not intend",
+    "context": "In this expedition we did"
+   },
+   {
+    "lines": [
+     4994,
+     5001
+    ],
+    "kind": "word",
+    "ours": "",
+    "context": "end of July I packed"
+   },
+   {
+    "lines": [
+     5008,
+     5024
+    ],
+    "kind": "form",
+    "ours": "half before",
+    "context": "than a century and a"
+   },
+   {
+    "lines": [
+     5008,
+     5024
+    ],
+    "kind": "form",
+    "ours": "a placid",
+    "context": "verdure is spread forth into"
+   },
+   {
+    "lines": [
+     5060,
+     5071
+    ],
+    "kind": "form",
+    "ours": "the Swiss",
+    "context": "now almost fancy myself among"
+   },
+   {
+    "lines": [
+     5099,
+     5106
+    ],
+    "kind": "form",
+    "ours": "well as",
+    "context": "did not like it so"
+   },
+   {
+    "lines": [
+     5108,
+     5117
+    ],
+    "kind": "form",
+    "ours": "Do you",
+    "context": "the tour of Scotland alone"
+   },
+   {
+    "lines": [
+     5125,
+     5128
+    ],
+    "kind": "form",
+    "ours": "the monster",
+    "context": "did not doubt but that"
+   },
+   {
+    "lines": [
+     5140,
+     5149
+    ],
+    "kind": "form",
+    "ours": "but three",
+    "context": "the whole island there were"
+   },
+   {
+    "lines": [
+     5151,
+     5159
+    ],
+    "kind": "form",
+    "ours": "the waves",
+    "context": "the sea to listen to"
+   },
+   {
+    "lines": [
+     5161,
+     5170
+    ],
+    "kind": "form",
+    "ours": "During my",
+    "context": "in which I was engaged"
+   },
+   {
+    "lines": [
+     5193,
+     5213
+    ],
+    "kind": "form",
+    "ours": "fresh provocation",
+    "context": "again alone exasperated by the"
+   },
+   {
+    "lines": [
+     5215,
+     5226
+    ],
+    "kind": "form",
+    "ours": "at the",
+    "context": "to buy its own peace"
+   },
+   {
+    "lines": [
+     5236,
+     5241
+    ],
+    "kind": "form",
+    "ours": "on whose",
+    "context": "saw me destroy the creature"
+   },
+   {
+    "lines": [
+     5281,
+     5285
+    ],
+    "kind": "form",
+    "ours": "be hateful",
+    "context": "the light of day will"
+   },
+   {
+    "lines": [
+     5339,
+     5348
+    ],
+    "kind": "form",
+    "ours": "the house",
+    "context": "depths of despair I left"
+   },
+   {
+    "lines": [
+     5388,
+     5399
+    ],
+    "kind": "form",
+    "ours": "had been",
+    "context": "felt as if a film"
+   },
+   {
+    "lines": [
+     5401,
+     5416
+    ],
+    "kind": "form",
+    "ours": "shuddering anxiety",
+    "context": "dreadful crime and avoided with"
+   },
+   {
+    "lines": [
+     5440,
+     5444
+    ],
+    "kind": "form",
+    "ours": "suddenly I",
+    "context": "to hold the rudder when"
+   },
+   {
+    "lines": [
+     5464,
+     5471
+    ],
+    "kind": "form",
+    "ours": "so kind",
+    "context": "said I will you be"
+   },
+   {
+    "lines": [
+     5497,
+     5499
+    ],
+    "kind": "word",
+    "ours": "Aye",
+    "context": ""
+   },
+   {
+    "lines": [
+     5501,
+     5508
+    ],
+    "kind": "form",
+    "ours": "presently recovered",
+    "context": "answer startled me but I"
+   },
+   {
+    "lines": [
+     5525,
+     5544
+    ],
+    "kind": "form",
+    "ours": "observed a",
+    "context": "when about ten o'clock they"
+   },
+   {
+    "lines": [
+     5525,
+     5544
+    ],
+    "kind": "form",
+    "ours": "that the",
+    "context": "were not wet and even"
+   },
+   {
+    "lines": [
+     5565,
+     5568
+    ],
+    "kind": "form",
+    "ours": "the town",
+    "context": "it and Daniel went to"
+   },
+   {
+    "lines": [
+     5579,
+     5589
+    ],
+    "kind": "form",
+    "ours": "observed what",
+    "context": "interment that it might be"
+   },
+   {
+    "lines": [
+     5591,
+     5601
+    ],
+    "kind": "word",
+    "ours": "the",
+    "context": "me of the anguish of"
+   },
+   {
+    "lines": [
+     5606,
+     5614
+    ],
+    "kind": "form",
+    "ours": "murderer of",
+    "context": "frightful I called myself the"
+   },
+   {
+    "lines": [
+     5616,
+     5622
+    ],
+    "kind": "form",
+    "ours": "was I",
+    "context": "the tomb Of what materials"
+   },
+   {
+    "lines": [
+     5633,
+     5639
+    ],
+    "kind": "word",
+    "ours": "characterize",
+    "context": "those bad qualities which often"
+   },
+   {
+    "lines": [
+     5719,
+     5726
+    ],
+    "kind": "form",
+    "ours": "misfortune and",
+    "context": "relations an account of your"
+   },
+   {
+    "lines": [
+     5735,
+     5739
+    ],
+    "kind": "form",
+    "ours": "as a",
+    "context": "with the death of Clerval"
+   },
+   {
+    "lines": [
+     5755,
+     5758
+    ],
+    "kind": "form",
+    "ours": "and pleased",
+    "context": "My change of manner surprised"
+   },
+   {
+    "lines": [
+     5765,
+     5771
+    ],
+    "kind": "form",
+    "ours": "wretched appearance",
+    "context": "at the barred windows and"
+   },
+   {
+    "lines": [
+     5787,
+     5799
+    ],
+    "kind": "form",
+    "ours": "might bury",
+    "context": "for some mighty revolution that"
+   },
+   {
+    "lines": [
+     5852,
+     5866
+    ],
+    "kind": "form",
+    "ours": "in the",
+    "context": "was midnight My father slept"
+   },
+   {
+    "lines": [
+     5868,
+     5878
+    ],
+    "kind": "form",
+    "ours": "was watching",
+    "context": "my ears My father who"
+   },
+   {
+    "lines": [
+     5886,
+     5893
+    ],
+    "kind": "form",
+    "ours": "endured when",
+    "context": "again feel the pang I"
+   },
+   {
+    "lines": [
+     5964,
+     5968
+    ],
+    "kind": "form",
+    "ours": "by time",
+    "context": "year ago even perhaps augmented"
+   },
+   {
+    "lines": [
+     5988,
+     6007
+    ],
+    "kind": "form",
+    "ours": "you might",
+    "context": "could not help supposing that"
+   },
+   {
+    "lines": [
+     6021,
+     6034
+    ],
+    "kind": "form",
+    "ours": "threat of",
+    "context": "I had before forgotten the"
+   },
+   {
+    "lines": [
+     6021,
+     6034
+    ],
+    "kind": "form",
+    "ours": "balanced by",
+    "context": "I possessed a treasure alas"
+   },
+   {
+    "lines": [
+     6036,
+     6051
+    ],
+    "kind": "form",
+    "ours": "in the",
+    "context": "as binding him to peace"
+   },
+   {
+    "lines": [
+     6053,
+     6064
+    ],
+    "kind": "form",
+    "ours": "being surprised",
+    "context": "horror and then far from"
+   },
+   {
+    "lines": [
+     6074,
+     6078
+    ],
+    "kind": "word",
+    "ours": "on",
+    "context": "it and when I thought"
+   },
+   {
+    "lines": [
+     6097,
+     6102
+    ],
+    "kind": "form",
+    "ours": "new and",
+    "context": "shall have softened your despair"
+   },
+   {
+    "lines": [
+     6115,
+     6121
+    ],
+    "kind": "form",
+    "ours": "I had",
+    "context": "God if for one instant"
+   },
+   {
+    "lines": [
+     6123,
+     6131
+    ],
+    "kind": "form",
+    "ours": "not unmingled",
+    "context": "our union with placid contentment"
+   },
+   {
+    "lines": [
+     6193,
+     6196
+    ],
+    "kind": "form",
+    "ours": "it continually",
+    "context": "shone in her eyes but"
+   },
+   {
+    "lines": [
+     6224,
+     6229
+    ],
+    "kind": "form",
+    "ours": "while the",
+    "context": "vulture and dimmed her rays"
+   },
+   {
+    "lines": [
+     6250,
+     6260
+    ],
+    "kind": "form",
+    "ours": "Elizabeth had",
+    "context": "from the room into which"
+   },
+   {
+    "lines": [
+     6262,
+     6269
+    ],
+    "kind": "form",
+    "ours": "it is",
+    "context": "obstinate and clings closest where"
+   },
+   {
+    "lines": [
+     6271,
+     6283
+    ],
+    "kind": "form",
+    "ours": "The murderous",
+    "context": "I had loved and cherished"
+   },
+   {
+    "lines": [
+     6321,
+     6338
+    ],
+    "kind": "form",
+    "ours": "and the",
+    "context": "but the wind was unfavourable"
+   },
+   {
+    "lines": [
+     6321,
+     6338
+    ],
+    "kind": "form",
+    "ours": "observed by",
+    "context": "before they had then been"
+   },
+   {
+    "lines": [
+     6347,
+     6356
+    ],
+    "kind": "form",
+    "ours": "and Ernest",
+    "context": "arrived at Geneva My father"
+   },
+   {
+    "lines": [
+     6358,
+     6365
+    ],
+    "kind": "form",
+    "ours": "flowery meadows",
+    "context": "dreamt that I wandered in"
+   },
+   {
+    "lines": [
+     6428,
+     6434
+    ],
+    "kind": "form",
+    "ours": "will exert",
+    "context": "are mistaken said he I"
+   },
+   {
+    "lines": [
+     6470,
+     6473
+    ],
+    "kind": "form",
+    "ours": "with a",
+    "context": "became hateful I provided myself"
+   },
+   {
+    "lines": [
+     6509,
+     6512
+    ],
+    "kind": "form",
+    "ours": "almost assured",
+    "context": "solemnity and an awe which"
+   },
+   {
+    "lines": [
+     6535,
+     6553
+    ],
+    "kind": "form",
+    "ours": "indeed coarse",
+    "context": "inspirited me The fare was"
+   },
+   {
+    "lines": [
+     6564,
+     6582
+    ],
+    "kind": "form",
+    "ours": "and that",
+    "context": "dreaming until night should come"
+   },
+   {
+    "lines": [
+     6584,
+     6593
+    ],
+    "kind": "form",
+    "ours": "is complete",
+    "context": "you live and my power"
+   },
+   {
+    "lines": [
+     6601,
+     6607
+    ],
+    "kind": "form",
+    "ours": "hiding places",
+    "context": "starvation had forced from their"
+   },
+   {
+    "lines": [
+     6628,
+     6645
+    ],
+    "kind": "form",
+    "ours": "seashore",
+    "context": "a wretched hamlet on the"
+   },
+   {
+    "lines": [
+     6628,
+     6645
+    ],
+    "kind": "form",
+    "ours": "journey across",
+    "context": "horror-struck villagers had pursued his"
+   },
+   {
+    "lines": [
+     6696,
+     6705
+    ],
+    "kind": "form",
+    "ours": "sea was",
+    "context": "ever done before A ground"
+   },
+   {
+    "lines": [
+     6707,
+     6719
+    ],
+    "kind": "form",
+    "ours": "was astounded",
+    "context": "came so far north and"
+   },
+   {
+    "lines": [
+     6707,
+     6719
+    ],
+    "kind": "word",
+    "ours": "still",
+    "context": "boat with which I could"
+   },
+   {
+    "lines": [
+     6721,
+     6735
+    ],
+    "kind": "form",
+    "ours": "my vengeance",
+    "context": "will seek him and satisfy"
+   },
+   {
+    "lines": [
+     6777,
+     6790
+    ],
+    "kind": "form",
+    "ours": "own elevated",
+    "context": "which this tale and his"
+   },
+   {
+    "lines": [
+     6801,
+     6822
+    ],
+    "kind": "form",
+    "ours": "of their",
+    "context": "now burning with the idea"
+   },
+   {
+    "lines": [
+     6859,
+     6866
+    ],
+    "kind": "form",
+    "ours": "I am",
+    "context": "dearer friends that inhabit it"
+   },
+   {
+    "lines": [
+     6904,
+     6917
+    ],
+    "kind": "form",
+    "ours": "eyes half",
+    "context": "countenance of my friend his"
+   },
+   {
+    "lines": [
+     6904,
+     6917
+    ],
+    "kind": "word",
+    "ours": "coarse",
+    "context": "I would instantly direct my"
+   },
+   {
+    "lines": [
+     6927,
+     6949
+    ],
+    "kind": "form",
+    "ours": "or be",
+    "context": "yourselves cowards Oh be men"
+   },
+   {
+    "lines": [
+     7003,
+     7007
+    ],
+    "kind": "form",
+    "ours": "was too",
+    "context": "the bed but the exertion"
+   },
+   {
+    "lines": [
+     7015,
+     7038
+    ],
+    "kind": "form",
+    "ours": "Think not",
+    "context": "may still be in being"
+   },
+   {
+    "lines": [
+     7015,
+     7038
+    ],
+    "kind": "word",
+    "ours": "shewed",
+    "context": "for the first creature He"
+   },
+   {
+    "lines": [
+     7015,
+     7038
+    ],
+    "kind": "form",
+    "ours": "in evil",
+    "context": "shewed unparalleled malignity and selfishness"
+   },
+   {
+    "lines": [
+     7057,
+     7061
+    ],
+    "kind": "form",
+    "ours": "by his",
+    "context": "spoke and at length exhausted"
+   },
+   {
+    "lines": [
+     7070,
+     7074
+    ],
+    "kind": "form",
+    "ours": "but hoarser",
+    "context": "as of a human voice"
+   },
+   {
+    "lines": [
+     7098,
+     7102
+    ],
+    "kind": "form",
+    "ours": "that I",
+    "context": "being what does it avail"
+   },
+   {
+    "lines": [
+     7128,
+     7144
+    ],
+    "kind": "form",
+    "ours": "heart-broken",
+    "context": "Clerval I returned to Switzerland"
+   },
+   {
+    "lines": [
+     7128,
+     7144
+    ],
+    "kind": "form",
+    "ours": "cast off",
+    "context": "was not miserable I had"
+   },
+   {
+    "lines": [
+     7158,
+     7179
+    ],
+    "kind": "word",
+    "ours": "transcendant",
+    "context": "once filled with sublime and"
+   },
+   {
+    "lines": [
+     7181,
+     7193
+    ],
+    "kind": "form",
+    "ours": "to destroy",
+    "context": "execrate the rustic who sought"
+   },
+   {
+    "lines": [
+     7195,
+     7204
+    ],
+    "kind": "form",
+    "ours": "the heart",
+    "context": "the deed I think on"
+   },
+   {
+    "lines": [
+     7206,
+     7225
+    ],
+    "kind": "form",
+    "ours": "shall die",
+    "context": "as I have been I"
+   }
+  ],
+  "second_readings_published": false
+ },
+ "pg42324": {
+  "second": "fv_chapters:f1831",
+  "paired_by": "blocks",
+  "blocks_compared": 782,
+  "blocks": 803,
+  "poems_compared": [
+   {
+    "lines": [
+     34,
+     298
+    ]
+   },
+   {
+    "lines": [
+     317,
+     431
+    ]
+   },
+   {
+    "lines": [
+     441,
+     600
+    ]
+   },
+   {
+    "lines": [
+     610,
+     1343
+    ]
+   },
+   {
+    "lines": [
+     1347,
+     1768
+    ]
+   },
+   {
+    "lines": [
+     1775,
+     7109
+    ]
+   },
+   {
+    "lines": [
+     7115,
+     7621
+    ]
+   }
+  ],
+  "disagreements": [
+   {
+    "lines": [
+     34,
+     43
+    ],
+    "kind": "word",
+    "ours": "when",
+    "context": "frequently asked me How I"
+   },
+   {
+    "lines": [
+     45,
+     57
+    ],
+    "kind": "form",
+    "ours": "doing as",
+    "context": "was a close imitator rather"
+   },
+   {
+    "lines": [
+     97,
+     114
+    ],
+    "kind": "form",
+    "ours": "the beaver",
+    "context": "in complete armour but with"
+   },
+   {
+    "lines": [
+     131,
+     140
+    ],
+    "kind": "form",
+    "ours": "which would",
+    "context": "us to this task One"
+   },
+   {
+    "lines": [
+     155,
+     167
+    ],
+    "kind": "form",
+    "ours": "of Dr",
+    "context": "They talked of the experiments"
+   },
+   {
+    "lines": [
+     169,
+     189
+    ],
+    "kind": "form",
+    "ours": "corpse which",
+    "context": "transient existence of the hideous"
+   },
+   {
+    "lines": [
+     266,
+     279
+    ],
+    "kind": "form",
+    "ours": "were mingled",
+    "context": "resources of mind Other motives"
+   },
+   {
+    "lines": [
+     373,
+     380
+    ],
+    "kind": "form",
+    "ours": "lifted it",
+    "context": "effusions entranced my soul and"
+   },
+   {
+    "lines": [
+     406,
+     414
+    ],
+    "kind": "form",
+    "ours": "have already",
+    "context": "furs a dress which I"
+   },
+   {
+    "lines": [
+     449,
+     474
+    ],
+    "kind": "form",
+    "ours": "of feeling",
+    "context": "poor medium for the communication"
+   },
+   {
+    "lines": [
+     521,
+     529
+    ],
+    "kind": "form",
+    "ours": "I may",
+    "context": "consolation for my toils which"
+   },
+   {
+    "lines": [
+     531,
+     546
+    ],
+    "kind": "word",
+    "ours": "",
+    "context": "for the dangerous mysteries of"
+   },
+   {
+    "lines": [
+     566,
+     566
+    ],
+    "kind": "word",
+    "ours": "To Mrs Saville England",
+    "context": ""
+   },
+   {
+    "lines": [
+     568,
+     568
+    ],
+    "kind": "word",
+    "ours": "July 7th 17",
+    "context": "MY DEAR SISTER"
+   },
+   {
+    "lines": [
+     640,
+     644
+    ],
+    "kind": "form",
+    "ours": "to encounter",
+    "context": "to until the morning fearing"
+   },
+   {
+    "lines": [
+     756,
+     761
+    ],
+    "kind": "form",
+    "ours": "so gentle",
+    "context": "most poignant grief He is"
+   },
+   {
+    "lines": [
+     935,
+     943
+    ],
+    "kind": "form",
+    "ours": "the poor",
+    "context": "like a protecting spirit to"
+   },
+   {
+    "lines": [
+     985,
+     1008
+    ],
+    "kind": "word",
+    "ours": "desired",
+    "context": "care My mother had much"
+   },
+   {
+    "lines": [
+     1038,
+     1049
+    ],
+    "kind": "form",
+    "ours": "and cherish",
+    "context": "mine mine to protect love"
+   },
+   {
+    "lines": [
+     1057,
+     1074
+    ],
+    "kind": "word",
+    "ours": "",
+    "context": "scope for admiration and delight"
+   },
+   {
+    "lines": [
+     1057,
+     1074
+    ],
+    "kind": "word",
+    "ours": "investigating their",
+    "context": "of things I delighted in"
+   },
+   {
+    "lines": [
+     1076,
+     1093
+    ],
+    "kind": "form",
+    "ours": "and the",
+    "context": "resided principally in the latter"
+   },
+   {
+    "lines": [
+     1114,
+     1130
+    ],
+    "kind": "form",
+    "ours": "those whose",
+    "context": "was to become one among"
+   },
+   {
+    "lines": [
+     1183,
+     1191
+    ],
+    "kind": "form",
+    "ours": "were utterly",
+    "context": "their secondary and tertiary grades"
+   },
+   {
+    "lines": [
+     1218,
+     1229
+    ],
+    "kind": "form",
+    "ours": "any thing",
+    "context": "of wood I never beheld"
+   },
+   {
+    "lines": [
+     1328,
+     1333
+    ],
+    "kind": "form",
+    "ours": "and cousins",
+    "context": "taught to call her uncle"
+   },
+   {
+    "lines": [
+     1377,
+     1387
+    ],
+    "kind": "word",
+    "ours": "Mr",
+    "context": "door led me first to"
+   },
+   {
+    "lines": [
+     1437,
+     1449
+    ],
+    "kind": "form",
+    "ours": "were nearly",
+    "context": "the back of his head"
+   },
+   {
+    "lines": [
+     1473,
+     1500
+    ],
+    "kind": "form",
+    "ours": "only remained",
+    "context": "were as a dream There"
+   },
+   {
+    "lines": [
+     1527,
+     1542
+    ],
+    "kind": "word",
+    "ours": "enquirers",
+    "context": "genius and discrimination which modern"
+   },
+   {
+    "lines": [
+     1544,
+     1565
+    ],
+    "kind": "form",
+    "ours": "heart-felt",
+    "context": "M Waldman expressed the most"
+   },
+   {
+    "lines": [
+     1567,
+     1600
+    ],
+    "kind": "form",
+    "ours": "the science",
+    "context": "death I became acquainted with"
+   },
+   {
+    "lines": [
+     1610,
+     1623
+    ],
+    "kind": "form",
+    "ours": "so great",
+    "context": "toils But this discovery was"
+   },
+   {
+    "lines": [
+     1636,
+     1659
+    ],
+    "kind": "form",
+    "ours": "I considered",
+    "context": "work be imperfect yet when"
+   },
+   {
+    "lines": [
+     1718,
+     1732
+    ],
+    "kind": "form",
+    "ours": "that I",
+    "context": "he was justified in conceiving"
+   },
+   {
+    "lines": [
+     1785,
+     1815
+    ],
+    "kind": "form",
+    "ours": "courtyard",
+    "context": "I took refuge in the"
+   },
+   {
+    "lines": [
+     1830,
+     1838
+    ],
+    "kind": "form",
+    "ours": "the sixth",
+    "context": "steeple and clock which indicated"
+   },
+   {
+    "lines": [
+     1865,
+     1881
+    ],
+    "kind": "form",
+    "ours": "own good",
+    "context": "our mutual friends and his"
+   },
+   {
+    "lines": [
+     1898,
+     1913
+    ],
+    "kind": "form",
+    "ours": "but nothing",
+    "context": "them on the other side"
+   },
+   {
+    "lines": [
+     1980,
+     1984
+    ],
+    "kind": "form",
+    "ours": "handwriting",
+    "context": "from you in your own"
+   },
+   {
+    "lines": [
+     2078,
+     2097
+    ],
+    "kind": "form",
+    "ours": "for ever",
+    "context": "she is now at peace"
+   },
+   {
+    "lines": [
+     2099,
+     2104
+    ],
+    "kind": "form",
+    "ours": "eyelashes",
+    "context": "sweet laughing blue eyes dark"
+   },
+   {
+    "lines": [
+     2224,
+     2242
+    ],
+    "kind": "form",
+    "ours": "those of",
+    "context": "bloomed in the hedges while"
+   },
+   {
+    "lines": [
+     2312,
+     2318
+    ],
+    "kind": "form",
+    "ours": "We have",
+    "context": "the murderer to the deed"
+   },
+   {
+    "lines": [
+     2359,
+     2369
+    ],
+    "kind": "form",
+    "ours": "heart-felt",
+    "context": "he could only express his"
+   },
+   {
+    "lines": [
+     2394,
+     2399
+    ],
+    "kind": "form",
+    "ours": "Dear mountains",
+    "context": "I wept like a child"
+   },
+   {
+    "lines": [
+     2428,
+     2439
+    ],
+    "kind": "form",
+    "ours": "recovered itself",
+    "context": "pitchy darkness until the eye"
+   },
+   {
+    "lines": [
+     2463,
+     2471
+    ],
+    "kind": "form",
+    "ours": "which he",
+    "context": "elapsed since the night on"
+   },
+   {
+    "lines": [
+     2538,
+     2543
+    ],
+    "kind": "form",
+    "ours": "all the",
+    "context": "so amiable and fond of"
+   },
+   {
+    "lines": [
+     2643,
+     2656
+    ],
+    "kind": "form",
+    "ours": "tear seemed",
+    "context": "where we were seated A"
+   },
+   {
+    "lines": [
+     2689,
+     2705
+    ],
+    "kind": "form",
+    "ours": "the murder",
+    "context": "of the night on which"
+   },
+   {
+    "lines": [
+     2753,
+     2766
+    ],
+    "kind": "form",
+    "ours": "innocent to",
+    "context": "hellish sport have betrayed the"
+   },
+   {
+    "lines": [
+     2799,
+     2804
+    ],
+    "kind": "form",
+    "ours": "expressed a",
+    "context": "that the poor victim had"
+   },
+   {
+    "lines": [
+     2837,
+     2843
+    ],
+    "kind": "form",
+    "ours": "thought with",
+    "context": "weeping and then continued I"
+   },
+   {
+    "lines": [
+     2852,
+     2857
+    ],
+    "kind": "word",
+    "ours": "now",
+    "context": "her head mournfully I do"
+   },
+   {
+    "lines": [
+     2872,
+     2876
+    ],
+    "kind": "form",
+    "ours": "a wretch",
+    "context": "affection of others to such"
+   },
+   {
+    "lines": [
+     3008,
+     3017
+    ],
+    "kind": "form",
+    "ours": "are sent",
+    "context": "first of those sorrows which"
+   },
+   {
+    "lines": [
+     3079,
+     3097
+    ],
+    "kind": "form",
+    "ours": "the waterfalls",
+    "context": "rocks and the dashing of"
+   },
+   {
+    "lines": [
+     3122,
+     3129
+    ],
+    "kind": "form",
+    "ours": "and of",
+    "context": "extreme fatigue both of body"
+   },
+   {
+    "lines": [
+     3177,
+     3198
+    ],
+    "kind": "form",
+    "ours": "only renders",
+    "context": "apparent in the brute it"
+   },
+   {
+    "lines": [
+     3228,
+     3241
+    ],
+    "kind": "form",
+    "ours": "and abhorred",
+    "context": "shape came nearer sight tremendous"
+   },
+   {
+    "lines": [
+     3269,
+     3283
+    ],
+    "kind": "form",
+    "ours": "dear to",
+    "context": "an accumulation of anguish is"
+   },
+   {
+    "lines": [
+     3289,
+     3313
+    ],
+    "kind": "form",
+    "ours": "do not",
+    "context": "your compassion be moved and"
+   },
+   {
+    "lines": [
+     3441,
+     3451
+    ],
+    "kind": "form",
+    "ours": "berries were",
+    "context": "embers I found that the"
+   },
+   {
+    "lines": [
+     3553,
+     3575
+    ],
+    "kind": "form",
+    "ours": "disconsolate attitude",
+    "context": "on his hands in a"
+   },
+   {
+    "lines": [
+     3588,
+     3599
+    ],
+    "kind": "form",
+    "ours": "contrast between",
+    "context": "could exceed in beauty the"
+   },
+   {
+    "lines": [
+     3669,
+     3673
+    ],
+    "kind": "form",
+    "ours": "store for",
+    "context": "steal a part of their"
+   },
+   {
+    "lines": [
+     3688,
+     3709
+    ],
+    "kind": "form",
+    "ours": "and was",
+    "context": "to each of these sounds"
+   },
+   {
+    "lines": [
+     3778,
+     3789
+    ],
+    "kind": "form",
+    "ours": "During the",
+    "context": "in my hovel was uniform"
+   },
+   {
+    "lines": [
+     3846,
+     3856
+    ],
+    "kind": "form",
+    "ours": "shining raven",
+    "context": "expression Her hair of a"
+   },
+   {
+    "lines": [
+     3927,
+     3931
+    ],
+    "kind": "form",
+    "ours": "might more",
+    "context": "in close attention that I"
+   },
+   {
+    "lines": [
+     3965,
+     3969
+    ],
+    "kind": "form",
+    "ours": "new wonders",
+    "context": "of the cottagers now opened"
+   },
+   {
+    "lines": [
+     3991,
+     4003
+    ],
+    "kind": "form",
+    "ours": "of Agatha",
+    "context": "my fellows The gentle words"
+   },
+   {
+    "lines": [
+     4038,
+     4045
+    ],
+    "kind": "form",
+    "ours": "had lived",
+    "context": "family in France where he"
+   },
+   {
+    "lines": [
+     4072,
+     4077
+    ],
+    "kind": "form",
+    "ours": "promise of",
+    "context": "in his interests by the"
+   },
+   {
+    "lines": [
+     4142,
+     4153
+    ],
+    "kind": "form",
+    "ours": "was torture",
+    "context": "whom he loved This idea"
+   },
+   {
+    "lines": [
+     4181,
+     4188
+    ],
+    "kind": "form",
+    "ours": "convey him",
+    "context": "consequently hired a vessel to"
+   },
+   {
+    "lines": [
+     4239,
+     4255
+    ],
+    "kind": "word",
+    "ours": "ecstacy",
+    "context": "that sometimes raised me to"
+   },
+   {
+    "lines": [
+     4291,
+     4304
+    ],
+    "kind": "form",
+    "ours": "which had",
+    "context": "had read the other volumes"
+   },
+   {
+    "lines": [
+     4395,
+     4403
+    ],
+    "kind": "form",
+    "ours": "a long",
+    "context": "Agatha and Felix departed on"
+   },
+   {
+    "lines": [
+     4434,
+     4436
+    ],
+    "kind": "form",
+    "ours": "claim the",
+    "context": "I am now going to"
+   },
+   {
+    "lines": [
+     4576,
+     4582
+    ],
+    "kind": "word",
+    "ours": "passed",
+    "context": "the family arose That hour"
+   },
+   {
+    "lines": [
+     4623,
+     4633
+    ],
+    "kind": "form",
+    "ours": "edge of",
+    "context": "on the western horizon the"
+   },
+   {
+    "lines": [
+     4780,
+     4788
+    ],
+    "kind": "form",
+    "ours": "a most",
+    "context": "it was a portrait of"
+   },
+   {
+    "lines": [
+     4806,
+     4815
+    ],
+    "kind": "form",
+    "ours": "and see",
+    "context": "me Should she indeed awake"
+   },
+   {
+    "lines": [
+     4854,
+     4869
+    ],
+    "kind": "form",
+    "ours": "would not",
+    "context": "than he pities me You"
+   },
+   {
+    "lines": [
+     4875,
+     4888
+    ],
+    "kind": "form",
+    "ours": "that you",
+    "context": "for you do not reflect"
+   },
+   {
+    "lines": [
+     4890,
+     4895
+    ],
+    "kind": "form",
+    "ours": "portion of",
+    "context": "maker owe him all the"
+   },
+   {
+    "lines": [
+     4927,
+     4933
+    ],
+    "kind": "form",
+    "ours": "to stifle",
+    "context": "horror and hatred I tried"
+   },
+   {
+    "lines": [
+     4966,
+     4970
+    ],
+    "kind": "form",
+    "ours": "shall never",
+    "context": "prayer while they exist you"
+   },
+   {
+    "lines": [
+     5018,
+     5040
+    ],
+    "kind": "form",
+    "ours": "degree of",
+    "context": "to restore me to some"
+   },
+   {
+    "lines": [
+     5066,
+     5069
+    ],
+    "kind": "form",
+    "ours": "reassure",
+    "context": "My dear father"
+   },
+   {
+    "lines": [
+     5071,
+     5084
+    ],
+    "kind": "word",
+    "ours": "of",
+    "context": "The expression of your sentiments"
+   },
+   {
+    "lines": [
+     5071,
+     5084
+    ],
+    "kind": "form",
+    "ours": "and recent",
+    "context": "marriage We have been unfortunate"
+   },
+   {
+    "lines": [
+     5098,
+     5114
+    ],
+    "kind": "form",
+    "ours": "Once commenced",
+    "context": "I loved while thus employed"
+   },
+   {
+    "lines": [
+     5147,
+     5159
+    ],
+    "kind": "form",
+    "ours": "one feeling",
+    "context": "arrangements for my journey but"
+   },
+   {
+    "lines": [
+     5210,
+     5238
+    ],
+    "kind": "form",
+    "ours": "beautiful scenes",
+    "context": "seen he said the most"
+   },
+   {
+    "lines": [
+     5317,
+     5335
+    ],
+    "kind": "form",
+    "ours": "the pleasures",
+    "context": "might not debar him from"
+   },
+   {
+    "lines": [
+     5360,
+     5376
+    ],
+    "kind": "form",
+    "ours": "to him",
+    "context": "This city had remained faithful"
+   },
+   {
+    "lines": [
+     5389,
+     5399
+    ],
+    "kind": "form",
+    "ours": "the iron",
+    "context": "free and lofty spirit but"
+   },
+   {
+    "lines": [
+     5431,
+     5448
+    ],
+    "kind": "form",
+    "ours": "neglected my",
+    "context": "not sorry I had now"
+   },
+   {
+    "lines": [
+     5502,
+     5510
+    ],
+    "kind": "form",
+    "ours": "ever-changing",
+    "context": "It was a monotonous yet"
+   },
+   {
+    "lines": [
+     5566,
+     5577
+    ],
+    "kind": "form",
+    "ours": "his fiendish",
+    "context": "had been struck senseless by"
+   },
+   {
+    "lines": [
+     5609,
+     5615
+    ],
+    "kind": "form",
+    "ours": "and wished",
+    "context": "presentiment of who it was"
+   },
+   {
+    "lines": [
+     5621,
+     5627
+    ],
+    "kind": "word",
+    "ours": "",
+    "context": "among the deserts of Scotland"
+   },
+   {
+    "lines": [
+     5756,
+     5772
+    ],
+    "kind": "form",
+    "ours": "At one",
+    "context": "any encounter with my fellow-creatures"
+   },
+   {
+    "lines": [
+     5840,
+     5841
+    ],
+    "kind": "word",
+    "ours": "",
+    "context": "the English may be but"
+   },
+   {
+    "lines": [
+     5903,
+     5908
+    ],
+    "kind": "form",
+    "ours": "chair for",
+    "context": "me to lean on a"
+   },
+   {
+    "lines": [
+     5936,
+     5946
+    ],
+    "kind": "form",
+    "ours": "in the",
+    "context": "been conversing with several persons"
+   },
+   {
+    "lines": [
+     5980,
+     5987
+    ],
+    "kind": "form",
+    "ours": "stretched on",
+    "context": "a dream in a prison"
+   },
+   {
+    "lines": [
+     6016,
+     6023
+    ],
+    "kind": "form",
+    "ours": "of love",
+    "context": "me with the gentle voice"
+   },
+   {
+    "lines": [
+     6056,
+     6058
+    ],
+    "kind": "form",
+    "ours": "strange events",
+    "context": "am by a course of"
+   },
+   {
+    "lines": [
+     6166,
+     6177
+    ],
+    "kind": "word",
+    "ours": "allowed",
+    "context": "charge that I was again"
+   },
+   {
+    "lines": [
+     6166,
+     6177
+    ],
+    "kind": "word",
+    "ours": "permitted",
+    "context": "breathe the fresh atmosphere and"
+   },
+   {
+    "lines": [
+     6166,
+     6177
+    ],
+    "kind": "form",
+    "ours": "saw around",
+    "context": "and gay of heart I"
+   },
+   {
+    "lines": [
+     6353,
+     6372
+    ],
+    "kind": "form",
+    "ours": "to solitude",
+    "context": "last autumn so unhappy flying"
+   },
+   {
+    "lines": [
+     6374,
+     6378
+    ],
+    "kind": "form",
+    "ours": "to-morrow",
+    "context": "disturb you do not answer"
+   },
+   {
+    "lines": [
+     6499,
+     6508
+    ],
+    "kind": "form",
+    "ours": "proceed to",
+    "context": "after our union we should"
+   },
+   {
+    "lines": [
+     6619,
+     6629
+    ],
+    "kind": "form",
+    "ours": "corner that",
+    "context": "the house and inspecting every"
+   },
+   {
+    "lines": [
+     6655,
+     6664
+    ],
+    "kind": "form",
+    "ours": "before been",
+    "context": "windows of the room had"
+   },
+   {
+    "lines": [
+     6721,
+     6731
+    ],
+    "kind": "form",
+    "ours": "fiend that",
+    "context": "remain Cursed cursed be the"
+   },
+   {
+    "lines": [
+     6839,
+     6843
+    ],
+    "kind": "form",
+    "ours": "calculating and",
+    "context": "and allowed me to be"
+   },
+   {
+    "lines": [
+     6884,
+     6887
+    ],
+    "kind": "word",
+    "ours": "adjuration",
+    "context": "I had begun my"
+   },
+   {
+    "lines": [
+     6939,
+     6957
+    ],
+    "kind": "form",
+    "ours": "enjoying health",
+    "context": "Elizabeth's voice and beheld Clerval"
+   },
+   {
+    "lines": [
+     7043,
+     7058
+    ],
+    "kind": "form",
+    "ours": "warm tears",
+    "context": "did hope revisit my heart"
+   },
+   {
+    "lines": [
+     7166,
+     7173
+    ],
+    "kind": "form",
+    "ours": "own history",
+    "context": "not always confined to his"
+   },
+   {
+    "lines": [
+     7198,
+     7202
+    ],
+    "kind": "form",
+    "ours": "to know",
+    "context": "I have gained him only"
+   },
+   {
+    "lines": [
+     7233,
+     7241
+    ],
+    "kind": "form",
+    "ours": "reflect that",
+    "context": "Yet it is terrible to"
+   },
+   {
+    "lines": [
+     7300,
+     7322
+    ],
+    "kind": "form",
+    "ours": "the shame",
+    "context": "and dragged your captain to"
+   },
+   {
+    "lines": [
+     7429,
+     7433
+    ],
+    "kind": "form",
+    "ours": "for ever",
+    "context": "feebly and his eyes closed"
+   },
+   {
+    "lines": [
+     7530,
+     7551
+    ],
+    "kind": "form",
+    "ours": "my outward",
+    "context": "meet with beings who pardoning"
+   },
+   {
+    "lines": [
+     7567,
+     7577
+    ],
+    "kind": "form",
+    "ours": "for the",
+    "context": "it was conceived and long"
+   }
+  ],
+  "second_readings_published": false
+ },
+ "pg9622": {
+  "second": "ws_rime1798",
+  "paired_by": "blocks",
+  "blocks_compared": 151,
+  "blocks": 151,
+  "poems_compared": [
+   {
+    "lines": [
+     176,
+     1005
+    ]
+   }
+  ],
+  "disagreements": [
+   {
+    "lines": [
+     341,
+     344
+    ],
+    "kind": "word",
+    "ours": "wither'd",
+    "second": "withered",
+    "context": "tongue thro utter drouth Was"
+   },
+   {
+    "lines": [
+     400,
+     403
+    ],
+    "kind": "word",
+    "ours": "these",
+    "second": "those",
+    "context": "behind them peer And are"
+   },
+   {
+    "lines": [
+     604,
+     607
+    ],
+    "kind": "word",
+    "ours": "dawn'd",
+    "second": "dawned",
+    "context": "The day-light"
+   }
+  ],
+  "second_readings_published": true
  }
 }

@@ -176,11 +176,9 @@ def test_wikiquote_page_text_skips_notes_and_navigation():
 def test_fame_needs_eight_words_in_a_row():
     f = fame.Fame.__new__(fame.Fame)
     f.runs = {"w": dict((r, "Page") for r in fame.ngrams("a b c d e f g h".split()))}
-    f.has_work = {"w": True}
-    assert f.label("w", "x a b c d e f g h y", "z")[0] == "famous"
-    assert f.label("w", "a b c d e f g x h", "z") == ("moderate", "")
-    f.has_work = {"w": False}
-    assert f.label("w", "nothing quoted", "here") == ("obscure", "")
+    assert f.label("w", "x a b c d e f g h y", "z") == ("famous", "Page: a b c d e f g h")
+    assert f.label("w", "z", "a b c d e f g h") [0] == "famous"
+    assert f.label("w", "a b c d e f g x h", "z") == ("not famous", "")
 
 
 # -- sampling -------------------------------------------------------------------
@@ -191,9 +189,11 @@ def test_the_draw_is_fixed_by_the_seed_and_ignores_input_order():
     assert sample.draw(ids, 7, "w") != sample.draw(ids, 8, "w")
 
 
-def test_removed_pairs_are_replaced_by_the_next_in_the_order():
-    s = {"cap": 2, "removed": {"b": "slip"}, "works": {"w": {"order": ["a", "b", "c", "d"]}}}
+def test_removed_and_skipped_pairs_are_replaced_by_the_next_in_the_order():
+    s = {"cap": 2, "removed": {"b": "hand check"}, "works": {"w": {"order": ["a", "b", "c", "d"]}}}
     assert sample.selected(s) == ["a", "c"]
+    s["skipped"] = {"a": "known transcription slip"}
+    assert sample.selected(s) == ["c", "d"]
 
 
 def test_a_side_is_transcription_checked_only_inside_a_compared_poem():
@@ -217,7 +217,7 @@ def test_sampled_pairs_carry_the_milestone_2_fields():
         assert p["tokens_changed_levelled"] >= candidates.MIN_CHANGED_TOKENS
         assert p["tokens_changed_levelled"] <= p["tokens_changed"]
         assert p["late"]["text_levelled"] == p["late"]["text"]
-        assert p["fame"] in ("famous", "moderate", "obscure") and (p["fame"] == "famous") == bool(p["fame_evidence"])
+        assert p["fame"] in ("famous", "not famous") and (p["fame"] == "famous") == bool(p["fame_evidence"])
         assert p["change_types"]
     assert all(n <= sample.CAP for n in per_author.values())
     assert 150 <= len(pairs) <= 300
@@ -230,3 +230,33 @@ def test_build_reproduces_the_committed_pairs_file():
                    check=True, stdout=subprocess.DEVNULL)
     after = open(build.PAIRS, encoding="utf-8").read()
     assert after == before, "".join(list(difflib.unified_diff(before.splitlines(True), after.splitlines(True)))[:20])
+
+
+# -- second witnesses ------------------------------------------------------------
+
+def test_variorum_files_are_read_in_book_order():
+    import transcheck as tc
+    names = ["f1818_vol_1_chapter_ii.xml", "f1818_vol_2_chapter_i.xml", "f1818_vol_1_letter_iv.xml",
+             "f1818_vol_1_preface.xml", "f1818_vol_1_chapter_x.xml", "f1818_vol_1_chapter_ix.xml"]
+    assert sorted(names, key=tc._variorum_order) == [
+        "f1818_vol_1_preface.xml", "f1818_vol_1_letter_iv.xml", "f1818_vol_1_chapter_ii.xml",
+        "f1818_vol_1_chapter_ix.xml", "f1818_vol_1_chapter_x.xml", "f1818_vol_2_chapter_i.xml"]
+
+
+def test_edition_check_sorts_ocr_noise_from_real_differences():
+    import editioncheck
+    assert editioncheck.classify(["ill", "made"], ["illmade"]) == "form"
+    assert editioncheck.classify(["laugh"], ["langh"]) == "ocr"
+    assert editioncheck.classify(["is"], ["18"]) == "ocr"
+    assert editioncheck.classify(["scant"], ["little"]) == "word"
+
+
+def test_no_variorum_reading_is_written_to_the_committed_check_file():
+    path = os.path.join(ROOT, "data", "pairs", "transcription_check.json")
+    if not os.path.exists(path):
+        pytest.skip("transcription_check.json not built")
+    report = json.load(open(path, encoding="utf-8"))
+    for source, entry in report.items():
+        if entry["second"].startswith("fv_chapters"):
+            assert entry["second_readings_published"] is False
+            assert all("second" not in spot for spot in entry["disagreements"])

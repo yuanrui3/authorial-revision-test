@@ -70,19 +70,27 @@ moved to the Whitman Archive on 2026-11-21.
 Milestone 2 finished on 2026-11-22 (`docs/milestone-2-report.md`). The aligner merges
 and splits blocks, a hand-decided spelling table gives `text_levelled`, and fame is
 set by Wikiquote. A seeded draw of 261 pairs, at most 75 per author, is in
-`data/pairs/pairs.jsonl`. 28 pairs were checked by hand and all passed, and all 75
-Whitman pairs were checked against a second transcription. Whitman's 1855 text now
+`data/pairs/pairs.jsonl`. The hand check passed every pair it read (27 remain in the
+sample), and all 75 Whitman pairs were checked against a second transcription. Whitman's 1855 text now
 comes from the Whitman Archive. The Frankenstein Variorum is not a text source (its
 licences conflict). No early text of *The American* that states its edition was
 found.
 
-Next is milestone 3 in `docs/spec.md`: prompts, a cached runner, per-author
-baselines, the held-out n-gram classifier, scoring, tests. First settle the five
-proposals at the end of the milestone 2 report; the fame rule as written sorts by
-work.
+The owner settled the report's proposals the same day (`docs/decisions.md`). Fame is
+now famous or not famous (66 and 195 pairs). Punctuation is not levelled; each
+author's baseline is reported beside the score.
+
+The three follow-up checks are done (report section 10). Gutenberg #177 is not the
+1877 first edition but probably a revised printing of 1879 or 1883. The Variorum and
+Wikisource's 1798 Rime now serve as second transcriptions. 11 sampled pairs with a
+slip or unresolved reading were replaced from the kept draw order. 156 of 261 pairs
+are transcription-checked on both sides.
+
+Next is milestone 3: prompts, a cached runner, per-author baselines, the held-out
+n-gram classifier, scoring, tests.
 
 Rebuild order after any change: `src/candidates.py`, `src/transcheck.py`,
-`src/sample.py`, `src/build.py`. The system `python3` has no pytest; run the tests
+`src/sample.py`, `src/editioncheck.py`, `src/build.py`. The system `python3` has no pytest; run the tests
 with `~/opt/anaconda3/bin/python3 -m pytest`.
 
 Run scripts that read `data/raw/` with `python3 -I`.

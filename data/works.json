@@ -1,5 +1,5 @@
 {
-  "note": "One entry per work in the benchmark. Read by src/candidates.py, src/fame.py and src/build.py. Source ids are those of data/raw_manifest.json. 'segments' is 'whole' when the two editions keep the same order throughout, and 'poem' when poems were reordered between editions, so each early poem is aligned with the late poem it became. 'shingle' is the word n-gram size used to find anchor blocks. 'wikiquote' lists the pages in source wq_fame used by the fame rule; 'wikiquote_has_work' records whether the work has its own Wikiquote page or section (docs/spec.md section 2.3), as read on the downloaded pages.",
+  "note": "One entry per work in the benchmark. Read by src/candidates.py, src/fame.py and src/build.py. Source ids are those of data/raw_manifest.json. 'segments' is 'whole' when the two editions keep the same order throughout, and 'poem' when poems were reordered between editions, so each early poem is aligned with the late poem it became. 'shingle' is the word n-gram size used to find anchor blocks. 'wikiquote' lists the pages in source wq_fame used by the fame rule (docs/spec.md section 2.3).",
   "works": [
     {
       "id": "shelley-frankenstein",
@@ -10,8 +10,7 @@
       "late": "pg42324",
       "segments": "whole",
       "shingle": 3,
-      "wikiquote": ["Mary Shelley", "Frankenstein (novel)"],
-      "wikiquote_has_work": true
+      "wikiquote": ["Mary Shelley", "Frankenstein (novel)"]
     },
     {
       "id": "coleridge-ancient-mariner",
@@ -22,8 +21,7 @@
       "late": "pg29091",
       "segments": "whole",
       "shingle": 2,
-      "wikiquote": ["Samuel Taylor Coleridge", "The Rime of the Ancient Mariner"],
-      "wikiquote_has_work": true
+      "wikiquote": ["Samuel Taylor Coleridge", "The Rime of the Ancient Mariner"]
     },
     {
       "id": "whitman-leaves-of-grass",
@@ -34,8 +32,7 @@
       "late": "wa_lg1891",
       "segments": "poem",
       "shingle": 3,
-      "wikiquote": ["Walt Whitman", "Leaves of Grass"],
-      "wikiquote_has_work": true
+      "wikiquote": ["Walt Whitman", "Leaves of Grass"]
     },
     {
       "id": "james-the-american",
@@ -46,8 +43,7 @@
       "late": "ws_american1907",
       "segments": "whole",
       "shingle": 3,
-      "wikiquote": ["Henry James"],
-      "wikiquote_has_work": false
+      "wikiquote": ["Henry James"]
     }
   ]
 }
