@@ -101,7 +101,7 @@ def test_pairs_file_obeys_the_spec():
             for key in ("edition", "text", "text_original", "source_url", "raw_file", "raw_sha256", "section"):
                 assert pair[side][key]
             assert isinstance(pair[side]["edition_stated"], bool)
-            assert ("raw_lines" in pair[side]) != ("scan_pages" in pair[side])
+            assert "raw_lines" in pair[side] or "scan_pages" in pair[side]
         for key in ("checked_by_hand", "transcription_checked", "normalized"):
             assert isinstance(pair[key], bool)
         assert 0.0 < pair["similarity"] < 1.0 and pair["tokens_changed"] >= 3

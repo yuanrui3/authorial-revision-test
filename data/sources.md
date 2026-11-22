@@ -6,14 +6,17 @@ text is public domain, so record both.
 
 Decision is one of: use, drop, undecided.
 
-**State on 2026-11-14: checked and downloaded.** Every source marked "use" was fetched
-on 2026-11-14 by `src/download.py`. File names, sizes, checksums and retrieval dates
+**State on 2026-11-21: checked and downloaded.** Every source marked "use" was fetched
+by `src/download.py`: the first eight on 2026-11-14, the Whitman Archive file on
+2026-11-21. File names, sizes, checksums and retrieval dates
 are in `data/raw_manifest.json`. Edition statements marked **[file]** were then read in
 the downloaded file itself.
 
 How each fact was checked is marked: **[page]** read on the site on 2026-11-14,
 **[agent]** reported by a research subagent that read the page, **[file]** read in the
-downloaded raw file, **[general]** general knowledge not confirmed from a page.
+downloaded raw file, **[owner]** page text the owner pasted on 2026-11-21 (for sites
+that block scripts), **[repo]** read in a file on GitHub on 2026-11-21, **[general]**
+general knowledge not confirmed from a page.
 
 ## Site terms
 
@@ -62,12 +65,44 @@ public domain. Either reading permits the use. Requests go through the MediaWiki
 in series, with a descriptive User-Agent. The User-Agent carries no personal contact
 unless the owner sets one.
 
-### Whitman Archive (whitmanarchive.org): not cleared
+### Whitman Archive (whitmanarchive.org): cleared on 2026-11-21
 
-Every request on 2026-11-14, from a fetch tool and from a normal browser, met a
-bot-verification wall (HTTP 403). The licence page could not be read, and the Archive's
-GitHub repositories show no licence file [agent]. The check was not worked around.
-Dropped: terms unverified, and a download script could not recreate the files.
+The site puts a bot check in front of scripts, so on 2026-11-14 its terms could not be
+read and the check was not worked around. On 2026-11-21 the owner opened the
+Conditions of Use page (`whitmanarchive.org/about/conditions-of-use`) and pasted its
+text.
+
+- **Site policy [owner].** "The policy of the Whitman Archive is to make as many of
+  the resources as possible available under a Creative Commons Attribution 4.0
+  International (CC BY 4.0) license. Users should consult each item to determine the
+  rights governing use." Images of manuscripts need the holding institution's
+  permission. Linking needs no permission.
+- **Required credit for CC BY 4.0 content [owner].** The complete title of the
+  Archive (The Walt Whitman Archive), the names of the general editors, the names of
+  contributors to the digital file, the title of the page or document, and the URL.
+- **Item rights [repo].** Each edition file in the Archive's data repository
+  (`github.com/whitmanarchive/whitman-leaves_of_grass`, branch `dev`) states in its TEI
+  header: "The text of the original item is in the public domain. The text encoding
+  was created and/or prepared by the Walt Whitman Archive and is licensed under a
+  Creative Commons Attribution 4.0 International License (CC BY 4.0). Any reuse of this
+  material should credit the Walt Whitman Archive." Page images are excluded:
+  permission to reproduce them was granted "for this publication only". Checked for
+  all seven edition files, 1855 to 1891-92. The repository itself has no licence file;
+  the rights are stated per file, as the Conditions of Use say.
+- **Access.** GitHub is not behind the bot check, so a download script can fetch a file
+  pinned to a commit and verify its checksum.
+
+How this project complies: text only, never page images; each passage from the Archive
+carries the credit below; files are fetched from GitHub by commit, one request at a
+time.
+
+Credit line for the 1891-92 file: *Leaves of Grass (1891–1892)*, The Walt Whitman
+Archive, gen. ed. Matt Cohen, Ed Folsom, and Kenneth M. Price; transcription and
+encoding by Elizabeth Lorang, Brett Barney, Lisa Renfro, Whitney Helms, Stacey Berry,
+Melody S. Han, Zach Bajaber, Kelly Tetterton, Nicole Gray, Ed Folsom, Kenneth M. Price,
+Said Fallaha and Kevin McMullen; https://whitmanarchive.org/item/ppp.00707; CC BY 4.0.
+The general editors are those named on the Conditions of Use page; the file's own
+header names Ed Folsom and Kenneth M. Price.
 
 ### Internet Archive (archive.org): not cleared
 
@@ -94,8 +129,9 @@ Gutenberg file names and byte sizes come from the mirror's directory listings, r
 | Coleridge, "Ancient Mariner" | 1834 text, as printed in *Complete Poetical Works*, ed. E. H. Coleridge, Oxford, Clarendon Press, 1912, vol. 1. Preface: the text "follows that of the last edition ... published in the author's lifetime", Pickering 1834 [page] | Gutenberg #29091, `gutenberg.pglaf.org/2/9/0/9/29091/29091-0.txt`, 1,208,449 bytes | Poem PD as above. Editor d. 1920 [general]; 1912 publication, PD in USA. Only the poem text is used, not the editor's notes | Gutenberg | **use** | The editor's line numbers, footnote marks and notes are stripped by code. So is the marginal gloss, which is Coleridge's own but has no counterpart in 1798 |
 | Coleridge, "Ancient Mariner" | Unstated | Gutenberg #151 | PD in USA | Gutenberg | drop | Neither catalogue nor file front matter names a printed edition [agent] |
 | Whitman, *Leaves of Grass* | 1855, Brooklyn. Scan-backed transcription from `Index:Leaves of Grass (1855).djvu`; index status "Proofread", not all pages validated; 12 poems as sub-pages [agent] | `en.wikisource.org/wiki/Leaves_of_Grass_(1855)` | Author d. 1892 [general]; page tagged PD-old | Wikisource | **use** | 12 poem sub-pages, listed in the manifest. Each passage records the scan page it was transcribed from. Proofread but not validated: one probable transcription slip was seen ("case" where the late text has "ease") and that passage was left out |
-| Whitman, *Leaves of Grass* | 1855, Whitman Archive TEI | whitmanarchive.org | Underlying text PD | Not cleared | drop | See site terms above |
-| Whitman, *Leaves of Grass* | Late text, edition unstated | Gutenberg #1322, `gutenberg.pglaf.org/1/3/2/1322/1322-0.txt`, 760,829 bytes | PD in USA | Gutenberg | **use**, with a caveat | Catalogue and front matter name no edition [agent]. The file's last book is "Good-Bye my Fancy" (Book XXXV) [file]. That annex joined *Leaves of Grass* in the 1891-92 edition [general], so the text follows that arrangement or a later reprint of it. Which printing is not established. The file also joins two verse lines in at least one place |
+| Whitman, *Leaves of Grass* | 1855, Brooklyn. TEI header: University of Iowa copy, FOLIO PS3201 1855, copy 1 [repo] | Whitman Archive `ppp.00271`; `github.com/whitmanarchive/whitman-leaves_of_grass`, `source/tei/ppp.00271.xml`, 339,399 bytes | Original PD; encoding CC BY 4.0 [repo] | Whitman Archive | cleared, not yet used | An alternative to the Wikisource 1855 text. Taking both Whitman sides from one project would give both the same transcription conventions. To decide in milestone 2 |
+| Whitman, *Leaves of Grass* | 1891-92, Philadelphia, David McKay. TEI header: University of Virginia copy, PS3201 1892, copy 1 [repo] | Whitman Archive `ppp.00707`; `github.com/whitmanarchive/whitman-leaves_of_grass`, `source/tei/ppp.00707.xml`, 1,565,497 bytes; last changed in commit `3d67c67` (2022-12-07) | Original PD; encoding CC BY 4.0, credit the Archive [repo] | Whitman Archive | **use** | States its edition. Whitman's late text since 2026-11-21, replacing Gutenberg #1322. Fetched from GitHub pinned to commit `3d67c67`; read by `parse_tei_whitman` in `src/texts.py`. Each passage records its XML lines and its page images. Two words broken at a line end without markup ("entrench- ments", "sharp- eyed") and one poem opening typed in capitals ("LO, the moon ascending") were seen; none is in a pair |
+| Whitman, *Leaves of Grass* | Late text, edition unstated | Gutenberg #1322, `gutenberg.pglaf.org/1/3/2/1322/1322-0.txt`, 760,829 bytes | PD in USA | Gutenberg | replaced | Replaced by Whitman Archive `ppp.00707` on 2026-11-21; kept in the manifest as the source milestone 1 used. In all five pilot passages its text matched the Archive's word for word after normalization. Catalogue and front matter name no edition [agent]. The file's last book is "Good-Bye my Fancy" (Book XXXV) [file]. That annex joined *Leaves of Grass* in the 1891-92 edition [general], so the text follows that arrangement or a later reprint of it. Which printing is not established. The file also joins two verse lines in at least one place |
 | Whitman, *Leaves of Grass* | 1882, Philadelphia, Rees Welsh (1881 text) | `en.wikisource.org/wiki/Leaves_of_Grass_(1882)` | Page tagged PD-old | Wikisource | drop | Marked "not proofread" [agent] |
 | Whitman, *Leaves of Grass* | Unstated | Gutenberg #23979 | PD in USA | Gutenberg | drop | No edition statement [agent] |
 | James, *The American* | Early text, edition unstated; file carries the date 1877 [agent] | Gutenberg #177, `gutenberg.pglaf.org/1/7/177/177-0.txt`, 794,196 bytes | Author d. 1916 [general]; PD in USA; PD under life+100 | Gutenberg | **use**, with a caveat | No transcriber's note. The title area reads "1877" [file]. The text differs from the New York Edition throughout and has American spelling, so it is an earlier text, but which printing (1877, 1879 or 1883 [general]) is not established |
@@ -118,6 +154,7 @@ Gutenberg file names and byte sizes come from the mirror's directory listings, r
 | `pg29091` | `29091-0.txt` | gutenberg.pglaf.org | 1,208,449 bytes |
 | `pg1322` | `1322-0.txt` | gutenberg.pglaf.org | 760,829 bytes |
 | `pg177` | `177-0.txt` | gutenberg.pglaf.org | 794,196 bytes |
+| `wa_lg1891` | `ppp.00707.xml`, fetched 2026-11-21 | raw.githubusercontent.com, commit `3d67c67` | 1,565,497 bytes |
 | `ws_log1855` | 12 rendered poem pages | en.wikisource.org API | 0.6 MB together |
 | `ws_american1907` | 26 rendered chapter pages | en.wikisource.org API | 1.2 MB together |
 

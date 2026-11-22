@@ -67,6 +67,20 @@
       "edition_stated": false
     },
     {
+      "id": "wa_lg1891",
+      "kind": "file",
+      "url": "https://raw.githubusercontent.com/whitmanarchive/whitman-leaves_of_grass/3d67c6739e9c3ab7595e3395ec3d844a08b1bbd7/source/tei/ppp.00707.xml",
+      "landing": "https://whitmanarchive.org/item/ppp.00707",
+      "dest": "wa_lg1891/ppp.00707.xml",
+      "parser": "tei_whitman",
+      "edition": "1891-92, Philadelphia: David McKay. Walt Whitman Archive transcription of the University of Virginia copy, PS3201 1892, copy 1 (stated in the file's TEI header).",
+      "edition_stated": true,
+      "licence": "Original text public domain; transcription and encoding CC BY 4.0, credit the Walt Whitman Archive (stated in the file's TEI header).",
+      "sha256": "ccdaccf2694f62431558c49f40e1b3af848a4ab358a8ea82e772d8a4b404c9a4",
+      "bytes": 1565497,
+      "retrieved": "2026-11-21"
+    },
+    {
       "id": "pg177",
       "kind": "file",
       "url": "https://gutenberg.pglaf.org/1/7/177/177-0.txt",

@@ -13,6 +13,7 @@ Run anything that reads data/raw/ with `python3 -I`.
 import json
 import os
 import re
+import xml.parsers.expat
 from html.parser import HTMLParser
 
 from normalize import normalize, words, original_span
@@ -273,6 +274,188 @@ def parse_gutenberg_whitman(raw_lines, raw_file):
 
 
 # ---------------------------------------------------------------------------
+# Walt Whitman Archive TEI
+# ---------------------------------------------------------------------------
+
+# Elements whose content is not the author's verse: the header, notes (the
+# Archive's metadata and Whitman's own prose notes), work relations, and
+# footnote references.
+_TEI_SKIP = {"teiHeader", "note", "relations", "work", "ref", "fw", "figure"}
+_SMALL_WORDS = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on",
+                "or", "the", "to", "with", "my"}
+_LB = "\x00"
+
+
+def _title_case(text):
+    """'SONG OF MYSELF.' -> 'Song of Myself'. Mixed-case text is left as it is."""
+    text = re.sub(r"\s+", " ", text).strip().rstrip(".")
+    if not text.isupper():
+        return text
+    out = []
+    for i, word in enumerate(text.lower().split(" ")):
+        out.append(word if i and word in _SMALL_WORDS else word[:1].upper() + word[1:])
+    return " ".join(out)
+
+
+def _resolve_choice(orig, reg):
+    """Pick the text for a <choice>: the printed form (orig), except that a
+    word the printer broke at a line end is joined when the editor's form (reg)
+    is that joined word. A spelling the editor modernized is not taken."""
+    joined = re.sub(r"-\s*" + _LB + r"\s*", "", orig).replace(_LB, " ")
+    if joined == reg.strip():
+        return joined
+    # A real compound broken at a line end, or a spelling the editor changed:
+    # keep the printed form, hyphen included, and close the line break.
+    return re.sub(r"-\s*" + _LB + r"\s*", "-", orig).replace(_LB, " ")
+
+
+class _TeiVerse(object):
+    """Expat handlers that turn TEI verse into stanza blocks."""
+
+    def __init__(self, raw_file, parser):
+        self.raw_file = raw_file
+        self.parser = parser
+        self.blocks = []
+        self.stack = []            # (tag, attrs) of open elements
+        self.skip = 0
+        self.title = None
+        self.section_n = None
+        self.page = None
+        self.stanza = []           # (text, line number)
+        self.stanza_pages = []
+        self.line = None           # parts of the current <l>
+        self.line_start = None
+        self.choice = None         # {"orig": [...], "reg": [...], "in": None}
+        self.head = None           # parts of the current <head>
+        self.head_parent = None
+
+    # -- helpers --------------------------------------------------------
+    def _smallcaps(self):
+        return any(t == "hi" and a.get("rend") == "smallcaps" for t, a in self.stack)
+
+    def _emit(self, text):
+        if self._smallcaps():
+            text = text.lower()
+        if self.choice is not None and self.choice["in"]:
+            self.choice[self.choice["in"]].append(text)
+        elif self.line is not None:
+            self.line.append(text)
+        elif self.head is not None:
+            self.head.append(text)
+
+    def _section_label(self):
+        if self.title and self.section_n:
+            return "%s, section %s" % (self.title, self.section_n)
+        return self.title or "front matter"
+
+    def _flush(self):
+        if self.stanza:
+            text = "\n".join(t for t, _ in self.stanza)
+            lines = (self.stanza[0][1], self.stanza[-1][1])
+            self.blocks.append(Block(text, "verse", self._section_label(), self.raw_file,
+                                     lines, list(self.stanza_pages)))
+        self.stanza = []
+        self.stanza_pages = [self.page] if self.page else []
+
+    # -- expat callbacks ------------------------------------------------
+    def start(self, tag, attrs):
+        if self.skip or tag in _TEI_SKIP:
+            self.skip += 1
+            self.stack.append((tag, attrs))
+            return
+        parent = self.stack[-1] if self.stack else (None, {})
+        self.stack.append((tag, attrs))
+        if tag == "pb":
+            label = attrs.get("facs", "")
+            if attrs.get("n"):
+                label += " (page %s)" % attrs["n"]
+            self.page = label
+            if self.stanza and label not in self.stanza_pages:
+                self.stanza_pages.append(label)
+        elif tag == "lg":
+            self._flush()
+            if attrs.get("type") == "poem":
+                self.title = None
+                self.section_n = None
+            elif attrs.get("type") == "section":
+                self.section_n = attrs.get("n")
+        elif tag == "head":
+            self.head = []
+            self.head_parent = parent
+        elif tag == "l":
+            self.line = []
+            self.line_start = self.parser.CurrentLineNumber
+            if not self.stanza:
+                self.stanza_pages = [self.page] if self.page else []
+        elif tag == "choice":
+            self.choice = {"orig": [], "reg": [], "in": None}
+        elif tag in ("orig", "reg") and self.choice is not None:
+            self.choice["in"] = tag
+        elif tag == "lb":
+            if self.choice is not None and self.choice["in"]:
+                self.choice[self.choice["in"]].append(_LB)
+            elif self.line is not None:
+                text = "".join(self.line).rstrip()
+                # An unmarked hyphen at a line end is kept and the word joined.
+                self.line = [text] if text.endswith("-") else [text, " "]
+
+    def end(self, tag):
+        self.stack.pop()
+        if self.skip:
+            self.skip -= 1
+            return
+        if tag == "lg":
+            self._flush()
+        elif tag == "head" and self.head is not None:
+            text = re.sub(r"\s+", " ", "".join(self.head)).strip()
+            ptype = self.head_parent[1].get("type") if self.head_parent else None
+            if ptype == "poem":
+                self.title = _title_case(text)
+            elif ptype == "section":
+                self.section_n = text.rstrip(".")
+            if text:
+                self.blocks.append(Block(text, "heading", self._section_label(), self.raw_file,
+                                         (self.parser.CurrentLineNumber,) * 2))
+            self.head = None
+        elif tag in ("orig", "reg") and self.choice is not None:
+            self.choice["in"] = None
+        elif tag == "choice" and self.choice is not None:
+            text = _resolve_choice("".join(self.choice["orig"]), "".join(self.choice["reg"]))
+            self.choice = None
+            self._emit(text)
+        elif tag == "l" and self.line is not None:
+            text = re.sub(r"\s+", " ", "".join(self.line)).strip()
+            self.line = None
+            if text:
+                self.stanza.append((text, self.line_start))
+
+    def data(self, text):
+        if not self.skip:
+            self._emit(text)
+
+
+def parse_tei_whitman(raw, raw_file):
+    """Stanza blocks for a Walt Whitman Archive TEI edition of Leaves of Grass.
+
+    Blocks are <lg type="linegroup"> stanzas. Sections are poem titles, with the
+    section number where the poem has numbered sections. Each block records the
+    XML line numbers of its first and last verse line, and the page images it
+    sits on. Choices take the printed form; small capitals are lowercased;
+    a line break inside a verse line becomes a space.
+    """
+    if re.search(r"<!(DOCTYPE|ENTITY)", raw):
+        raise ValueError("refusing a TEI file with DOCTYPE or ENTITY declarations")
+    parser = xml.parsers.expat.ParserCreate()
+    handler = _TeiVerse(raw_file, parser)
+    parser.StartElementHandler = handler.start
+    parser.EndElementHandler = handler.end
+    parser.CharacterDataHandler = handler.data
+    parser.Parse(raw, True)
+    handler._flush()
+    return handler.blocks
+
+
+# ---------------------------------------------------------------------------
 # Wikisource rendered HTML
 # ---------------------------------------------------------------------------
 
@@ -401,6 +584,8 @@ def load_source(source_id):
                 part_re=r"^PART [IVX]+$")
         elif parser == "gutenberg_whitman":
             blocks = parse_gutenberg_whitman(raw_lines, item["dest"])
+        elif parser == "tei_whitman":
+            blocks = parse_tei_whitman(_read(item["dest"]), item["dest"])
         else:
             raise ValueError("no parser %r for %s" % (parser, source_id))
     else:

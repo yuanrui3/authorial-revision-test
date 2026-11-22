@@ -30,10 +30,13 @@ anchors for a chosen passage.
 
 ## Sources and licences
 
-The texts are in the public domain. They were taken from Project Gutenberg and from
-English Wikisource; `data/sources.md` records each edition, its copyright status and
-the site's terms. Passages transcribed on Wikisource are credited there and may be
-reused under CC BY-SA 4.0. Raw files are not stored in this repository.
+The texts are in the public domain. They were taken from Project Gutenberg, English
+Wikisource and the Walt Whitman Archive; `data/sources.md` records each edition, its
+copyright status and the site's terms. Passages transcribed on Wikisource are credited
+there and may be reused under CC BY-SA 4.0. Whitman's 1891-92 text is the Walt Whitman
+Archive's transcription (gen. ed. Matt Cohen, Ed Folsom and Kenneth M. Price), used
+under CC BY 4.0; the full credit is in `data/sources.md`. Raw files are not stored in
+this repository.
 
 - `docs/milestone-1-report.md` has what milestone 1 found.
 - `docs/prior-art.md` compares this benchmark with the closest existing work.

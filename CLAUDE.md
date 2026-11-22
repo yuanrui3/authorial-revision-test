@@ -68,8 +68,18 @@ per author, a spelling-levelled text variant, passages that merge or split block
 an `edition_stated` flag, random sampling with a cap per author, fame by rule, and a
 transcription check.
 
-Next is milestone 2 in `docs/spec.md`. Still open: the four suggestions at the end of
-`docs/prior-art.md`, and finding sources that state their edition to replace Gutenberg
-#1322 and #177.
+The owner settled the open points the same day (`docs/decisions.md`): fame by
+Wikiquote overlap, T1 on both text variants, random sampling capped at 75 per
+author, the two unstated sources kept and flagged, and the four prior-art
+suggestions added to the spec.
+
+On 2026-11-21 the Whitman Archive cleared (`data/sources.md`) and its 1891-92 *Leaves
+of Grass* replaced Gutenberg #1322 as Whitman's late text. It states its edition and
+is CC BY 4.0. The five Whitman pairs were re-extracted from it and re-checked; their
+text did not change.
+
+Next is milestone 2 in `docs/spec.md`. Its remaining source tasks: the terms of the
+Frankenstein Variorum, and a bounded search for a James early text that states its
+edition, to replace Gutenberg #177.
 
 Run scripts that read `data/raw/` with `python3 -I`.

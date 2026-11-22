@@ -1,5 +1,5 @@
 {
-  "note": "The 20 pilot pairs for milestone 1. Anchors were produced by src/pick.py from the raw files; genre, fame, change_types, checked_by_hand and note are judgments made by hand. checked_by_hand means the extracted text of both versions was read against the raw file on 2026-11-14 and matched it. src/extract.py turns this file into pairs.jsonl.",
+  "note": "The 20 pilot pairs for milestone 1. Anchors were produced by src/pick.py from the raw files; genre, fame, change_types, checked_by_hand and note are judgments made by hand. checked_by_hand means the extracted text of both versions was read against the raw file and matched it: on 2026-11-14, and for the late sides of the five Whitman pairs again on 2026-11-21, after they moved to the Whitman Archive file. src/extract.py turns this file into pairs.jsonl.",
   "pairs": [
     {
       "pair_id": "shelley-frankenstein-0001",
@@ -267,7 +267,7 @@
         "end": "balls of dung."
       },
       "late": {
-        "source": "pg1322",
+        "source": "wa_lg1891",
         "section": null,
         "start": "Through me many long",
         "end": "balls of dung."
@@ -291,7 +291,7 @@
         "end": "of the morning."
       },
       "late": {
-        "source": "pg1322",
+        "source": "wa_lg1891",
         "section": null,
         "start": "Space and Time! now",
         "end": "of the morning."
@@ -315,7 +315,7 @@
         "end": "cycles of years."
       },
       "late": {
-        "source": "pg1322",
+        "source": "wa_lg1891",
         "section": null,
         "start": "There was a child",
         "end": "cycles of years."
@@ -339,7 +339,7 @@
         "end": "most beautiful face."
       },
       "late": {
-        "source": "pg1322",
+        "source": "wa_lg1891",
         "section": null,
         "start": "If any thing is",
         "end": "most beautiful face."
@@ -364,7 +364,7 @@
         "end": "all equally wonderful."
       },
       "late": {
-        "source": "pg1322",
+        "source": "wa_lg1891",
         "section": null,
         "start": "Is it wonderful that",
         "end": "is equally wonderful."

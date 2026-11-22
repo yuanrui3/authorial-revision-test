@@ -1,7 +1,8 @@
 # Spec: authorial revision test
 
 Revised 2026-11-14 after milestone 1. The reasons for each change are in
-`docs/milestone-1-report.md`.
+`docs/milestone-1-report.md` and `docs/prior-art.md`. The owner's decisions on the
+open points are logged in `docs/decisions.md`.
 
 ## 1. The question
 
@@ -64,7 +65,7 @@ object per line in `data/pairs/pairs.jsonl`.
 | `text_levelled` | `text` with spelling-only differences levelled (section 2.2). Added in milestone 2 |
 | `raw_file`, `raw_sha256` | The file in `data/raw/` the passage was cut from, and its checksum |
 | `section` | Chapter, part or poem |
-| `raw_lines` or `scan_pages` | Where the passage sits: line numbers in a plain-text file, or the scan pages a Wikisource passage was transcribed from |
+| `raw_lines`, `scan_pages` | Where the passage sits: line numbers in a text or XML file, the scan pages or page images it was transcribed from, or both |
 | `checked_by_hand` | The extracted text of both versions was read against the raw file |
 | `transcription_checked` | The passage was compared with a scan image or a second transcription (section 5) |
 | `similarity` | Share of word tokens the two versions have in common, in order |
@@ -105,8 +106,9 @@ alignment, confirmed by hand, and listed in `data/spelling_pairs.tsv`. In
 `text_levelled` both versions carry the later spelling. Capital letters on common
 nouns are levelled the same way.
 
-Levelling exists because period spelling dates a text. A model can then pick the
-later version by dating it, with no judgment of the revision.
+Levelling exists because of dating. A model can pick the later version by
+estimating when each text was written, with no judgment of the revision, and period
+spelling is the easiest clue to a date.
 
 ### 2.3 Fame
 
@@ -131,7 +133,7 @@ status and site terms.
 |---|---|---|---|---|---|
 | Mary Shelley | *Frankenstein* | 1818 | 1831 | Prose | Both |
 | Samuel Taylor Coleridge | "The Rime of the Ancient Mariner" | 1798 | 1834 | Poetry | Both |
-| Walt Whitman | *Leaves of Grass* | 1855 | 1891-92 arrangement | Poetry | Early only |
+| Walt Whitman | *Leaves of Grass* | 1855 | 1891-92 | Poetry | Both |
 | Henry James | *The American* | A text of 1877 to 1883 | New York Edition, 1907 | Prose | Late only |
 
 Rules for sources:
@@ -139,7 +141,7 @@ Rules for sources:
 - A source whose edition is not stated may be used only if the file's contents show
   which text is earlier. Its pairs carry `edition_stated: false`. Results are
   reported with and without such sources. Replace the source when one that states
-  its edition clears.
+  its edition clears. Milestone 2 makes a bounded search for replacements (section 8).
 - Wordsworth's *Prelude* is out. No 1805 text clears on copyright and terms. If one
   does, the pair needs its own label: the 1805 text is a manuscript version first
   printed in 1926, and the 1850 text was published after the author's death, so it
@@ -177,14 +179,16 @@ one such route.
 | Answer depends on position | Show both orders. Report accuracy that is correct in both. |
 | Length gives it away | Baselines that always pick the longer, or the shorter, version, per author. Report how often the later version is longer among all candidates of each work, not only the sampled pairs. |
 | Spelling or punctuation gives it away | Normalize as in section 2.2. Add a simple classifier on surface features (length, punctuation counts, elisions, capitals) as a baseline. |
-| Period spelling dates the text | Run T1 on `text` and on `text_levelled`. Report both. |
+| The model dates the text instead of judging the revision | Dating is a named confound. Run T1 on `text` and on `text_levelled` and report both; the gap is the part of the score that period spelling explains. Levelling does not remove vocabulary or syntax as clues to date (section 9). |
 | A cue works for one author only | Fit and report every surface baseline per author. Also report a rule fitted on the other authors and tested on the one held out. |
+| Hand-picked features understate what shallow cues can do | A word n-gram classifier trained on the other authors and tested on the one held out, beside the hand-built rules. Earlier work on telling older from newer versions reached 58% to 74% with such models (`docs/prior-art.md`). |
 | Trivial pairs inflate scores | The substance filter in section 2.1. |
 | The prompt leaks the answer | No author, title, or edition in any prompt. |
 | The transcription has errors | Compare a sample of passages with the scan images named in `scan_pages`, or with a second transcription, and set `transcription_checked`. A passage with a known slip is dropped. |
 | The edition of a source is not stated | Report results with and without sources marked `edition_stated: false`. |
 
-A model result only counts if it beats the best surface baseline for that author.
+A model result only counts if it beats the best surface baseline for that author,
+the n-gram classifier included.
 Surface cues were weak across authors and strong within one in the pilot, so a
 pooled baseline would set the bar too low.
 
@@ -197,7 +201,9 @@ pooled baseline would set the bar too low.
 - T1 against every baseline in section 5, per author.
 - Every headline number with and without sources marked `edition_stated: false`.
 - T2 rate of preferring the later version, with the same splits, plus a short
-  qualitative summary of the reasons models give.
+  qualitative summary of the reasons models give. Set this rate beside published
+  results on edit preference, where untrained model judges often preferred the
+  unedited text (`docs/prior-art.md`, match 2).
 - A per-pair table so that individual items can be inspected.
 
 ## 7. Scale, cost and model access
@@ -226,13 +232,18 @@ pooled baseline would set the bar too low.
    split blocks and group stanzas; the spelling table and `text_levelled`; the
    substance filter; the fame rule; random sampling to 150 or more pairs. Check 10%
    of the sampled pairs by hand, against the raw file and against the scan image
-   where one is recorded.
+   where one is recorded. Two source tasks come first. Check the terms of the
+   Frankenstein Variorum before building the 1818 to 1831 alignment from scratch.
+   Then look for an early text of *The American* that states its edition, to
+   replace Gutenberg #177: Internet Archive scans of the 1877 first edition, and
+   Wikisource. Stop there and record the outcome in `data/sources.md`. (Whitman's
+   late text was replaced on 2026-11-21 by the Whitman Archive's 1891-92 edition.)
 3. **Harness.** Prompts, a runner with caching and resume, the per-author baselines,
-   the scoring script, and tests.
+   the held-out n-gram classifier, the scoring script, and tests.
 4. **Runs.** The models available without new spend first, then others.
 5. **Results page and methods note.** A static page in `site/` and a one-page
    methods note with limitations. The methods note cites the closest existing work
-   listed in `docs/prior-art.md`.
+   listed in `docs/prior-art.md` and compares the T2 result with it.
 
 ## 9. Known weaknesses
 
@@ -244,9 +255,11 @@ pooled baseline would set the bar too low.
 - Alignment can mis-pair passages. Hand checks catch only a sample.
 - A raw file is a transcription. Reading a pair against it cannot catch an error
   the transcriber made.
-- Two sources do not state their edition.
+- One source does not state its edition: James's early text, Gutenberg #177.
 - Surface cues are strong within one author. A model that recognizes the author or
   the period can use them.
+- A model can pick the later text by dating it. Levelling the spelling removes one
+  clue to date. Vocabulary and syntax remain.
 - The pilot is all English and all older texts.
 
 ## 10. Possible extensions

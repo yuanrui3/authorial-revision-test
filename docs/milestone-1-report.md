@@ -89,8 +89,10 @@ Not measured yet: spelling as a general feature, and memorization.
 
 ## 4. Proposed changes to the spec before milestone 2
 
-Items 1 to 10 were applied to `docs/spec.md` on 2026-11-14. The four suggestions from
-the prior-art check, listed after them, were not.
+Items 1 to 10 were applied to `docs/spec.md` on 2026-11-14, and so were the four
+suggestions from the prior-art check listed after them. The owner confirmed the
+rules chosen for items 2, 5 and 6 and chose to keep the two unstated sources,
+flagged, while looking for replacements.
 
 1. **Compute baselines per author.** "Beats the best surface baseline" should mean the
    best baseline for that author, and results should be reported per author before
@@ -128,3 +130,13 @@ alignment from scratch.
 
 No benchmark model was called, so there is no run log entry. The source check and the
 prior-art check used 42 web searches and 13 research subagents.
+
+## Update, 2026-11-21
+
+Whitman's late text now comes from the Walt Whitman Archive's 1891-92 edition, which
+states its edition, in place of Gutenberg #1322. The five Whitman pairs were
+re-extracted and re-checked. Their text is the same word for word after
+normalization, so tables 1 and 2 of section 3 are unchanged. The quotation-mark count
+changed: curly marks now appear in only one version in 15 of 20 pairs, not 17,
+because the Archive's file uses straight marks throughout. Only James's early text
+(Gutenberg #177) still has an unstated edition.

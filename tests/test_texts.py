@@ -215,3 +215,63 @@ def test_locate_refuses_a_missing_end_anchor_and_a_runaway_passage():
         make_source().locate("Nobody came.", "not in the text")
     with pytest.raises(LookupError):
         make_source().locate("Nobody came.", "boiled dry.", max_chars=10)
+
+
+TEI_SAMPLE = """<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader><fileDesc><titleStmt><title>Header text to skip</title></titleStmt></fileDesc></teiHeader>
+<text><body>
+<pb facs="k.010.jpg" n="2"/>
+<lg type="poem">
+  <note type="work_relations" target="x"></note>
+  <head type="main-authorial">SONG OF THE KETTLE.</head>
+  <lg type="section" n="1">
+    <head type="main-authorial">1</head>
+    <lg type="linegroup">
+      <l>T<hi rend="smallcaps">HE</hi> kettle hums at <choice><orig>inter-<lb/>vals</orig><reg>intervals</reg></choice> all day,</l>
+      <l>And its <choice><orig>colour</orig><reg>color</reg></choice> is a sooty grey,<lb/>like the hob,</l>
+    </lg>
+    <lg type="linegroup">
+      <l>The steam-<lb/>cloud rises<ref target="n1">*</ref> and the <hi rend="italic">lid</hi> goes bob.</l>
+      <pb facs="k.011.jpg" n="3"/>
+      <l>A small and <choice><orig>father-<lb/>stuff</orig><reg>father-stuff</reg></choice> thing.</l>
+    </lg>
+  </lg>
+  <note type="authorial" place="inline">[A prose note of the poet's own.]</note>
+</lg>
+</body></text>
+</TEI>
+"""
+
+
+def tei_verse():
+    return [b for b in texts.parse_tei_whitman(TEI_SAMPLE, "k.xml") if b.kind == "verse"]
+
+
+def test_tei_takes_printed_spelling_and_joins_only_line_end_hyphens():
+    first, second = tei_verse()
+    assert first.text == ("The kettle hums at intervals all day,\n"
+                          "And its colour is a sooty grey, like the hob,")
+    assert "steam-cloud" in second.text          # unmarked line-end hyphen is kept
+    assert "father-stuff" in second.text          # a real compound broken at a line end
+
+
+def test_tei_skips_header_notes_and_footnote_marks():
+    joined = " ".join(b.text for b in texts.parse_tei_whitman(TEI_SAMPLE, "k.xml"))
+    assert "Header" not in joined and "prose note" not in joined and "*" not in joined
+    assert "the lid goes bob." in joined
+
+
+def test_tei_blocks_carry_section_lines_and_pages():
+    first, second = tei_verse()
+    assert first.section == "Song of the Kettle, section 1"
+    raw = TEI_SAMPLE.split("\n")
+    assert "kettle hums" in raw[first.lines[0] - 1]
+    assert "father-" in raw[second.lines[1] - 1]
+    assert first.pages == ["k.010.jpg (page 2)"]
+    assert second.pages == ["k.010.jpg (page 2)", "k.011.jpg (page 3)"]
+
+
+def test_tei_refuses_entity_declarations():
+    with pytest.raises(ValueError):
+        texts.parse_tei_whitman('<!DOCTYPE x [<!ENTITY a "b">]><TEI/>', "bad.xml")

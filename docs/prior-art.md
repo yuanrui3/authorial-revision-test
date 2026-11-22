@@ -192,8 +192,8 @@ its sources and controls with this project's before continuing.
 
 ### Suggested adjustments
 
-These come out of the reading. None changes the angle. They go into the milestone 1
-report as proposed spec changes and are not applied to the spec here.
+These come out of the reading. None changes the angle. The owner approved all four
+on 2026-11-14 and they are now in `docs/spec.md`.
 
 1. **Add a trained surface baseline.** Shallow n-gram models reach 58% on wikiHow
    version distinction and BERT reaches 74%. A leave-one-author-out n-gram classifier
