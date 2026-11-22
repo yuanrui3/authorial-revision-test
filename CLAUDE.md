@@ -36,10 +36,14 @@ the rules.
 | `docs/decisions.md` | Dated log of judgment calls |
 | `docs/prior-art.md` | Prior-art check, closest existing work, verdict |
 | `docs/milestone-1-report.md` | What milestone 1 found, and proposed spec changes |
+| `docs/milestone-2-report.md` | What milestone 2 built and found, and proposed spec changes |
 | `data/sources.md` | Source registry with copyright status and terms |
 | `data/raw/` | Downloaded source texts, kept out of git |
 | `data/raw_manifest.json` | Every raw file: URL, checksum, retrieval date, edition, parser |
-| `data/pairs/` | The dataset, `pairs.jsonl`, and `selection.json`, the hand-made list it is built from |
+| `data/works.json` | Which sources make each work, and how to align them |
+| `data/spelling_pairs.tsv` | Proposed spelling pairs, each decided by hand |
+| `data/transcription_slips.tsv` | Known transcription slips; passages containing one are not used |
+| `data/pairs/` | The dataset `pairs.jsonl`; `candidates.jsonl`, `sample.json`, `checks.json` and `transcription_check.json` behind it; the milestone 1 pilot, `pilot.jsonl`, built from `selection.json` |
 | `src/` | Download, alignment, runner and scoring code |
 | `tests/` | Tests; run with `python3 -m pytest` |
 | `results/` | Model judgments and score tables |
@@ -58,28 +62,27 @@ the rules.
 
 ## Status
 
-Milestone 1 finished on 2026-11-14: sources checked, six Gutenberg files and 38
-Wikisource pages downloaded, 20 hand-checked pairs in `data/pairs/pairs.jsonl` (five
-each from Shelley, Coleridge, Whitman and James). A prior-art check found no existing
-benchmark of this kind (`docs/prior-art.md`).
+Milestone 1 finished on 2026-11-14: sources checked, 20 hand-checked pairs (now
+`data/pairs/pilot.jsonl`), a prior-art check (`docs/prior-art.md`), and ten spec
+changes with the owner's decisions in `docs/decisions.md`. Whitman's 1891-92 text
+moved to the Whitman Archive on 2026-11-21.
 
-The spec was revised on 2026-11-14 with the ten changes from that report: baselines
-per author, a spelling-levelled text variant, passages that merge or split blocks,
-an `edition_stated` flag, random sampling with a cap per author, fame by rule, and a
-transcription check.
+Milestone 2 finished on 2026-11-22 (`docs/milestone-2-report.md`). The aligner merges
+and splits blocks, a hand-decided spelling table gives `text_levelled`, and fame is
+set by Wikiquote. A seeded draw of 261 pairs, at most 75 per author, is in
+`data/pairs/pairs.jsonl`. 28 pairs were checked by hand and all passed, and all 75
+Whitman pairs were checked against a second transcription. Whitman's 1855 text now
+comes from the Whitman Archive. The Frankenstein Variorum is not a text source (its
+licences conflict). No early text of *The American* that states its edition was
+found.
 
-The owner settled the open points the same day (`docs/decisions.md`): fame by
-Wikiquote overlap, T1 on both text variants, random sampling capped at 75 per
-author, the two unstated sources kept and flagged, and the four prior-art
-suggestions added to the spec.
+Next is milestone 3 in `docs/spec.md`: prompts, a cached runner, per-author
+baselines, the held-out n-gram classifier, scoring, tests. First settle the five
+proposals at the end of the milestone 2 report; the fame rule as written sorts by
+work.
 
-On 2026-11-21 the Whitman Archive cleared (`data/sources.md`) and its 1891-92 *Leaves
-of Grass* replaced Gutenberg #1322 as Whitman's late text. It states its edition and
-is CC BY 4.0. The five Whitman pairs were re-extracted from it and re-checked; their
-text did not change.
-
-Next is milestone 2 in `docs/spec.md`. Its remaining source tasks: the terms of the
-Frankenstein Variorum, and a bounded search for a James early text that states its
-edition, to replace Gutenberg #177.
+Rebuild order after any change: `src/candidates.py`, `src/transcheck.py`,
+`src/sample.py`, `src/build.py`. The system `python3` has no pytest; run the tests
+with `~/opt/anaconda3/bin/python3 -m pytest`.
 
 Run scripts that read `data/raw/` with `python3 -I`.

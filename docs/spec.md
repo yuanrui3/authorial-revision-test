@@ -2,7 +2,8 @@
 
 Revised 2026-11-14 after milestone 1. The reasons for each change are in
 `docs/milestone-1-report.md` and `docs/prior-art.md`. The owner's decisions on the
-open points are logged in `docs/decisions.md`.
+open points are logged in `docs/decisions.md`. Updated 2026-11-22 to match what
+milestone 2 built (`docs/milestone-2-report.md`).
 
 ## 1. The question
 
@@ -26,7 +27,7 @@ object per line in `data/pairs/pairs.jsonl`.
 
 ```json
 {
-  "pair_id": "author-work-0001",
+  "pair_id": "author-work-c0001",
   "author": "",
   "work": "",
   "genre": "poetry | prose",
@@ -41,17 +42,21 @@ object per line in `data/pairs/pairs.jsonl`.
     "raw_sha256": "",
     "section": "",
     "raw_lines": [0, 0],
-    "scan_pages": []
+    "scan_pages": [],
+    "transcription_check": ""
   },
   "late": {"same fields as early": ""},
   "change_types": ["cut", "expansion", "substitution", "reordering"],
   "word_counts": {"early": 0, "late": 0},
   "fame": "famous | moderate | obscure",
+  "fame_evidence": "",
   "normalized": true,
   "checked_by_hand": false,
   "transcription_checked": false,
   "similarity": 0.0,
   "tokens_changed": 0,
+  "tokens_changed_levelled": 0,
+  "blocks": {"early": 1, "late": 1},
   "note": ""
 }
 ```
@@ -62,14 +67,19 @@ object per line in `data/pairs/pairs.jsonl`.
 | `edition_stated` | True if the raw file or its source page names that edition. False if the edition was inferred from the file's contents |
 | `text` | The passage as shown to models, normalized as in section 2.2 |
 | `text_original` | The passage as transcribed |
-| `text_levelled` | `text` with spelling-only differences levelled (section 2.2). Added in milestone 2 |
+| `pair_id` | The candidate id: work and the passage's number in the aligned work (`data/pairs/candidates.jsonl`) |
+| `text_levelled` | `text` with spelling-only differences levelled (section 2.2). On the late side it equals `text` |
 | `raw_file`, `raw_sha256` | The file in `data/raw/` the passage was cut from, and its checksum |
 | `section` | Chapter, part or poem |
 | `raw_lines`, `scan_pages` | Where the passage sits: line numbers in a text or XML file, the scan pages or page images it was transcribed from, or both |
 | `checked_by_hand` | The extracted text of both versions was read against the raw file |
-| `transcription_checked` | The passage was compared with a scan image or a second transcription (section 5) |
+| `transcription_check` | On each side: how that side was compared with a scan image or a second transcription, or empty |
+| `transcription_checked` | Both sides were compared with a scan image or a second transcription (section 5) |
 | `similarity` | Share of word tokens the two versions have in common, in order |
 | `tokens_changed` | Word tokens removed plus word tokens added |
+| `tokens_changed_levelled` | The same, between `text_levelled` of the two sides. The substance filter uses it |
+| `fame_evidence` | For a famous pair, the Wikiquote page and the eight-word run matched |
+| `blocks` | How many paragraphs or stanzas each side takes |
 | `note` | Anything a reader of the pair should know |
 
 ### 2.1 Rules for a valid pair
@@ -103,8 +113,16 @@ wording, and each is treated differently.
 Levelling works on spelling pairs. Two aligned tokens are a spelling pair if they
 are the same word spelled differently. Spelling pairs are proposed by code from the
 alignment, confirmed by hand, and listed in `data/spelling_pairs.tsv`. In
-`text_levelled` both versions carry the later spelling. Capital letters on common
-nouns are levelled the same way.
+`text_levelled` the early version takes the later spelling wherever an early word is
+aligned with the late word spelled the other way; the late version is unchanged.
+Capital letters in mid-sentence are levelled the same way. A pair is not applied
+where it is not aligned, because a late text is not always consistent (Whitman's
+1891-92 text prints both "called" and "call'd").
+
+Printers' conventions removed so far: the New York Edition's spaced contractions
+(`spaced_contractions`), and the quotation marks of both "Ancient Mariner" texts
+(`quotation_marks`). Known transcription slips are listed in
+`data/transcription_slips.tsv`; a passage containing one is not used.
 
 Levelling exists because of dating. A model can pick the later version by
 estimating when each text was written, with no judgment of the revision, and period
@@ -122,7 +140,10 @@ Fame is set by rule.
 The Wikiquote pages are raw sources like any other. They are cleared in
 `data/sources.md`, downloaded with checksums, and used only for matching.
 
-The 20 pilot pairs carry labels assigned by judgment. Milestone 2 replaces them.
+The 20 pilot pairs carry labels assigned by judgment. Milestone 2 applied the rule
+to every candidate. Applied, it sorts by work: *The American* has no Wikiquote page or
+section, so all James passages are obscure and no other passage is. A replacement is
+proposed in `docs/milestone-2-report.md`.
 
 ## 3. Sources
 
@@ -133,7 +154,7 @@ status and site terms.
 |---|---|---|---|---|---|
 | Mary Shelley | *Frankenstein* | 1818 | 1831 | Prose | Both |
 | Samuel Taylor Coleridge | "The Rime of the Ancient Mariner" | 1798 | 1834 | Poetry | Both |
-| Walt Whitman | *Leaves of Grass* | 1855 | 1891-92 | Poetry | Both |
+| Walt Whitman | *Leaves of Grass* | 1855 (Whitman Archive) | 1891-92 (Whitman Archive) | Poetry | Both |
 | Henry James | *The American* | A text of 1877 to 1883 | New York Edition, 1907 | Prose | Late only |
 
 Rules for sources:
@@ -141,7 +162,7 @@ Rules for sources:
 - A source whose edition is not stated may be used only if the file's contents show
   which text is earlier. Its pairs carry `edition_stated: false`. Results are
   reported with and without such sources. Replace the source when one that states
-  its edition clears. Milestone 2 makes a bounded search for replacements (section 8).
+  its edition clears. Milestone 2 made a bounded search and found none (section 8).
 - Wordsworth's *Prelude* is out. No 1805 text clears on copyright and terms. If one
   does, the pair needs its own label: the 1805 text is a manuscript version first
   printed in 1926, and the 1850 text was published after the author's death, so it
@@ -228,16 +249,13 @@ pooled baseline would set the bar too low.
 1. **Sources and first pairs.** Done on 2026-11-14. Sources verified,
    `data/sources.md` filled, cleared texts downloaded, 20 hand-checked pairs. See
    `docs/milestone-1-report.md`.
-2. **Alignment pipeline.** Automatic alignment between editions that can merge and
-   split blocks and group stanzas; the spelling table and `text_levelled`; the
-   substance filter; the fame rule; random sampling to 150 or more pairs. Check 10%
-   of the sampled pairs by hand, against the raw file and against the scan image
-   where one is recorded. Two source tasks come first. Check the terms of the
-   Frankenstein Variorum before building the 1818 to 1831 alignment from scratch.
-   Then look for an early text of *The American* that states its edition, to
-   replace Gutenberg #177: Internet Archive scans of the 1877 first edition, and
-   Wikisource. Stop there and record the outcome in `data/sources.md`. (Whitman's
-   late text was replaced on 2026-11-21 by the Whitman Archive's 1891-92 edition.)
+2. **Alignment pipeline.** Done on 2026-11-22. Automatic alignment that merges and
+   splits blocks and groups stanzas, the spelling table and `text_levelled`, the
+   substance filter, the fame rule, and a random draw of 261 pairs. 28 of them were
+   checked by hand, and every Whitman pair was compared with a second
+   transcription. The Frankenstein Variorum is not a source of text (its licences
+   conflict); no early text of *The American* that states its edition was found.
+   See `docs/milestone-2-report.md`.
 3. **Harness.** Prompts, a runner with caching and resume, the per-author baselines,
    the held-out n-gram classifier, the scoring script, and tests.
 4. **Runs.** The models available without new spend first, then others.
@@ -252,10 +270,20 @@ pooled baseline would set the bar too low.
 - Later does not mean better, so T2 measures a model's taste, not its accuracy.
 - Some differences between editions come from editors and printers, not authors.
   Whether a spelling is the author's or the printer's is not always known.
-- Alignment can mis-pair passages. Hand checks catch only a sample.
+- Alignment can mis-pair passages. Hand checks catch only a sample; the 28 checked in
+  milestone 2 were all right.
 - A raw file is a transcription. Reading a pair against it cannot catch an error
   the transcriber made.
 - One source does not state its edition: James's early text, Gutenberg #177.
+- Copies of one edition can differ. The Whitman Archive and Wikisource transcribed
+  different copies of the 1855 edition, and they differ in at least one line.
+- Transcriptions are checked against a second witness only for Whitman (all pairs)
+  and for eight James late sides. Shelley, Coleridge and James's early text have no
+  second witness yet.
+- Punctuation and wording cues stay after levelling: in the sample, the later
+  Whitman version has more commas in 91% of pairs, and the later James version has
+  more contractions in 75%.
+- Fame as defined sorts by work, so fame and author cannot be told apart in results.
 - Surface cues are strong within one author. A model that recognizes the author or
   the period can use them.
 - A model can pick the later text by dating it. Levelling the spelling removes one

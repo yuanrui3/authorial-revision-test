@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Build data/pairs/pairs.jsonl from data/pairs/selection.json and the raw files.
+"""Build data/pairs/pilot.jsonl, the 20 milestone 1 pairs, from data/pairs/selection.json.
 
 Usage (from the project root):
 
-    python3 -I src/extract.py            # write pairs.jsonl
+    python3 -I src/extract.py            # write pilot.jsonl
     python3 -I src/extract.py --show     # also print every pair for reading
 
 selection.json says where each passage starts and ends (two short anchors per
 side) and carries the judgments made by hand: genre, fame, change types, and
 whether the pair was checked against the raw file. Every word of passage text in
-pairs.jsonl is cut from a file in data/raw/ by this script.
+pilot.jsonl is cut from a file in data/raw/ by this script.
 
 A pair is refused, and nothing is written, if a version is outside 40 to 200
 words, if the two versions have the same words once case and punctuation are set
@@ -31,7 +31,7 @@ import texts  # noqa: E402
 
 ROOT = texts.ROOT
 SELECTION = os.path.join(ROOT, "data", "pairs", "selection.json")
-PAIRS = os.path.join(ROOT, "data", "pairs", "pairs.jsonl")
+PAIRS = os.path.join(ROOT, "data", "pairs", "pilot.jsonl")
 
 MIN_WORDS, MAX_WORDS = 40, 200
 MIN_SIMILARITY = 0.30

@@ -34,6 +34,13 @@ def test_ellipsis_character_becomes_dots_but_dot_runs_are_kept():
     assert normalize("wait .... here") == "wait .... here"
 
 
+def test_spaced_dot_runs_are_closed_up():
+    assert normalize("my ease . . . . observing") == "my ease .... observing"
+    assert normalize("end. . . . and") == "end.... and"
+    assert normalize("drugshelf . . laudanum") == "drugshelf .. laudanum"
+    assert normalize("one. Two. Three.") == "one. Two. Three."
+
+
 def test_line_breaks_survive_and_blank_runs_collapse():
     assert normalize("one  \n two\n\n\n\nthree") == "one\ntwo\n\nthree"
 

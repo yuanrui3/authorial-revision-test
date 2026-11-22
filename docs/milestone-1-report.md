@@ -140,3 +140,13 @@ normalization, so tables 1 and 2 of section 3 are unchanged. The quotation-mark 
 changed: curly marks now appear in only one version in 15 of 20 pairs, not 17,
 because the Archive's file uses straight marks throughout. Only James's early text
 (Gutenberg #177) still has an unstated edition.
+
+## Update, 2026-11-22
+
+The 20 pairs of this milestone are now in `data/pairs/pilot.jsonl`; `pairs.jsonl` holds
+the random sample of milestone 2. The numbers in section 3 are reproduced by
+`python3 -I src/surface.py --pairs data/pairs/pilot.jsonl`, which writes
+`results/surface_cues_pilot.csv`. The pilot is built by `src/extract.py` as before,
+with milestone 1's normalization, so the milestone 2 rule that drops the "Ancient
+Mariner" quotation marks does not apply to it. The milestone 2 draw selected 5 of
+the same passages.

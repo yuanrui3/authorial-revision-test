@@ -27,6 +27,7 @@ _SPACES = {
 }
 _INVISIBLE = ["​", "‌", "‍", "﻿", "­"]
 _DASH_RUN = re.compile(r"[ ]*(?:-{2,}|[‒–—―])+[ ]*")
+_SPACED_DOTS = re.compile(r"\.(?: \.)+")
 
 
 def words(text):
@@ -54,6 +55,9 @@ def normalize(text):
     for src, dst in _SPACES.items():
         text = text.replace(src, dst)
     text = text.replace("…", "...")
+    # A run of full stops typed with spaces between them (". . . .") is closed
+    # up ("...."). Spaces around the run are left alone.
+    text = _SPACED_DOTS.sub(lambda m: m.group(0).replace(" ", ""), text)
     text = text.replace("_", "")
     text = _DASH_RUN.sub("—", text)
     text = re.sub(r" {2,}", " ", text)

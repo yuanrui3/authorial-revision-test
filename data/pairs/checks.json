@@ -1,0 +1,156 @@
+{
+ "note": "Hand checks of the sampled pairs (docs/spec.md milestone 2: 10% of the sample, drawn at random with the seed 'hand-check:20261122'). A pair that fails is removed in data/pairs/sample.json with the reason; none failed.",
+ "seed": "hand-check:20261122",
+ "pairs": {
+  "shelley-frankenstein-c0254": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "shelley-frankenstein-c0447": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "shelley-frankenstein-c0634": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "shelley-frankenstein-c0639": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "shelley-frankenstein-c0682": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "shelley-frankenstein-c0721": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match.",
+   "note": "The late paragraph has no closing quotation mark because the speech continues in the next paragraph, as in the raw file."
+  },
+  "shelley-frankenstein-c0722": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "shelley-frankenstein-c0727": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "coleridge-ancient-mariner-c0001": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "coleridge-ancient-mariner-c0011": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "coleridge-ancient-mariner-c0021": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "coleridge-ancient-mariner-c0056": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "whitman-leaves-of-grass-c0057": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "whitman-leaves-of-grass-c0116": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match.",
+   "note": "The late passage runs across the start of section 34 of Song of Myself; the section number is left out, as one-sided matter."
+  },
+  "whitman-leaves-of-grass-c0159": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "whitman-leaves-of-grass-c0209": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "whitman-leaves-of-grass-c0218": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "whitman-leaves-of-grass-c0220": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "whitman-leaves-of-grass-c0321": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "whitman-leaves-of-grass-c0324": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match."
+  },
+  "james-the-american-c0033": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match.",
+   "late_scan": "read against the scan, Wikisource djvu page(s) 39, on 2026-11-22; matches word for word (spaced contractions joined by the house-style rule)"
+  },
+  "james-the-american-c0100": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match.",
+   "late_scan": "read against the scan, Wikisource djvu page(s) 47, 48, on 2026-11-22; matches word for word (spaced contractions joined by the house-style rule)"
+  },
+  "james-the-american-c0164": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match.",
+   "late_scan": "read against the scan, Wikisource djvu page(s) 54, on 2026-11-22; matches word for word (spaced contractions joined by the house-style rule)"
+  },
+  "james-the-american-c0790": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match.",
+   "late_scan": "read against the scan, Wikisource djvu page(s) 190, on 2026-11-22; matches word for word (spaced contractions joined by the house-style rule)"
+  },
+  "james-the-american-c0860": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match.",
+   "late_scan": "read against the scan, Wikisource djvu page(s) 210, 211, on 2026-11-22; matches word for word (spaced contractions joined by the house-style rule)"
+  },
+  "james-the-american-c1062": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match.",
+   "late_scan": "read against the scan, Wikisource djvu page(s) 255, 256, on 2026-11-22; matches word for word (spaced contractions joined by the house-style rule)"
+  },
+  "james-the-american-c1318": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match.",
+   "late_scan": "read against the scan, Wikisource djvu page(s) 312, 313, on 2026-11-22; matches word for word (spaced contractions joined by the house-style rule)"
+  },
+  "james-the-american-c1733": {
+   "checked_by_hand": true,
+   "date": "2026-11-22",
+   "how": "Both versions read against the raw file lines, and the blocks before and after each passage compared, to confirm the passage boundaries match.",
+   "late_scan": "read against the scan, Wikisource djvu page(s) 411, 412, on 2026-11-22; matches word for word (spaced contractions joined by the house-style rule)"
+  }
+ }
+}

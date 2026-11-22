@@ -84,12 +84,15 @@ def test_curly_quotes_are_counted_in_transcribed_text():
 
 
 PAIRS = os.path.join(ROOT, "data", "pairs", "pairs.jsonl")
+PILOT = os.path.join(ROOT, "data", "pairs", "pilot.jsonl")
 RAW_PRESENT = os.path.exists(os.path.join(ROOT, "data", "raw", "pg41445", "41445-0.txt"))
 
 
-@pytest.mark.skipif(not os.path.exists(PAIRS), reason="pairs.jsonl not built")
-def test_pairs_file_obeys_the_spec():
-    pairs = surface.load_pairs(PAIRS)
+@pytest.mark.parametrize("path", [PAIRS, PILOT])
+def test_pairs_files_obey_the_spec(path):
+    if not os.path.exists(path):
+        pytest.skip("%s not built" % path)
+    pairs = surface.load_pairs(path)
     ids = [p["pair_id"] for p in pairs]
     assert len(ids) == len(set(ids))
     for pair in pairs:
@@ -108,10 +111,10 @@ def test_pairs_file_obeys_the_spec():
         assert pair["early"]["text"] != pair["late"]["text"]
 
 
-@pytest.mark.skipif(not (RAW_PRESENT and os.path.exists(PAIRS)), reason="raw files not downloaded")
-def test_extraction_reproduces_the_committed_pairs_file(tmp_path):
-    before = open(PAIRS, encoding="utf-8").read()
+@pytest.mark.skipif(not (RAW_PRESENT and os.path.exists(PILOT)), reason="raw files not downloaded")
+def test_extraction_reproduces_the_committed_pilot_file(tmp_path):
+    before = open(PILOT, encoding="utf-8").read()
     subprocess.run([sys.executable, "-I", os.path.join(ROOT, "src", "extract.py")],
                    check=True, stdout=subprocess.DEVNULL)
-    after = open(PAIRS, encoding="utf-8").read()
+    after = open(PILOT, encoding="utf-8").read()
     assert [json.loads(l) for l in after.splitlines()] == [json.loads(l) for l in before.splitlines()]

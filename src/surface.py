@@ -3,10 +3,13 @@
 
 Usage (from the project root):
 
-    python3 -I src/surface.py
+    python3 -I src/surface.py                     # the 261-pair sample, text as shown
+    python3 -I src/surface.py --levelled          # the same, spelling levelled
+    python3 -I src/surface.py --pairs data/pairs/pilot.jsonl
 
-Reads data/pairs/pairs.jsonl. Writes results/surface_cues.csv (one row per pair
-and feature) and prints three tables:
+Reads data/pairs/pairs.jsonl. Writes results/surface_cues.csv, or
+results/surface_cues_levelled.csv (one row per pair and feature), and prints
+three tables:
 
 1. For each feature and author, in how many pairs the later version has more of
    it, fewer, or the same. A feature that always points one way is a cue.
@@ -15,7 +18,8 @@ and feature) and prints three tables:
 3. The same count on the text as transcribed, before typographic normalization,
    for the quotation-mark style that normalization removes.
 
-No model is called. With 20 pairs these are descriptions, not estimates.
+No model is called. These describe the pairs given; they are not a baseline
+fitted for scoring, which is milestone 3.
 """
 
 import argparse
@@ -95,12 +99,18 @@ def best_rule(rows, authors):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    parser.parse_args(argv)
-    pairs = load_pairs()
+    parser.add_argument("--levelled", action="store_true", help="use text_levelled")
+    parser.add_argument("--pairs", default=PAIRS, help="pairs file (default data/pairs/pairs.jsonl)")
+    args = parser.parse_args(argv)
+    pairs = load_pairs(args.pairs)
+    field = "text_levelled" if args.levelled else "text"
+    out = OUT.replace(".csv", "_levelled.csv") if args.levelled else OUT
+    if os.path.abspath(args.pairs) != os.path.abspath(PAIRS):
+        out = os.path.join(os.path.dirname(OUT), "surface_cues_%s.csv" % os.path.splitext(os.path.basename(args.pairs))[0])
     rows = []
     for pair in pairs:
-        early = features(pair["early"]["text"])
-        late = features(pair["late"]["text"])
+        early = features(pair["early"].get(field, pair["early"]["text"]))
+        late = features(pair["late"].get(field, pair["late"]["text"]))
         rows.append({
             "pair_id": pair["pair_id"],
             "author": pair["author"],
@@ -110,8 +120,8 @@ def main(argv=None):
             "curly": (curly_quotes(pair["early"]["text_original"]), curly_quotes(pair["late"]["text_original"])),
         })
 
-    os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    with open(OUT, "w", encoding="utf-8", newline="") as handle:
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    with open(out, "w", encoding="utf-8", newline="") as handle:
         writer = csv.writer(handle)
         writer.writerow(["pair_id", "author", "feature", "early", "late", "later_has"])
         for row in rows:
@@ -137,7 +147,8 @@ def main(argv=None):
     print()
     print("Table 2. Best single-feature rule (a tie counts one half)")
     name, sign, acc = best_rule(rows, authors)
-    print("  all 20 pairs, in sample: later has %s %s -> %.0f%%" % ("more" if sign > 0 else "fewer", name, 100 * acc))
+    print("  all %d pairs (%s), in sample: later has %s %s -> %.0f%%" % (
+        len(rows), field, "more" if sign > 0 else "fewer", name, 100 * acc))
     for author in authors:
         name, sign, acc = best_rule(rows, [author])
         print("  %-10s in sample: later has %s %s -> %.0f%%" % (short[author], "more" if sign > 0 else "fewer", name, 100 * acc))
@@ -166,7 +177,7 @@ def main(argv=None):
         label = short[group[0]] if len(group) == 1 else "all"
         print("  %-10s only early %d, only late %d, both %d, neither %d" % (label, only_early, only_late, both, neither))
     print()
-    print("wrote %s" % os.path.relpath(OUT, ROOT))
+    print("wrote %s" % os.path.relpath(out, ROOT))
     return 0
 
 

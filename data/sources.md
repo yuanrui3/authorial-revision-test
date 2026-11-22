@@ -6,13 +6,14 @@ text is public domain, so record both.
 
 Decision is one of: use, drop, undecided.
 
-**State on 2026-11-21: checked and downloaded.** Every source marked "use" was fetched
-by `src/download.py`: the first eight on 2026-11-14, the Whitman Archive file on
-2026-11-21. File names, sizes, checksums and retrieval dates
-are in `data/raw_manifest.json`. Edition statements marked **[file]** were then read in
+**State on 2026-11-22: checked and downloaded.** Every source marked "use" was fetched
+by `src/download.py`: the first eight on 2026-11-14, the Whitman Archive 1891-92 file
+on 2026-11-21, the Whitman Archive 1855 file and seven Wikiquote pages on 2026-11-22.
+File names, sizes, checksums and retrieval dates are in `data/raw_manifest.json`. Edition statements marked **[file]** were then read in
 the downloaded file itself.
 
-How each fact was checked is marked: **[page]** read on the site on 2026-11-14,
+How each fact was checked is marked: **[page]** read on the site (2026-11-14 unless
+another date is given),
 **[agent]** reported by a research subagent that read the page, **[file]** read in the
 downloaded raw file, **[owner]** page text the owner pasted on 2026-11-21 (for sites
 that block scripts), **[repo]** read in a file on GitHub on 2026-11-21, **[general]**
@@ -101,13 +102,69 @@ Archive, gen. ed. Matt Cohen, Ed Folsom, and Kenneth M. Price; transcription and
 encoding by Elizabeth Lorang, Brett Barney, Lisa Renfro, Whitney Helms, Stacey Berry,
 Melody S. Han, Zach Bajaber, Kelly Tetterton, Nicole Gray, Ed Folsom, Kenneth M. Price,
 Said Fallaha and Kevin McMullen; https://whitmanarchive.org/item/ppp.00707; CC BY 4.0.
+
+Credit line for the 1855 file: *Leaves of Grass (1855)*, The Walt Whitman Archive, gen.
+ed. Matt Cohen, Ed Folsom, and Kenneth M. Price; transcription and encoding by Elizabeth
+Lorang, Brett Barney, Zach Bajaber, Kelly Tetterton, Ed Folsom, Kenneth M. Price and
+Nicole Gray; https://whitmanarchive.org/item/ppp.00271; CC BY 4.0. Names read in the
+file's TEI header on 2026-11-22.
 The general editors are those named on the Conditions of Use page; the file's own
 header names Ed Folsom and Kenneth M. Price.
 
+### English Wikiquote (en.wikiquote.org): cleared for matching only, 2026-11-22
+
+Used only by the fame rule (spec section 2.3): passages are compared with the
+quotations on seven pages. No Wikiquote text enters the dataset.
+
+- **Terms [page, 2026-11-22].** `Wikiquote:Copyrights` (a policy draft) says that
+  material produced by Wikiquote's editors, "including the selection and arrangement of
+  quotes", is licensed under CC BY-SA and the GFDL, with the Wikimedia Terms of Use as
+  additional terms. Quotations keep the status of their source: these are all from
+  public-domain works.
+- **Automated access.** Same as Wikisource: the MediaWiki API, in series, with
+  `maxlag`.
+
+How this project complies: the pages are fetched once, at fixed revisions (`oldid`),
+kept out of git like other raw files, and used only to compute eight-word overlaps.
+
+### Frankenstein Variorum (frankensteinvariorum.org): not used as a source
+
+Checked on 2026-11-22 by a research subagent that read the pages [agent].
+
+- **Licences conflict.**
+  - The website footer: CC BY-NC 4.0.
+  - The data repository `github.com/FrankensteinVariorum/fv-data`: the Unlicense
+    (public domain dedication).
+  - The TEI files inside it: CC BY-SA 3.0 Unported.
+  - A deposit of the collations on KiltHub (CMU, DOI 10.1184/R1/11538798): CC BY 4.0.
+- **Editions.** Its 1818 and 1831 texts were converted from the 1990s Pennsylvania
+  Electronic Edition and corrected against "print and facsimile editions". No copy is
+  named, so under this project's rules its edition is not stated.
+- **Form.** 33 collation chunks with word-span alignment between five witnesses (the
+  manuscript, 1818, the Thomas copy, 1823, 1831), in TEI files pinned by commit.
+- **No terms found** on automated access or use in datasets.
+
+Decision: Shelley's passages keep coming from the Gutenberg files. The Variorum may
+be used to check our alignment or our transcriptions if only agreement figures are
+published, and it is cited when used. It was not used in milestone 2.
+
 ### Internet Archive (archive.org): not cleared
 
-The terms page returned no text to the fetch [agent]. The only items of interest are
-raw OCR (see Wordsworth).
+The terms page returned no text to a script, on 2026-11-14 and again on 2026-11-22: it
+needs JavaScript [agent]. A secondary source quotes the terms as limiting use to
+non-commercial and fair use; that is unconfirmed. Items found:
+
+- Wordsworth's 1805 *Prelude* as raw OCR (see below).
+- Henry James, *The American*, Boston: James R. Osgood, 1877, the first edition
+  (`archive.org/details/jamesamerican`). A community upload of a Google Books scan,
+  marked Public Domain Mark 1.0 on the item page [agent]. The OCR has about four
+  errors per thirty lines and keeps running heads and line-end hyphens [agent].
+- Later printings of *The American* (Houghton, Mifflin from the 1877 plates; Macmillan
+  1879; Tauchnitz 1878) and the Atlantic Monthly volumes 37 to 39 with the serial
+  [agent].
+
+None is used. The 1877 scan could settle which edition Gutenberg #177 follows, once
+the terms have been read in a browser.
 
 ### Representative Poetry Online (rpo.library.utoronto.ca): not cleared
 
@@ -128,14 +185,14 @@ Gutenberg file names and byte sizes come from the mirror's directory listings, r
 | Coleridge, "Ancient Mariner" | 1798. Title page: *Lyrical Ballads*, London, J. & A. Arch, 1798 [file] | Gutenberg #9622, `gutenberg.pglaf.org/9/6/2/9622/9622-0.txt`, 153,266 bytes | Author d. 1834 [general]; PD in USA; PD under life+100 | Gutenberg | **use** | Archaic spelling is a surface cue |
 | Coleridge, "Ancient Mariner" | 1834 text, as printed in *Complete Poetical Works*, ed. E. H. Coleridge, Oxford, Clarendon Press, 1912, vol. 1. Preface: the text "follows that of the last edition ... published in the author's lifetime", Pickering 1834 [page] | Gutenberg #29091, `gutenberg.pglaf.org/2/9/0/9/29091/29091-0.txt`, 1,208,449 bytes | Poem PD as above. Editor d. 1920 [general]; 1912 publication, PD in USA. Only the poem text is used, not the editor's notes | Gutenberg | **use** | The editor's line numbers, footnote marks and notes are stripped by code. So is the marginal gloss, which is Coleridge's own but has no counterpart in 1798 |
 | Coleridge, "Ancient Mariner" | Unstated | Gutenberg #151 | PD in USA | Gutenberg | drop | Neither catalogue nor file front matter names a printed edition [agent] |
-| Whitman, *Leaves of Grass* | 1855, Brooklyn. Scan-backed transcription from `Index:Leaves of Grass (1855).djvu`; index status "Proofread", not all pages validated; 12 poems as sub-pages [agent] | `en.wikisource.org/wiki/Leaves_of_Grass_(1855)` | Author d. 1892 [general]; page tagged PD-old | Wikisource | **use** | 12 poem sub-pages, listed in the manifest. Each passage records the scan page it was transcribed from. Proofread but not validated: one probable transcription slip was seen ("case" where the late text has "ease") and that passage was left out |
-| Whitman, *Leaves of Grass* | 1855, Brooklyn. TEI header: University of Iowa copy, FOLIO PS3201 1855, copy 1 [repo] | Whitman Archive `ppp.00271`; `github.com/whitmanarchive/whitman-leaves_of_grass`, `source/tei/ppp.00271.xml`, 339,399 bytes | Original PD; encoding CC BY 4.0 [repo] | Whitman Archive | cleared, not yet used | An alternative to the Wikisource 1855 text. Taking both Whitman sides from one project would give both the same transcription conventions. To decide in milestone 2 |
+| Whitman, *Leaves of Grass* | 1855, Brooklyn. Scan-backed transcription from `Index:Leaves of Grass (1855).djvu`; index status "Proofread", not all pages validated; 12 poems as sub-pages [agent] | `en.wikisource.org/wiki/Leaves_of_Grass_(1855)` | Author d. 1892 [general]; page tagged PD-old | Wikisource | second transcription | Whitman's early text in milestone 1 (the pilot still uses it). Since 2026-11-22 it is the second transcription against which the Archive's 1855 text is checked. Compared word by word, the two disagree in 35 words of about 30,000; nearly all are OCR slips on the Wikisource side ("cast" for east, "car" for ear, "1s" for is) |
+| Whitman, *Leaves of Grass* | 1855, Brooklyn. TEI header: University of Iowa copy, FOLIO PS3201 1855, copy 1 [file] | Whitman Archive `ppp.00271`; `github.com/whitmanarchive/whitman-leaves_of_grass`, `source/tei/ppp.00271.xml`, 339,399 bytes; last changed in commit `6a742f2` (2025-01-22) | Original PD; encoding CC BY 4.0, credit the Archive [file] | Whitman Archive | **use** | Whitman's early text since 2026-11-22. Fetched pinned to commit `6a742f2`. Two slips ("aman", "audand") and two unresolved readings are listed in `data/transcription_slips.tsv`. The scan Wikisource used reads "And the night is for you" on page 49 where this file has "And the day and night are for you"; the copies may differ, as copies of 1855 do. The TEI header carries an editor's comment asking to confirm the copy and issue |
 | Whitman, *Leaves of Grass* | 1891-92, Philadelphia, David McKay. TEI header: University of Virginia copy, PS3201 1892, copy 1 [repo] | Whitman Archive `ppp.00707`; `github.com/whitmanarchive/whitman-leaves_of_grass`, `source/tei/ppp.00707.xml`, 1,565,497 bytes; last changed in commit `3d67c67` (2022-12-07) | Original PD; encoding CC BY 4.0, credit the Archive [repo] | Whitman Archive | **use** | States its edition. Whitman's late text since 2026-11-21, replacing Gutenberg #1322. Fetched from GitHub pinned to commit `3d67c67`; read by `parse_tei_whitman` in `src/texts.py`. Each passage records its XML lines and its page images. Two words broken at a line end without markup ("entrench- ments", "sharp- eyed") and one poem opening typed in capitals ("LO, the moon ascending") were seen; none is in a pair |
-| Whitman, *Leaves of Grass* | Late text, edition unstated | Gutenberg #1322, `gutenberg.pglaf.org/1/3/2/1322/1322-0.txt`, 760,829 bytes | PD in USA | Gutenberg | replaced | Replaced by Whitman Archive `ppp.00707` on 2026-11-21; kept in the manifest as the source milestone 1 used. In all five pilot passages its text matched the Archive's word for word after normalization. Catalogue and front matter name no edition [agent]. The file's last book is "Good-Bye my Fancy" (Book XXXV) [file]. That annex joined *Leaves of Grass* in the 1891-92 edition [general], so the text follows that arrangement or a later reprint of it. Which printing is not established. The file also joins two verse lines in at least one place |
+| Whitman, *Leaves of Grass* | Late text, edition unstated | Gutenberg #1322, `gutenberg.pglaf.org/1/3/2/1322/1322-0.txt`, 760,829 bytes | PD in USA | Gutenberg | second transcription | Replaced by Whitman Archive `ppp.00707` on 2026-11-21; kept as the second transcription against which `ppp.00707` is checked. In the twelve poems used, nearly all disagreements are errors in #1322 ("hosing" for hoeing, "malls" for mails), and #1322 has two lines ("Thruster holding me tight") that the Archive's 1891-92 text does not, so it is not a clean 1891-92 text. In all five pilot passages its text matched the Archive's word for word after normalization. Catalogue and front matter name no edition [agent]. The file's last book is "Good-Bye my Fancy" (Book XXXV) [file]. That annex joined *Leaves of Grass* in the 1891-92 edition [general], so the text follows that arrangement or a later reprint of it. Which printing is not established. The file also joins two verse lines in at least one place |
 | Whitman, *Leaves of Grass* | 1882, Philadelphia, Rees Welsh (1881 text) | `en.wikisource.org/wiki/Leaves_of_Grass_(1882)` | Page tagged PD-old | Wikisource | drop | Marked "not proofread" [agent] |
 | Whitman, *Leaves of Grass* | Unstated | Gutenberg #23979 | PD in USA | Gutenberg | drop | No edition statement [agent] |
-| James, *The American* | Early text, edition unstated; file carries the date 1877 [agent] | Gutenberg #177, `gutenberg.pglaf.org/1/7/177/177-0.txt`, 794,196 bytes | Author d. 1916 [general]; PD in USA; PD under life+100 | Gutenberg | **use**, with a caveat | No transcriber's note. The title area reads "1877" [file]. The text differs from the New York Edition throughout and has American spelling, so it is an earlier text, but which printing (1877, 1879 or 1883 [general]) is not established |
-| James, *The American* | New York Edition, vol. II, New York, Charles Scribner's Sons, 1907. Scan-backed; index "Done", all pages validated; 26 chapter sub-pages [agent] | `en.wikisource.org/wiki/The_American_(New_York:_Charles_Scribner's_Sons,_1907)` | Page tagged PD-old | Wikisource | **use** | 26 chapter sub-pages, listed in the manifest. Each passage records its scan pages. One transcription slip was seen ("o clock") and that passage was left out |
+| James, *The American* | Early text, edition unstated; file carries the date 1877 [agent] | Gutenberg #177, `gutenberg.pglaf.org/1/7/177/177-0.txt`, 794,196 bytes | Author d. 1916 [general]; PD in USA; PD under life+100 | Gutenberg | **use**, with a caveat | No transcriber's note. The title area reads "1877" [file]. The text differs from the New York Edition throughout and has American spelling, so it is an earlier text, but which printing (1877, 1879 or 1883 [general]) is not established. The bounded search of 2026-11-22 found no replacement: Wikisource has no transcription of an early edition, and the Internet Archive's 1877 scan is raw OCR on a site whose terms could not be read (see above). A note on Wikisource's versions page says an untraced Gutenberg text matches the first American edition [agent]; it cites nothing |
+| James, *The American* | New York Edition, vol. II, New York, Charles Scribner's Sons, 1907. Scan-backed; index "Done", all pages validated; 26 chapter sub-pages [agent] | `en.wikisource.org/wiki/The_American_(New_York:_Charles_Scribner's_Sons,_1907)` | Page tagged PD-old | Wikisource | **use** | 26 chapter sub-pages, listed in the manifest. Each passage records its scan pages. Validated, yet 18 slips were found ("Pare Monceau", "hap pened", "Don't you're member", dashes typed as hyphens); they are listed in `data/transcription_slips.tsv` and passages containing them are left out. Eight passages read against the scans on 2026-11-22 matched word for word |
 | James, *Roderick Hudson* | New York Edition, vol. I, 1907. Scan-backed, validated [agent] | `en.wikisource.org/wiki/Roderick_Hudson_(New_York:_Charles_Scribner's_Sons,_1907)` | Page tagged PD-old | Wikisource | drop | Clears, but the only early text (Gutenberg #176) states no edition and may be the 1879 revision. Held in reserve |
 | James, *Daisy Miller* | 1879, first American book appearance, stated in the file [agent] | Gutenberg #208; also scan-backed on Wikisource | PD in USA | Gutenberg | drop | Clears, but no New York Edition transcription was found to pair it with |
 | James, other tales and *The Portrait of a Lady* | New York Edition | Wikisource | | | drop | The relevant New York Edition volumes are not transcribed [agent] |
@@ -144,7 +201,7 @@ Gutenberg file names and byte sizes come from the mirror's directory listings, r
 | Wordsworth, *The Prelude* | 1805 text, from de Selincourt 1933 | Representative Poetry Online | Reprinted by permission | Not cleared | drop | See site terms above |
 | Wordsworth, *The Prelude* | 1850 text, in *Poetical Works*, ed. W. Knight, 1896, vol. 3 [page] | Gutenberg #12383 | Author d. 1850; PD in USA | Gutenberg | drop | The source clears, but there is no cleared 1805 text to pair it with. Not downloaded |
 
-## Downloaded on 2026-11-14
+## Downloaded
 
 | Source id | Files | Site | Size |
 |---|---|---|---|
@@ -155,6 +212,8 @@ Gutenberg file names and byte sizes come from the mirror's directory listings, r
 | `pg1322` | `1322-0.txt` | gutenberg.pglaf.org | 760,829 bytes |
 | `pg177` | `177-0.txt` | gutenberg.pglaf.org | 794,196 bytes |
 | `wa_lg1891` | `ppp.00707.xml`, fetched 2026-11-21 | raw.githubusercontent.com, commit `3d67c67` | 1,565,497 bytes |
+| `wa_lg1855` | `ppp.00271.xml`, fetched 2026-11-22 | raw.githubusercontent.com, commit `6a742f2` | 339,399 bytes |
+| `wq_fame` | 7 rendered Wikiquote pages at fixed revisions, fetched 2026-11-22 | en.wikiquote.org API | 0.7 MB together |
 | `ws_log1855` | 12 rendered poem pages | en.wikisource.org API | 0.6 MB together |
 | `ws_american1907` | 26 rendered chapter pages | en.wikisource.org API | 1.2 MB together |
 

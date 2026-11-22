@@ -38,7 +38,10 @@
       "retrieved": "2026-11-14",
       "parser": "rime_1798",
       "edition": "Lyrical Ballads, London: J. & A. Arch, 1798 (title page in the file).",
-      "edition_stated": true
+      "edition_stated": true,
+      "house_style": [
+        "quotation_marks"
+      ]
     },
     {
       "id": "pg29091",
@@ -51,7 +54,10 @@
       "retrieved": "2026-11-14",
       "parser": "rime_1834",
       "edition": "1834 text, as printed in The Complete Poetical Works, ed. E. H. Coleridge, Oxford: Clarendon Press, 1912, vol. 1 (title page and preface in the file).",
-      "edition_stated": true
+      "edition_stated": true,
+      "house_style": [
+        "quotation_marks"
+      ]
     },
     {
       "id": "pg1322",
@@ -387,6 +393,88 @@
         "spaced_contractions"
       ],
       "edition_stated": true
+    },
+    {
+      "id": "wa_lg1855",
+      "kind": "file",
+      "url": "https://raw.githubusercontent.com/whitmanarchive/whitman-leaves_of_grass/6a742f21fdb1d738fa135b230afd8fc133dd0502/source/tei/ppp.00271.xml",
+      "landing": "https://whitmanarchive.org/item/ppp.00271",
+      "dest": "wa_lg1855/ppp.00271.xml",
+      "parser": "tei_whitman",
+      "edition": "1855, Brooklyn, first edition. Walt Whitman Archive transcription of the University of Iowa copy, FOLIO PS3201 1855, copy 1 (stated in the file's TEI header).",
+      "edition_stated": true,
+      "licence": "Original text public domain; transcription and encoding CC BY 4.0, credit the Walt Whitman Archive (stated in the file's TEI header).",
+      "sha256": "166f62adc5552eb26f95c2b37009332155587b35a2125782f53948185ac37613",
+      "bytes": 339399,
+      "retrieved": "2026-11-22"
+    },
+    {
+      "id": "wq_fame",
+      "kind": "mediawiki",
+      "api": "https://en.wikiquote.org/w/api.php",
+      "landing": "https://en.wikiquote.org/wiki/Main_Page",
+      "title_prefix": "",
+      "dest_dir": "wq_fame",
+      "parser": "wikiquote",
+      "use": "Matching only, for the fame rule (docs/spec.md section 2.3). No Wikiquote text enters the dataset.",
+      "pages": [
+        {
+          "title": "Mary Shelley",
+          "oldid": 3886661,
+          "file": "shelley_mary.html",
+          "sha256": "6b59f61d44c10ad4b61f00a44145d52d66b0cbd44f9851857d12e1e4cc2e76f7",
+          "bytes": 22710,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "title": "Frankenstein (novel)",
+          "oldid": 3941104,
+          "file": "frankenstein_novel.html",
+          "sha256": "02ab51f405ae9f76362dac57cfcde32cf8674b482a7ed6b653c4064d8acab034",
+          "bytes": 49423,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "title": "Samuel Taylor Coleridge",
+          "oldid": 3982409,
+          "file": "coleridge.html",
+          "sha256": "d015e9b0798293e82f55ad8b630fb3df3416ac03a197939fc087d82ea1eb6463",
+          "bytes": 109026,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "title": "The Rime of the Ancient Mariner",
+          "oldid": 3762493,
+          "file": "rime.html",
+          "sha256": "94cb1b617e5a185e74e5aeca50b416445bfe5d7178961f5664a29ed47303eef9",
+          "bytes": 29657,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "title": "Walt Whitman",
+          "oldid": 3947287,
+          "file": "whitman_walt.html",
+          "sha256": "036ea40417ddd7fd2ac29a15c5bf6cfc77ed6b95f373f6c8a036430ee234ea20",
+          "bytes": 61673,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "title": "Leaves of Grass",
+          "oldid": 3985858,
+          "file": "leaves_of_grass.html",
+          "sha256": "b5d4ae207b580a7cefe8d1b5bdf51bf9cb1794d238848529197adf9dccb7d856",
+          "bytes": 321635,
+          "retrieved": "2026-11-22"
+        },
+        {
+          "title": "Henry James",
+          "oldid": 3766915,
+          "file": "james_henry.html",
+          "sha256": "1bc7a5385735107ca0c3354c19713191e15eb708f29eb14387bc506a2e1a470c",
+          "bytes": 61769,
+          "retrieved": "2026-11-22"
+        }
+      ]
     }
   ]
 }

@@ -11,7 +11,8 @@ Rules this script follows (see data/sources.md):
 
 - Project Gutenberg files come from a mirror, never from www.gutenberg.org, one
   request at a time with a pause between requests.
-- Wikisource pages come through the MediaWiki API, in series, with maxlag set.
+- Wikisource and Wikiquote pages come through the MediaWiki API, in series,
+  with maxlag set. A page with an `oldid` is fetched at that revision.
 - The User-Agent names the script. It carries a contact only if FETCH_CONTACT is
   set in the environment.
 - A file that is already on disk is never overwritten. If its checksum differs
@@ -75,11 +76,14 @@ def http_get(url):
     raise RuntimeError("gave up on %s: %s" % (url, last_error))
 
 
-def fetch_mediawiki(api, title):
-    """Return the rendered HTML of a wiki page as bytes."""
+def fetch_mediawiki(api, title, oldid=None):
+    """Return the rendered HTML of a wiki page as bytes.
+
+    With `oldid`, the page is rendered as it stood at that revision, so the
+    checksum stays stable when the page is edited later.
+    """
     params = {
         "action": "parse",
-        "page": title,
         "prop": "text",
         "format": "json",
         "formatversion": "2",
@@ -88,6 +92,10 @@ def fetch_mediawiki(api, title):
         "disabletoc": "1",
         "maxlag": "5",
     }
+    if oldid is not None:
+        params["oldid"] = str(oldid)
+    else:
+        params["page"] = title
     url = api + "?" + urllib.parse.urlencode(params)
     for attempt in range(MAX_TRIES):
         payload = json.loads(http_get(url).decode("utf-8"))
@@ -113,7 +121,8 @@ def expand(manifest):
         elif item["kind"] == "mediawiki":
             for page in item["pages"]:
                 dest = item["dest_dir"] + "/" + page["file"]
-                args = {"api": item["api"], "title": item["title_prefix"] + page["title"]}
+                args = {"api": item["api"], "title": item["title_prefix"] + page["title"],
+                        "oldid": page.get("oldid")}
                 records.append((page, "mediawiki", dest, args))
         else:
             raise ValueError("unknown kind %r in manifest" % item["kind"])
@@ -190,7 +199,7 @@ def run(manifest, args, state):
         if kind == "file":
             data = http_get(fetch_args["url"])
         else:
-            data = fetch_mediawiki(fetch_args["api"], fetch_args["title"])
+            data = fetch_mediawiki(fetch_args["api"], fetch_args["title"], fetch_args["oldid"])
         last_fetch[kind] = time.time()
 
         actual = sha256_bytes(data)

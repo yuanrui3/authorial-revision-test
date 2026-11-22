@@ -17,7 +17,9 @@ stove all morning.
 CHAPTER I.
 
 Nobody came to
-lift it off.
+lift it off.[1]
+
+[Footnote 1: A note that is not the story.]
 
 END OF VOL. I.
 
@@ -224,7 +226,8 @@ TEI_SAMPLE = """<?xml version="1.0" encoding="UTF-8"?>
 <pb facs="k.010.jpg" n="2"/>
 <lg type="poem">
   <note type="work_relations" target="x"></note>
-  <head type="main-authorial">SONG OF THE KETTLE.</head>
+  <head type="main-authorial">SONG OF THE KETTLE,</head>
+  <head type="sub">(1854.)</head>
   <lg type="section" n="1">
     <head type="main-authorial">1</head>
     <lg type="linegroup">
@@ -232,7 +235,7 @@ TEI_SAMPLE = """<?xml version="1.0" encoding="UTF-8"?>
       <l>And its <choice><orig>colour</orig><reg>color</reg></choice> is a sooty grey,<lb/>like the hob,</l>
     </lg>
     <lg type="linegroup">
-      <l>The steam-<lb/>cloud rises<ref target="n1">*</ref> and the <hi rend="italic">lid</hi> goes bob.</l>
+      <l>The steam-<lb/>cloud rises<ref target="n1">*</ref> like a cloud and the <hi rend="italic">lid</hi> goes bob.</l>
       <pb facs="k.011.jpg" n="3"/>
       <l>A small and <choice><orig>father-<lb/>stuff</orig><reg>father-stuff</reg></choice> thing.</l>
     </lg>
@@ -252,7 +255,7 @@ def test_tei_takes_printed_spelling_and_joins_only_line_end_hyphens():
     first, second = tei_verse()
     assert first.text == ("The kettle hums at intervals all day,\n"
                           "And its colour is a sooty grey, like the hob,")
-    assert "steam-cloud" in second.text          # unmarked line-end hyphen is kept
+    assert "steam-cloud" in second.text          # "cloud" is a word of the file, so the hyphen stays
     assert "father-stuff" in second.text          # a real compound broken at a line end
 
 
@@ -275,3 +278,38 @@ def test_tei_blocks_carry_section_lines_and_pages():
 def test_tei_refuses_entity_declarations():
     with pytest.raises(ValueError):
         texts.parse_tei_whitman('<!DOCTYPE x [<!ENTITY a "b">]><TEI/>', "bad.xml")
+
+
+TEI_TWO_POEMS = """<TEI><text><body>
+<lg type="poem"><head>LEAVES.</head><lg type="linegroup"><l>One.</l></lg></lg>
+<lg type="poem"><head>LEAVES.</head><lg type="linegroup"><l>Two.</l></lg></lg>
+<lg type="poem"><lg type="linegroup"><l>Three.</l></lg></lg>
+</body></text></TEI>"""
+
+
+def test_tei_poems_with_a_shared_or_missing_title_are_numbered():
+    blocks = [b for b in texts.parse_tei_whitman(TEI_TWO_POEMS, "t.xml") if b.kind == "verse"]
+    assert [b.section for b in blocks] == ["Leaves, poem 1", "Leaves, poem 2", "Poem 3"]
+    assert texts.poem_of("Song of Myself, section 3") == "Song of Myself"
+
+
+def test_wikisource_prose_treats_a_bare_chapter_number_as_a_heading():
+    html = '<div><p>THE KETTLE</p><p>IV</p><p>It boiled. "OH!" said nobody.</p><p>V</p></div>'
+    blocks = texts.parse_wikisource_html(html, "c.html", "prose", "Chapter 4")
+    assert [b.kind for b in blocks] == ["heading", "heading", "prose", "heading"]
+
+
+TEI_BREAKS = """<TEI><text><body><lg type="poem"><head>BREAKS.</head><lg type="linegroup">
+<l>The fan-shaped explo-<lb/>sion, and was faith <lb/>ful of days, the entrench-<lb/>ments,</l>
+<l>An explosion, a faithful friend, a sharp-
+   eyed sharp look, a <choice><orig>mo-<pb facs="p.2.jpg" n="2"/>ment</orig><reg>moment</reg></choice> and the
+   <choice><orig>shoul-<lb/>der</orig><reg>shoulder-side</reg></choice>-side, be <lb/>fused.</l>
+</lg></lg></body></text></TEI>"""
+
+
+def test_tei_closes_line_breaks_the_markup_leaves_open_by_the_files_own_words():
+    (block,) = [b for b in texts.parse_tei_whitman(TEI_BREAKS, "b.xml") if b.kind == "verse"]
+    first, second = block.text.split("\n")
+    assert first == "The fan-shaped explosion, and was faithful of days, the entrenchments,"
+    assert second == ("An explosion, a faithful friend, a sharp-eyed sharp look, a moment and the "
+                      "shoulder-side, be fused.")

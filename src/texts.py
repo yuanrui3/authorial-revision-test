@@ -168,11 +168,14 @@ def _paragraphs(raw_lines, first, last):
 _PROSE_HEADING = re.compile(r"^(CHAPTER|LETTER) [IVXLC]+\.?$")
 _FRONT_HEADING = re.compile(r"^(PREFACE|INTRODUCTION)\.?$")
 _VOLUME_END = re.compile(r"^END OF VOL\. [IVX]+\.$")
+_FOOTNOTE = re.compile(r"^\[Footnote \d+:")
+_FOOTNOTE_MARK = re.compile(r"\[\d+\]")
 
 
 def parse_gutenberg_prose(raw_lines, raw_file):
     """Paragraph blocks for a novel. Sections are chapters or letters; where the
-    file marks the end of volumes, the volume number is part of the section."""
+    file marks the end of volumes, the volume number is part of the section.
+    Footnotes and the marks that point to them are dropped."""
     first, last = gutenberg_body(raw_lines)
     has_volumes = any(_VOLUME_END.match(l.strip()) for l in raw_lines[first:last])
     volume = 1
@@ -184,6 +187,9 @@ def parse_gutenberg_prose(raw_lines, raw_file):
             volume += 1
             section = "front matter"
             continue
+        if _FOOTNOTE.match(text):
+            continue                     # a note, which only one edition has
+        text = _FOOTNOTE_MARK.sub("", text)
         if _PROSE_HEADING.match(text) or _FRONT_HEADING.match(text):
             parts = text.rstrip(".").split(" ", 1)
             label = parts[0].title() + (" " + parts[1] if len(parts) > 1 else "")
@@ -284,11 +290,13 @@ _TEI_SKIP = {"teiHeader", "note", "relations", "work", "ref", "fw", "figure"}
 _SMALL_WORDS = {"a", "an", "and", "as", "at", "by", "for", "from", "in", "of", "on",
                 "or", "the", "to", "with", "my"}
 _LB = "\x00"
+_BREAK_HYPHEN = "\x01"     # "explo-" | "sion": a line-end hyphen with no <choice>
+_BREAK_SPACE = "\x02"      # "faith" | "ful": a line break with no hyphen
 
 
 def _title_case(text):
     """'SONG OF MYSELF.' -> 'Song of Myself'. Mixed-case text is left as it is."""
-    text = re.sub(r"\s+", " ", text).strip().rstrip(".")
+    text = re.sub(r"\s+", " ", text).strip().rstrip(".,;:")
     if not text.isupper():
         return text
     out = []
@@ -300,9 +308,12 @@ def _title_case(text):
 def _resolve_choice(orig, reg):
     """Pick the text for a <choice>: the printed form (orig), except that a
     word the printer broke at a line end is joined when the editor's form (reg)
-    is that joined word. A spelling the editor modernized is not taken."""
+    is that joined word, or begins with it ("shoul-|der" with reg "shoulder-side",
+    where "-side" follows the choice). A spelling the editor modernized is not
+    taken."""
     joined = re.sub(r"-\s*" + _LB + r"\s*", "", orig).replace(_LB, " ")
-    if joined == reg.strip():
+    reg = reg.strip()
+    if joined == reg or (reg.startswith(joined) and not reg[len(joined)].isalpha()):
         return joined
     # A real compound broken at a line end, or a spelling the editor changed:
     # keep the printed form, hyphen included, and close the line break.
@@ -328,6 +339,9 @@ class _TeiVerse(object):
         self.choice = None         # {"orig": [...], "reg": [...], "in": None}
         self.head = None           # parts of the current <head>
         self.head_parent = None
+        self.head_type = None
+        self.poem_no = 0           # ordinal of the current poem in the file, 0 outside poems
+        self.block_poems = []      # poem_no of each block, parallel to self.blocks
 
     # -- helpers --------------------------------------------------------
     def _smallcaps(self):
@@ -343,6 +357,19 @@ class _TeiVerse(object):
         elif self.head is not None:
             self.head.append(text)
 
+    def _line_break(self):
+        """A printed line ends inside a verse line, with no <choice> to say how
+        to join it. Mark it; parse_tei_whitman() decides once the whole file is
+        read."""
+        text = "".join(self.line)
+        stripped = text.rstrip()
+        if stripped.endswith("-"):
+            self.line = [stripped, _BREAK_HYPHEN]
+        elif stripped and stripped[-1].isalpha():
+            self.line = [stripped, _BREAK_SPACE]
+        else:
+            self.line = [stripped, " "]
+
     def _section_label(self):
         if self.title and self.section_n:
             return "%s, section %s" % (self.title, self.section_n)
@@ -354,6 +381,7 @@ class _TeiVerse(object):
             lines = (self.stanza[0][1], self.stanza[-1][1])
             self.blocks.append(Block(text, "verse", self._section_label(), self.raw_file,
                                      lines, list(self.stanza_pages)))
+            self.block_poems.append(self.poem_no)
         self.stanza = []
         self.stanza_pages = [self.page] if self.page else []
 
@@ -366,6 +394,10 @@ class _TeiVerse(object):
         parent = self.stack[-1] if self.stack else (None, {})
         self.stack.append((tag, attrs))
         if tag == "pb":
+            if self.choice is not None and self.choice["in"]:
+                self.choice[self.choice["in"]].append(_LB)     # a page turns inside a word
+            elif self.line is not None:
+                self._line_break()
             label = attrs.get("facs", "")
             if attrs.get("n"):
                 label += " (page %s)" % attrs["n"]
@@ -375,6 +407,7 @@ class _TeiVerse(object):
         elif tag == "lg":
             self._flush()
             if attrs.get("type") == "poem":
+                self.poem_no += 1
                 self.title = None
                 self.section_n = None
             elif attrs.get("type") == "section":
@@ -382,6 +415,7 @@ class _TeiVerse(object):
         elif tag == "head":
             self.head = []
             self.head_parent = parent
+            self.head_type = attrs.get("type")
         elif tag == "l":
             self.line = []
             self.line_start = self.parser.CurrentLineNumber
@@ -395,9 +429,7 @@ class _TeiVerse(object):
             if self.choice is not None and self.choice["in"]:
                 self.choice[self.choice["in"]].append(_LB)
             elif self.line is not None:
-                text = "".join(self.line).rstrip()
-                # An unmarked hyphen at a line end is kept and the word joined.
-                self.line = [text] if text.endswith("-") else [text, " "]
+                self._line_break()
 
     def end(self, tag):
         self.stack.pop()
@@ -409,13 +441,14 @@ class _TeiVerse(object):
         elif tag == "head" and self.head is not None:
             text = re.sub(r"\s+", " ", "".join(self.head)).strip()
             ptype = self.head_parent[1].get("type") if self.head_parent else None
-            if ptype == "poem":
-                self.title = _title_case(text)
+            if ptype == "poem" and self.head_type != "sub":
+                self.title = _title_case(text)       # a subtitle such as "(1854.)" is not the title
             elif ptype == "section":
                 self.section_n = text.rstrip(".")
             if text:
                 self.blocks.append(Block(text, "heading", self._section_label(), self.raw_file,
                                          (self.parser.CurrentLineNumber,) * 2))
+                self.block_poems.append(self.poem_no)
             self.head = None
         elif tag in ("orig", "reg") and self.choice is not None:
             self.choice["in"] = None
@@ -424,7 +457,11 @@ class _TeiVerse(object):
             self.choice = None
             self._emit(text)
         elif tag == "l" and self.line is not None:
-            text = re.sub(r"\s+", " ", "".join(self.line)).strip()
+            text = "".join(self.line)
+            # A hyphen at the end of a line of the XML file, with no <lb/>.
+            text = re.sub(r"(\w)-[ \t]*\n\s*(?=\w)", "\\1-" + _BREAK_HYPHEN, text)
+            text = re.sub(r"\s+", " ", text).strip()
+            text = re.sub(r" *([" + _BREAK_HYPHEN + _BREAK_SPACE + r"]) *", "\\1", text)
             self.line = None
             if text:
                 self.stanza.append((text, self.line_start))
@@ -452,7 +489,73 @@ def parse_tei_whitman(raw, raw_file):
     parser.CharacterDataHandler = handler.data
     parser.Parse(raw, True)
     handler._flush()
+    _label_poems(handler.blocks, handler.block_poems)
+    _close_breaks(handler.blocks)
     return handler.blocks
+
+
+_COMPOUND = re.compile(r"\w+(?:[-']\w+)*", re.UNICODE)
+_OPEN_BREAK = re.compile(r"(\w+)(-?)([" + _BREAK_HYPHEN + _BREAK_SPACE + r"])(\w+)", re.UNICODE)
+
+
+def _close_breaks(blocks):
+    """Decide each line break the markup left open, from the file's own words.
+
+    "explo-" | "sion" is joined as "explosion" unless "explo-sion" occurs elsewhere
+    in the file, provided "explosion" occurs elsewhere or neither piece is a word
+    of the file on its own; otherwise the hyphen stays ("sharp-eyed").
+    "faith" | "ful" is joined if "faithful" occurs elsewhere and one of the two
+    pieces never occurs on its own; otherwise it is two words.
+    """
+    plain = " ".join(_OPEN_BREAK.sub(" ", b.text) for b in blocks)
+    vocab = set(w.lower() for w in _COMPOUND.findall(plain))
+
+    def decide(match):
+        left, hyphen, mark, right = match.groups()
+        joined = (left + right).lower()
+        if mark == _BREAK_HYPHEN:
+            if (left + "-" + right).lower() not in vocab and (
+                    joined in vocab or (left.lower() not in vocab and right.lower() not in vocab)):
+                return left + right
+            return left + "-" + right
+        if joined in vocab and (left.lower() not in vocab or right.lower() not in vocab):
+            return left + right
+        return left + " " + right
+
+    for block in blocks:
+        if _BREAK_HYPHEN in block.text or _BREAK_SPACE in block.text:
+            block.text = _OPEN_BREAK.sub(decide, block.text)
+            block.text = block.text.replace(_BREAK_HYPHEN, "").replace(_BREAK_SPACE, " ")
+
+
+_SECTION_SUFFIX = re.compile(r", section [^,]+$")
+
+
+def poem_of(section):
+    """The poem part of a section label: 'Song of Myself, section 3' -> 'Song of Myself'."""
+    return _SECTION_SUFFIX.sub("", section)
+
+
+def _label_poems(blocks, poems):
+    """Give every poem a label of its own.
+
+    The 1855 edition heads eleven of its twelve poems "Leaves of Grass" and the
+    other not at all. Where a heading is shared or missing, the label becomes
+    "<heading>, poem N" or "Poem N", N being the poem's place in the file.
+    """
+    titles = {}
+    for block, poem in zip(blocks, poems):
+        if poem:
+            titles.setdefault(poem_of(block.section), set()).add(poem)
+    for block, poem in zip(blocks, poems):
+        if not poem:
+            continue
+        title = poem_of(block.section)
+        suffix = block.section[len(title):]
+        if title == "front matter":
+            block.section = "Poem %d%s" % (poem, suffix)
+        elif len(titles[title]) > 1:
+            block.section = "%s, poem %d%s" % (title, poem, suffix)
 
 
 # ---------------------------------------------------------------------------
@@ -541,8 +644,16 @@ def parse_wikisource_html(html, raw_file, kind, section):
         else:
             cleaned = re.sub(r"\s+", " ", chunk).strip()
         if cleaned.replace("​", "").strip():
-            blocks.append(Block(cleaned, kind, section, raw_file, None, pages))
+            block_kind = kind
+            if kind == "prose" and _is_display_heading(cleaned):
+                block_kind = "heading"
+            blocks.append(Block(cleaned, block_kind, section, raw_file, None, pages))
     return blocks
+
+
+def _is_display_heading(text):
+    """A chapter number or title set as its own paragraph: 'IV', 'THE AMERICAN'."""
+    return len(text.split()) <= 4 and not re.search(r"[a-z]", text) and bool(re.search(r"[A-Z]", text))
 
 
 # ---------------------------------------------------------------------------

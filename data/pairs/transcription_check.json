@@ -1,0 +1,5721 @@
+{
+ "wa_lg1855": {
+  "second": "ws_log1855",
+  "paired_by": "order",
+  "poems_compared": [
+   {
+    "poem": "Leaves of Grass, poem 1",
+    "second": "I celebrate myself",
+    "lines": [
+     182,
+     2280
+    ]
+   },
+   {
+    "poem": "Leaves of Grass, poem 2",
+    "second": "Come closer to me",
+    "lines": [
+     2292,
+     2539
+    ]
+   },
+   {
+    "poem": "Leaves of Grass, poem 3",
+    "second": "To think of time",
+    "lines": [
+     2551,
+     2770
+    ]
+   },
+   {
+    "poem": "Leaves of Grass, poem 4",
+    "second": "I wander all night in my vision",
+    "lines": [
+     2782,
+     3106
+    ]
+   },
+   {
+    "poem": "Leaves of Grass, poem 5",
+    "second": "The bodies of men and women engirth me",
+    "lines": [
+     3119,
+     3308
+    ]
+   },
+   {
+    "poem": "Leaves of Grass, poem 6",
+    "second": "Sauntering the pavement or riding the country byroad here",
+    "lines": [
+     3321,
+     3464
+    ]
+   },
+   {
+    "poem": "Poem 7",
+    "second": "A young man came to me",
+    "lines": [
+     3475,
+     3566
+    ]
+   },
+   {
+    "poem": "Poem 8",
+    "second": "Suddenly out of its stale and drowsy lair",
+    "lines": [
+     3577,
+     3635
+    ]
+   },
+   {
+    "poem": "Poem 9",
+    "second": "Clear the way there Jonathan!",
+    "lines": [
+     3646,
+     3721
+    ]
+   },
+   {
+    "poem": "Poem 10",
+    "second": "There was a child went forth every day",
+    "lines": [
+     3732,
+     3772
+    ]
+   },
+   {
+    "poem": "Poem 11",
+    "second": "Who learns my lesson complete?",
+    "lines": [
+     3783,
+     3830
+    ]
+   },
+   {
+    "poem": "Poem 12",
+    "second": "Great are the myths",
+    "lines": [
+     3840,
+     3958
+    ]
+   }
+  ],
+  "disagreements": [
+   {
+    "lines": [
+     182,
+     184
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Leaves of Grass"
+   },
+   {
+    "lines": [
+     666,
+     687
+    ],
+    "kind": "word",
+    "ours": "northerner",
+    "second": "northener"
+   },
+   {
+    "lines": [
+     700,
+     704
+    ],
+    "kind": "word",
+    "ours": "are",
+    "second": "ate"
+   },
+   {
+    "lines": [
+     1006,
+     1021
+    ],
+    "kind": "word",
+    "ours": "it",
+    "second": "if"
+   },
+   {
+    "lines": [
+     1050,
+     1052
+    ],
+    "kind": "word",
+    "ours": "east",
+    "second": "cast"
+   },
+   {
+    "lines": [
+     1265,
+     1273
+    ],
+    "kind": "word",
+    "ours": "I",
+    "second": "It"
+   },
+   {
+    "lines": [
+     1299,
+     1383
+    ],
+    "kind": "word",
+    "ours": "over",
+    "second": "ever"
+   },
+   {
+    "lines": [
+     1499,
+     1500
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "the"
+   },
+   {
+    "lines": [
+     1578,
+     1580
+    ],
+    "kind": "word",
+    "ours": "it",
+    "second": ""
+   },
+   {
+    "lines": [
+     1591,
+     1605
+    ],
+    "kind": "word",
+    "ours": "breast",
+    "second": "ae"
+   },
+   {
+    "lines": [
+     1745,
+     1751
+    ],
+    "kind": "word",
+    "ours": "aman",
+    "second": "am"
+   },
+   {
+    "lines": [
+     1893,
+     1898
+    ],
+    "kind": "word",
+    "ours": "day and",
+    "second": ""
+   },
+   {
+    "lines": [
+     1893,
+     1898
+    ],
+    "kind": "word",
+    "ours": "are",
+    "second": "is"
+   },
+   {
+    "lines": [
+     1974,
+     1976
+    ],
+    "kind": "word",
+    "ours": "rowing",
+    "second": "sowing"
+   },
+   {
+    "lines": [
+     2044,
+     2052
+    ],
+    "kind": "word",
+    "ours": "ease",
+    "second": "case"
+   },
+   {
+    "lines": [
+     2292,
+     2294
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Leaves of Grass"
+   },
+   {
+    "lines": [
+     2338,
+     2338
+    ],
+    "kind": "word",
+    "ours": "or",
+    "second": "of"
+   },
+   {
+    "lines": [
+     2338,
+     2338
+    ],
+    "kind": "word",
+    "ours": "or",
+    "second": "of"
+   },
+   {
+    "lines": [
+     2341,
+     2344
+    ],
+    "kind": "word",
+    "ours": "audand",
+    "second": "and"
+   },
+   {
+    "lines": [
+     2452,
+     2515
+    ],
+    "kind": "form",
+    "ours": "ground-tackle",
+    "second": "groundtackle"
+   },
+   {
+    "lines": [
+     2452,
+     2515
+    ],
+    "kind": "form",
+    "ours": "sail-maker",
+    "second": "sailmaker"
+   },
+   {
+    "lines": [
+     2452,
+     2515
+    ],
+    "kind": "form",
+    "ours": "home-made",
+    "second": "homemade"
+   },
+   {
+    "lines": [
+     2551,
+     2552
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Leaves of Grass"
+   },
+   {
+    "lines": [
+     2563,
+     2565
+    ],
+    "kind": "word",
+    "ours": "east",
+    "second": "cast"
+   },
+   {
+    "lines": [
+     2572,
+     2581
+    ],
+    "kind": "word",
+    "ours": "dull",
+    "second": "duff"
+   },
+   {
+    "lines": [
+     2661,
+     2665
+    ],
+    "kind": "form",
+    "ours": "well-considered",
+    "second": "well considered"
+   },
+   {
+    "lines": [
+     2782,
+     2786
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Leaves of Grass"
+   },
+   {
+    "lines": [
+     2840,
+     2845
+    ],
+    "kind": "form",
+    "ours": "wild-flapping",
+    "second": "wildflapping"
+   },
+   {
+    "lines": [
+     2894,
+     2897
+    ],
+    "kind": "word",
+    "ours": "ear",
+    "second": "car"
+   },
+   {
+    "lines": [
+     2912,
+     2913
+    ],
+    "kind": "word",
+    "ours": "blank",
+    "second": "black"
+   },
+   {
+    "lines": [
+     2921,
+     2922
+    ],
+    "kind": "word",
+    "ours": "see",
+    "second": "sec"
+   },
+   {
+    "lines": [
+     2933,
+     2937
+    ],
+    "kind": "word",
+    "ours": "is",
+    "second": "1s"
+   },
+   {
+    "lines": [
+     3119,
+     3120
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Leaves of Grass"
+   },
+   {
+    "lines": [
+     3140,
+     3155
+    ],
+    "kind": "word",
+    "ours": "apprentice-boys",
+    "second": "apprenticesboys"
+   },
+   {
+    "lines": [
+     3184,
+     3195
+    ],
+    "kind": "form",
+    "ours": "white-blow",
+    "second": "whiteblow"
+   },
+   {
+    "lines": [
+     3225,
+     3226
+    ],
+    "kind": "word",
+    "ours": "it",
+    "second": "if"
+   },
+   {
+    "lines": [
+     3321,
+     3334
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Leaves of Grass"
+   },
+   {
+    "lines": [
+     3321,
+     3334
+    ],
+    "kind": "word",
+    "ours": "an",
+    "second": "am"
+   },
+   {
+    "lines": [
+     3357,
+     3358
+    ],
+    "kind": "word",
+    "ours": "caoutchouc",
+    "second": "caoutchoue"
+   },
+   {
+    "lines": [
+     3391,
+     3396
+    ],
+    "kind": "word",
+    "ours": "as",
+    "second": "ag"
+   },
+   {
+    "lines": [
+     3737,
+     3739
+    ],
+    "kind": "form",
+    "ours": "pond-side",
+    "second": "pondside"
+   },
+   {
+    "lines": [
+     3854,
+     3856
+    ],
+    "kind": "word",
+    "ours": "throes",
+    "second": "threes"
+   }
+  ]
+ },
+ "wa_lg1891": {
+  "second": "pg1322",
+  "paired_by": "title",
+  "poems_compared": [
+   {
+    "poem": "One's-self I Sing",
+    "second": "onesself i sing",
+    "lines": [
+     1686,
+     1697
+    ]
+   },
+   {
+    "poem": "As I Ponder'd in Silence",
+    "second": "as i ponderd in silence",
+    "lines": [
+     1707,
+     1750
+    ]
+   },
+   {
+    "poem": "In Cabin'd Ships at Sea",
+    "second": "in cabind ships at sea",
+    "lines": [
+     1762,
+     1799
+    ]
+   },
+   {
+    "poem": "To Foreign Lands",
+    "second": "to foreign lands",
+    "lines": [
+     1810,
+     1812
+    ]
+   },
+   {
+    "poem": "To a Historian",
+    "second": "to a historian",
+    "lines": [
+     1822,
+     1829
+    ]
+   },
+   {
+    "poem": "To Thee Old Cause",
+    "second": "to thee old cause",
+    "lines": [
+     1839,
+     1860
+    ]
+   },
+   {
+    "poem": "Eidólons",
+    "second": "eidolons",
+    "lines": [
+     1871,
+     1996
+    ]
+   },
+   {
+    "poem": "For Him I Sing",
+    "second": "for him i sing",
+    "lines": [
+     2006,
+     2010
+    ]
+   },
+   {
+    "poem": "When I Read the Book",
+    "second": "when i read the book",
+    "lines": [
+     2020,
+     2026
+    ]
+   },
+   {
+    "poem": "Beginning my Studies",
+    "second": "beginning my studies",
+    "lines": [
+     2036,
+     2041
+    ]
+   },
+   {
+    "poem": "Beginners",
+    "second": "beginners",
+    "lines": [
+     2052,
+     2058
+    ]
+   },
+   {
+    "poem": "On Journeys Through the States",
+    "second": "on journeys through the states",
+    "lines": [
+     2083,
+     2100
+    ]
+   },
+   {
+    "poem": "To a Certain Cantatrice",
+    "second": "to a certain cantatrice",
+    "lines": [
+     2111,
+     2115
+    ]
+   },
+   {
+    "poem": "Me Imperturbe",
+    "second": "me imperturbe",
+    "lines": [
+     2125,
+     2132
+    ]
+   },
+   {
+    "poem": "Savantism",
+    "second": "savantism",
+    "lines": [
+     2142,
+     2146
+    ]
+   },
+   {
+    "poem": "The Ship Starting",
+    "second": "the ship starting",
+    "lines": [
+     2156,
+     2159
+    ]
+   },
+   {
+    "poem": "I Hear America Singing",
+    "second": "i hear america singing",
+    "lines": [
+     2170,
+     2180
+    ]
+   },
+   {
+    "poem": "What Place Is Besieged?",
+    "second": "what place is besieged",
+    "lines": [
+     2190,
+     2193
+    ]
+   },
+   {
+    "poem": "Still Though the One I Sing",
+    "second": "still though the one i sing",
+    "lines": [
+     2203,
+     2205
+    ]
+   },
+   {
+    "poem": "Shut Not Your Doors",
+    "second": "shut not your doors",
+    "lines": [
+     2215,
+     2220
+    ]
+   },
+   {
+    "poem": "Poets to Come",
+    "second": "poets to come",
+    "lines": [
+     2231,
+     2243
+    ]
+   },
+   {
+    "poem": "Thou Reader",
+    "second": "thou reader",
+    "lines": [
+     2264,
+     2265
+    ]
+   },
+   {
+    "poem": "Starting from Paumanok",
+    "second": "starting from paumanok",
+    "lines": [
+     2279,
+     2738
+    ]
+   },
+   {
+    "poem": "Song of Myself",
+    "second": "song of myself",
+    "lines": [
+     2753,
+     5039
+    ]
+   },
+   {
+    "poem": "To the Garden the World",
+    "second": "to the garden the world",
+    "lines": [
+     5058,
+     5068
+    ]
+   },
+   {
+    "poem": "From Pent-up Aching Rivers",
+    "second": "from pentup aching rivers",
+    "lines": [
+     5078,
+     5137
+    ]
+   },
+   {
+    "poem": "I Sing the Body Electric",
+    "second": "i sing the body electric",
+    "lines": [
+     5149,
+     5403
+    ]
+   },
+   {
+    "poem": "A Woman Waits for Me",
+    "second": "a woman waits for me",
+    "lines": [
+     5414,
+     5467
+    ]
+   },
+   {
+    "poem": "Spontaneous Me",
+    "second": "spontaneous me",
+    "lines": [
+     5477,
+     5524
+    ]
+   },
+   {
+    "poem": "One Hour to Madness and Joy",
+    "second": "one hour to madness and joy",
+    "lines": [
+     5534,
+     5566
+    ]
+   },
+   {
+    "poem": "Out of the Rolling Ocean the Crowd",
+    "second": "out of the rolling ocean the crowd",
+    "lines": [
+     5576,
+     5597
+    ]
+   },
+   {
+    "poem": "Ages and Ages Returning at Intervals",
+    "second": "ages and ages returning at intervals",
+    "lines": [
+     5607,
+     5614
+    ]
+   },
+   {
+    "poem": "We Two, How Long We Were Fool'd",
+    "second": "we two how long we were foold",
+    "lines": [
+     5625,
+     5643
+    ]
+   },
+   {
+    "poem": "O Hymen! O Hymenee!",
+    "second": "o hymen o hymenee",
+    "lines": [
+     5653,
+     5656
+    ]
+   },
+   {
+    "poem": "I Am He That Aches with Love",
+    "second": "i am he that aches with love",
+    "lines": [
+     5666,
+     5668
+    ]
+   },
+   {
+    "poem": "Native Moments",
+    "second": "native moments",
+    "lines": [
+     5679,
+     5690
+    ]
+   },
+   {
+    "poem": "Once I Pass'd Through a Populous City",
+    "second": "once i passd through a populous city",
+    "lines": [
+     5700,
+     5706
+    ]
+   },
+   {
+    "poem": "I Heard You Solemn-sweet Pipes of the Organ",
+    "second": "i heard you solemnsweet pipes of the organ",
+    "lines": [
+     5716,
+     5720
+    ]
+   },
+   {
+    "poem": "Facing West from California's Shores",
+    "second": "facing west from californias shores",
+    "lines": [
+     5731,
+     5741
+    ]
+   },
+   {
+    "poem": "As Adam Early in the Morning",
+    "second": "as adam early in the morning",
+    "lines": [
+     5751,
+     5755
+    ]
+   },
+   {
+    "poem": "In Paths Untrodden",
+    "second": "in paths untrodden",
+    "lines": [
+     5774,
+     5792
+    ]
+   },
+   {
+    "poem": "Scented Herbage of my Breast",
+    "second": "scented herbage of my breast",
+    "lines": [
+     5802,
+     5840
+    ]
+   },
+   {
+    "poem": "Whoever You Are Holding Me Now in Hand",
+    "second": "whoever you are holding me now in hand",
+    "lines": [
+     5850,
+     5900
+    ]
+   },
+   {
+    "poem": "For You O Democracy",
+    "second": "for you o democracy",
+    "lines": [
+     5911,
+     5921
+    ]
+   },
+   {
+    "poem": "These I Singing in Spring",
+    "second": "these i singing in spring",
+    "lines": [
+     5931,
+     5959
+    ]
+   },
+   {
+    "poem": "Not Heaving from my Ribb'd Breast Only",
+    "second": "not heaving from my ribbd breast only",
+    "lines": [
+     5969,
+     5986
+    ]
+   },
+   {
+    "poem": "Of the Terrible Doubt of Appearances",
+    "second": "of the terrible doubt of appearances",
+    "lines": [
+     5997,
+     6012
+    ]
+   },
+   {
+    "poem": "The Base of All Metaphysics",
+    "second": "the base of all metaphysics",
+    "lines": [
+     6022,
+     6041
+    ]
+   },
+   {
+    "poem": "Recorders Ages Hence",
+    "second": "recorders ages hence",
+    "lines": [
+     6051,
+     6060
+    ]
+   },
+   {
+    "poem": "When I Heard at the Close of the Day",
+    "second": "when i heard at the close of the day",
+    "lines": [
+     6070,
+     6083
+    ]
+   },
+   {
+    "poem": "Are You the New Person Drawn Toward Me?",
+    "second": "are you the new person drawn toward me",
+    "lines": [
+     6093,
+     6101
+    ]
+   },
+   {
+    "poem": "Roots and Leaves Themselves Alone",
+    "second": "roots and leaves themselves alone",
+    "lines": [
+     6111,
+     6122
+    ]
+   },
+   {
+    "poem": "Not Heat Flames Up and Consumes",
+    "second": "not heat flames up and consumes",
+    "lines": [
+     6132,
+     6141
+    ]
+   },
+   {
+    "poem": "Trickle Drops",
+    "second": "trickle drops",
+    "lines": [
+     6151,
+     6162
+    ]
+   },
+   {
+    "poem": "City of Orgies",
+    "second": "city of orgies",
+    "lines": [
+     6172,
+     6180
+    ]
+   },
+   {
+    "poem": "Behold This Swarthy Face",
+    "second": "behold this swarthy face",
+    "lines": [
+     6190,
+     6196
+    ]
+   },
+   {
+    "poem": "I Saw in Louisiana a Live-oak Growing",
+    "second": "i saw in louisiana a liveoak growing",
+    "lines": [
+     6206,
+     6219
+    ]
+   },
+   {
+    "poem": "To a Stranger",
+    "second": "to a stranger",
+    "lines": [
+     6229,
+     6238
+    ]
+   },
+   {
+    "poem": "This Moment Yearning and Thoughtful",
+    "second": "this moment yearning and thoughtful",
+    "lines": [
+     6248,
+     6254
+    ]
+   },
+   {
+    "poem": "I Hear It Was Charged Against Me",
+    "second": "i hear it was charged against me",
+    "lines": [
+     6265,
+     6271
+    ]
+   },
+   {
+    "poem": "The Prairie-grass Dividing",
+    "second": "the prairiegrass dividing",
+    "lines": [
+     6281,
+     6291
+    ]
+   },
+   {
+    "poem": "When I Peruse the Conquer'd Fame",
+    "second": "when i peruse the conquerd fame",
+    "lines": [
+     6300,
+     6305
+    ]
+   },
+   {
+    "poem": "We Two Boys Together Clinging",
+    "second": "we two boys together clinging",
+    "lines": [
+     6315,
+     6323
+    ]
+   },
+   {
+    "poem": "A Promise to California",
+    "second": "a promise to california",
+    "lines": [
+     6333,
+     6337
+    ]
+   },
+   {
+    "poem": "Here the Frailest Leaves of Me",
+    "second": "here the frailest leaves of me",
+    "lines": [
+     6347,
+     6349
+    ]
+   },
+   {
+    "poem": "No Labor-saving Machine",
+    "second": "no laborsaving machine",
+    "lines": [
+     6359,
+     6365
+    ]
+   },
+   {
+    "poem": "A Glimpse",
+    "second": "a glimpse",
+    "lines": [
+     6376,
+     6380
+    ]
+   },
+   {
+    "poem": "A Leaf for Hand in Hand",
+    "second": "a leaf for hand in hand",
+    "lines": [
+     6390,
+     6395
+    ]
+   },
+   {
+    "poem": "Earth, my Likeness",
+    "second": "earth my likeness",
+    "lines": [
+     6405,
+     6411
+    ]
+   },
+   {
+    "poem": "I Dream'd in a Dream",
+    "second": "i dreamd in a dream",
+    "lines": [
+     6421,
+     6425
+    ]
+   },
+   {
+    "poem": "What Think You I Take my Pen in Hand?",
+    "second": "what think you i take my pen in hand",
+    "lines": [
+     6436,
+     6442
+    ]
+   },
+   {
+    "poem": "To the East and to the West",
+    "second": "to the east and to the west",
+    "lines": [
+     6452,
+     6457
+    ]
+   },
+   {
+    "poem": "Sometimes with One I Love",
+    "second": "sometimes with one i love",
+    "lines": [
+     6467,
+     6470
+    ]
+   },
+   {
+    "poem": "To a Western Boy",
+    "second": "to a western boy",
+    "lines": [
+     6480,
+     6483
+    ]
+   },
+   {
+    "poem": "Fast Anchor'd Eternal O Love!",
+    "second": "fast anchord eternal o love",
+    "lines": [
+     6494,
+     6499
+    ]
+   },
+   {
+    "poem": "Among the Multitude",
+    "second": "among the multitude",
+    "lines": [
+     6509,
+     6517
+    ]
+   },
+   {
+    "poem": "O You Whom I Often and Silently Come",
+    "second": "o you whom i often and silently come",
+    "lines": [
+     6527,
+     6529
+    ]
+   },
+   {
+    "poem": "That Shadow my Likeness",
+    "second": "that shadow my likeness",
+    "lines": [
+     6539,
+     6543
+    ]
+   },
+   {
+    "poem": "Full of Life Now",
+    "second": "full of life now",
+    "lines": [
+     6553,
+     6563
+    ]
+   },
+   {
+    "poem": "Salut Au Monde!",
+    "second": "salut au monde",
+    "lines": [
+     6577,
+     6924
+    ]
+   },
+   {
+    "poem": "Song of the Open Road",
+    "second": "song of the open road",
+    "lines": [
+     6938,
+     7317
+    ]
+   },
+   {
+    "poem": "Crossing Brooklyn Ferry",
+    "second": "crossing brooklyn ferry",
+    "lines": [
+     7331,
+     7521
+    ]
+   },
+   {
+    "poem": "Song of the Answerer",
+    "second": "song of the answerer",
+    "lines": [
+     7535,
+     7675
+    ]
+   },
+   {
+    "poem": "Our Old Feuillage",
+    "second": "our old feuillage",
+    "lines": [
+     7687,
+     7774
+    ]
+   },
+   {
+    "poem": "A Song of Joys",
+    "second": "a song of joys",
+    "lines": [
+     7785,
+     8025
+    ]
+   },
+   {
+    "poem": "Song of the Broad-axe",
+    "second": "song of the broadaxe",
+    "lines": [
+     8038,
+     8392
+    ]
+   },
+   {
+    "poem": "Song of the Exposition",
+    "second": "song of the exposition",
+    "lines": [
+     8406,
+     8757
+    ]
+   },
+   {
+    "poem": "Song of the Redwood-tree",
+    "second": "song of the redwoodtree",
+    "lines": [
+     8771,
+     9045
+    ]
+   },
+   {
+    "poem": "A Song for Occupations",
+    "second": "a song for occupations",
+    "lines": [
+     9060,
+     9289
+    ]
+   },
+   {
+    "poem": "A Song of the Rolling Earth",
+    "second": "a song of the rolling earth",
+    "lines": [
+     9303,
+     9510
+    ]
+   },
+   {
+    "poem": "Youth, Day, Old Age and Night",
+    "second": "youth day old age and night",
+    "lines": [
+     9522,
+     9527
+    ]
+   },
+   {
+    "poem": "Song of the Universal",
+    "second": "song of the universal",
+    "lines": [
+     9547,
+     9658
+    ]
+   },
+   {
+    "poem": "Pioneers! O Pioneers!",
+    "second": "pioneers o pioneers",
+    "lines": [
+     9669,
+     9824
+    ]
+   },
+   {
+    "poem": "Myself and Mine",
+    "second": "myself and mine",
+    "lines": [
+     9959,
+     10014
+    ]
+   },
+   {
+    "poem": "With Antecedents",
+    "second": "with antecedents",
+    "lines": [
+     10064,
+     10124
+    ]
+   },
+   {
+    "poem": "A Broadway Pageant",
+    "second": "a broadway pageant",
+    "lines": [
+     10139,
+     10257
+    ]
+   },
+   {
+    "poem": "Out of the Cradle Endlessly Rocking",
+    "second": "out of the cradle endlessly rocking",
+    "lines": [
+     10276,
+     10679
+    ]
+   },
+   {
+    "poem": "As I Ebb'd with the Ocean of Life",
+    "second": "as i ebbd with the ocean of life",
+    "lines": [
+     10692,
+     10799
+    ]
+   },
+   {
+    "poem": "Tears",
+    "second": "tears",
+    "lines": [
+     10810,
+     10822
+    ]
+   },
+   {
+    "poem": "To the Man-of-war-bird",
+    "second": "to the manofwarbird",
+    "lines": [
+     10832,
+     10857
+    ]
+   },
+   {
+    "poem": "Aboard at a Ship's Helm",
+    "second": "aboard at a ships helm",
+    "lines": [
+     10867,
+     10885
+    ]
+   },
+   {
+    "poem": "On the Beach at Night",
+    "second": "on the beach at night",
+    "lines": [
+     10895,
+     10937
+    ]
+   },
+   {
+    "poem": "The World Below the Brine",
+    "second": "the world below the brine",
+    "lines": [
+     10947,
+     10958
+    ]
+   },
+   {
+    "poem": "On the Beach at Night Alone",
+    "second": "on the beach at night alone",
+    "lines": [
+     10968,
+     10983
+    ]
+   },
+   {
+    "poem": "Song for All Seas, All Ships",
+    "second": "song for all seas all ships",
+    "lines": [
+     10995,
+     11027
+    ]
+   },
+   {
+    "poem": "Patroling Barnegat",
+    "second": "patroling barnegat",
+    "lines": [
+     11038,
+     11052
+    ]
+   },
+   {
+    "poem": "After the Sea-ship",
+    "second": "after the seaship",
+    "lines": [
+     11062,
+     11073
+    ]
+   },
+   {
+    "poem": "A Boston Ballad",
+    "second": "a boston ballad",
+    "lines": [
+     11093,
+     11169
+    ]
+   },
+   {
+    "poem": "Europe",
+    "second": "europe",
+    "lines": [
+     11180,
+     11242
+    ]
+   },
+   {
+    "poem": "A Hand-mirror",
+    "second": "a handmirror",
+    "lines": [
+     11253,
+     11264
+    ]
+   },
+   {
+    "poem": "Gods",
+    "second": "gods",
+    "lines": [
+     11274,
+     11304
+    ]
+   },
+   {
+    "poem": "Germs",
+    "second": "germs",
+    "lines": [
+     11315,
+     11321
+    ]
+   },
+   {
+    "poem": "When I Heard the Learn'd Astronomer",
+    "second": "when i heard the learnd astronomer",
+    "lines": [
+     11345,
+     11352
+    ]
+   },
+   {
+    "poem": "Perfections",
+    "second": "perfections",
+    "lines": [
+     11362,
+     11363
+    ]
+   },
+   {
+    "poem": "O Me! O Life!",
+    "second": "o me o life",
+    "lines": [
+     11374,
+     11385
+    ]
+   },
+   {
+    "poem": "To a President",
+    "second": "to a president",
+    "lines": [
+     11395,
+     11398
+    ]
+   },
+   {
+    "poem": "I Sit and Look Out",
+    "second": "i sit and look out",
+    "lines": [
+     11408,
+     11418
+    ]
+   },
+   {
+    "poem": "To Rich Givers",
+    "second": "to rich givers",
+    "lines": [
+     11428,
+     11432
+    ]
+   },
+   {
+    "poem": "The Dalliance of the Eagles",
+    "second": "the dalliance of the eagles",
+    "lines": [
+     11442,
+     11451
+    ]
+   },
+   {
+    "poem": "Roaming in Thought",
+    "second": "roaming in thought",
+    "lines": [
+     11462,
+     11463
+    ]
+   },
+   {
+    "poem": "A Farm Picture",
+    "second": "a farm picture",
+    "lines": [
+     11473,
+     11475
+    ]
+   },
+   {
+    "poem": "A Child's Amaze",
+    "second": "a childs amaze",
+    "lines": [
+     11486,
+     11488
+    ]
+   },
+   {
+    "poem": "The Runner",
+    "second": "the runner",
+    "lines": [
+     11498,
+     11501
+    ]
+   },
+   {
+    "poem": "Beautiful Women",
+    "second": "beautiful women",
+    "lines": [
+     11511,
+     11512
+    ]
+   },
+   {
+    "poem": "Mother and Babe",
+    "second": "mother and babe",
+    "lines": [
+     11522,
+     11523
+    ]
+   },
+   {
+    "poem": "Visor'd",
+    "second": "visord",
+    "lines": [
+     11544,
+     11547
+    ]
+   },
+   {
+    "poem": "Gliding O'er All",
+    "second": "gliding oer all",
+    "lines": [
+     11569,
+     11573
+    ]
+   },
+   {
+    "poem": "Hast Never Come to Thee an Hour",
+    "second": "hast never come to thee an hour",
+    "lines": [
+     11583,
+     11586
+    ]
+   },
+   {
+    "poem": "To Old Age",
+    "second": "to old age",
+    "lines": [
+     11606,
+     11606
+    ]
+   },
+   {
+    "poem": "Locations and Times",
+    "second": "locations and times",
+    "lines": [
+     11616,
+     11617
+    ]
+   },
+   {
+    "poem": "Offerings",
+    "second": "offerings",
+    "lines": [
+     11627,
+     11628
+    ]
+   },
+   {
+    "poem": "First O Songs for a Prelude",
+    "second": "first o songs for a prelude",
+    "lines": [
+     11666,
+     11738
+    ]
+   },
+   {
+    "poem": "Eighteen Sixty-one",
+    "second": "eighteen sixtyone",
+    "lines": [
+     11748,
+     11764
+    ]
+   },
+   {
+    "poem": "Beat! Beat! Drums!",
+    "second": "beat beat drums",
+    "lines": [
+     11774,
+     11798
+    ]
+   },
+   {
+    "poem": "From Paumanok Starting I Fly Like a Bird",
+    "second": "from paumanok starting i fly like a bird",
+    "lines": [
+     11808,
+     11819
+    ]
+   },
+   {
+    "poem": "Song of the Banner at Daybreak",
+    "second": "song of the banner at daybreak",
+    "lines": [
+     11831,
+     12052
+    ]
+   },
+   {
+    "poem": "Rise O Days from Your Fathomless Deeps",
+    "second": "rise o days from your fathomless deeps",
+    "lines": [
+     12065,
+     12124
+    ]
+   },
+   {
+    "poem": "Virginia—the West",
+    "second": "virginiathe west",
+    "lines": [
+     12135,
+     12150
+    ]
+   },
+   {
+    "poem": "City of Ships",
+    "second": "city of ships",
+    "lines": [
+     12160,
+     12177
+    ]
+   },
+   {
+    "poem": "The Centenarian's Story",
+    "second": "the centenarians story",
+    "lines": [
+     12189,
+     12369
+    ]
+   },
+   {
+    "poem": "Cavalry Crossing a Ford",
+    "second": "cavalry crossing a ford",
+    "lines": [
+     12380,
+     12386
+    ]
+   },
+   {
+    "poem": "Bivouac on a Mountain Side",
+    "second": "bivouac on a mountain side",
+    "lines": [
+     12396,
+     12402
+    ]
+   },
+   {
+    "poem": "An Army Corps on the March",
+    "second": "an army corps on the march",
+    "lines": [
+     12413,
+     12419
+    ]
+   },
+   {
+    "poem": "By the Bivouac's Fitful Flame",
+    "second": "by the bivouacs fitful flame",
+    "lines": [
+     12429,
+     12438
+    ]
+   },
+   {
+    "poem": "Come Up from the Fields Father",
+    "second": "come up from the fields father",
+    "lines": [
+     12448,
+     12511
+    ]
+   },
+   {
+    "poem": "Vigil Strange I Kept on the Field One Night",
+    "second": "vigil strange i kept on the field one night",
+    "lines": [
+     12522,
+     12547
+    ]
+   },
+   {
+    "poem": "A March in the Ranks Hard-prest, and the Road Unknown",
+    "second": "a march in the ranks hardprest and the road unknown",
+    "lines": [
+     12559,
+     12584
+    ]
+   },
+   {
+    "poem": "A Sight in Camp in the Daybreak Gray and Dim",
+    "second": "a sight in camp in the daybreak gray and dim",
+    "lines": [
+     12595,
+     12615
+    ]
+   },
+   {
+    "poem": "As Toilsome I Wander'd Virginia's Woods",
+    "second": "as toilsome i wanderd virginias woods",
+    "lines": [
+     12625,
+     12641
+    ]
+   },
+   {
+    "poem": "Not the Pilot",
+    "second": "not the pilot",
+    "lines": [
+     12653,
+     12657
+    ]
+   },
+   {
+    "poem": "Year That Trembled and Reel'd Beneath Me",
+    "second": "year that trembled and reeld beneath me",
+    "lines": [
+     12667,
+     12672
+    ]
+   },
+   {
+    "poem": "The Wound-dresser",
+    "second": "the wounddresser",
+    "lines": [
+     12684,
+     12780
+    ]
+   },
+   {
+    "poem": "Long, Too Long America",
+    "second": "long too long america",
+    "lines": [
+     12791,
+     12795
+    ]
+   },
+   {
+    "poem": "Give Me the Splendid Silent Sun",
+    "second": "give me the splendid silent sun",
+    "lines": [
+     12807,
+     12854
+    ]
+   },
+   {
+    "poem": "Dirge for Two Veterans",
+    "second": "dirge for two veterans",
+    "lines": [
+     12866,
+     12917
+    ]
+   },
+   {
+    "poem": "Over the Carnage Rose Prophetic a Voice",
+    "second": "over the carnage rose prophetic a voice",
+    "lines": [
+     12928,
+     12964
+    ]
+   },
+   {
+    "poem": "I Saw Old General at Bay",
+    "second": "i saw old general at bay",
+    "lines": [
+     12974,
+     12981
+    ]
+   },
+   {
+    "poem": "The Artilleryman's Vision",
+    "second": "the artillerymans vision",
+    "lines": [
+     12991,
+     13017
+    ]
+   },
+   {
+    "poem": "Ethiopia Saluting the Colors",
+    "second": "ethiopia saluting the colors",
+    "lines": [
+     13027,
+     13055
+    ]
+   },
+   {
+    "poem": "Not Youth Pertains to Me",
+    "second": "not youth pertains to me",
+    "lines": [
+     13065,
+     13072
+    ]
+   },
+   {
+    "poem": "Race of Veterans",
+    "second": "race of veterans",
+    "lines": [
+     13083,
+     13087
+    ]
+   },
+   {
+    "poem": "World Take Good Notice",
+    "second": "world take good notice",
+    "lines": [
+     13097,
+     13101
+    ]
+   },
+   {
+    "poem": "O Tan-faced Prairie-boy",
+    "second": "o tanfaced prairieboy",
+    "lines": [
+     13111,
+     13115
+    ]
+   },
+   {
+    "poem": "Look Down Fair Moon",
+    "second": "look down fair moon",
+    "lines": [
+     13125,
+     13128
+    ]
+   },
+   {
+    "poem": "Reconciliation",
+    "second": "reconciliation",
+    "lines": [
+     13138,
+     13144
+    ]
+   },
+   {
+    "poem": "How Solemn as One by One",
+    "second": "how solemn as one by one",
+    "lines": [
+     13155,
+     13165
+    ]
+   },
+   {
+    "poem": "As I Lay with my Head in Your Lap Camerado",
+    "second": "as i lay with my head in your lap camerado",
+    "lines": [
+     13175,
+     13185
+    ]
+   },
+   {
+    "poem": "Delicate Cluster",
+    "second": "delicate cluster",
+    "lines": [
+     13196,
+     13203
+    ]
+   },
+   {
+    "poem": "To a Certain Civilian",
+    "second": "to a certain civilian",
+    "lines": [
+     13213,
+     13222
+    ]
+   },
+   {
+    "poem": "Lo, Victress on the Peaks",
+    "second": "lo victress on the peaks",
+    "lines": [
+     13232,
+     13240
+    ]
+   },
+   {
+    "poem": "Spirit Whose Work Is Done",
+    "second": "spirit whose work is done",
+    "lines": [
+     13252,
+     13269
+    ]
+   },
+   {
+    "poem": "Adieu to a Soldier",
+    "second": "adieu to a soldier",
+    "lines": [
+     13279,
+     13296
+    ]
+   },
+   {
+    "poem": "Turn O Libertad",
+    "second": "turn o libertad",
+    "lines": [
+     13306,
+     13317
+    ]
+   },
+   {
+    "poem": "To the Leaven'd Soil They Trod",
+    "second": "to the leavend soil they trod",
+    "lines": [
+     13327,
+     13341
+    ]
+   },
+   {
+    "poem": "When Lilacs Last in the Dooryard Bloom'd",
+    "second": "when lilacs last in the dooryard bloomd",
+    "lines": [
+     13362,
+     13701
+    ]
+   },
+   {
+    "poem": "O Captain! my Captain!",
+    "second": "o captain my captain",
+    "lines": [
+     13712,
+     13740
+    ]
+   },
+   {
+    "poem": "This Dust Was Once the Man",
+    "second": "this dust was once the man",
+    "lines": [
+     13778,
+     13781
+    ]
+   },
+   {
+    "poem": "By Blue Ontario's Shore",
+    "second": "by blue ontarios shore",
+    "lines": [
+     13795,
+     14335
+    ]
+   },
+   {
+    "poem": "Reversals",
+    "second": "reversals",
+    "lines": [
+     14347,
+     14352
+    ]
+   },
+   {
+    "poem": "AS CONSEQUENT, Etc",
+    "second": "as consequent etc",
+    "lines": [
+     14371,
+     14416
+    ]
+   },
+   {
+    "poem": "The Return of the Heroes",
+    "second": "the return of the heroes",
+    "lines": [
+     14428,
+     14640
+    ]
+   },
+   {
+    "poem": "There Was a Child Went Forth",
+    "second": "there was a child went forth",
+    "lines": [
+     14651,
+     14699
+    ]
+   },
+   {
+    "poem": "Old Ireland",
+    "second": "old ireland",
+    "lines": [
+     14709,
+     14728
+    ]
+   },
+   {
+    "poem": "The City Dead-house",
+    "second": "the city deadhouse",
+    "lines": [
+     14738,
+     14755
+    ]
+   },
+   {
+    "poem": "This Compost",
+    "second": "this compost",
+    "lines": [
+     14767,
+     14828
+    ]
+   },
+   {
+    "poem": "To a Foil'd European Revolutionaire",
+    "second": "to a foild european revolutionaire",
+    "lines": [
+     14839,
+     14888
+    ]
+   },
+   {
+    "poem": "Song of Prudence",
+    "second": "song of prudence",
+    "lines": [
+     14946,
+     15027
+    ]
+   },
+   {
+    "poem": "The Singer in the Prison",
+    "second": "the singer in the prison",
+    "lines": [
+     15040,
+     15119
+    ]
+   },
+   {
+    "poem": "Warble for Lilac-time",
+    "second": "warble for lilactime",
+    "lines": [
+     15130,
+     15156
+    ]
+   },
+   {
+    "poem": "Outlines for a Tomb",
+    "second": "outlines for a tomb",
+    "lines": [
+     15169,
+     15247
+    ]
+   },
+   {
+    "poem": "Out from Behind This Mask",
+    "second": "out from behind this mask",
+    "lines": [
+     15263,
+     15292
+    ]
+   },
+   {
+    "poem": "Vocalism",
+    "second": "vocalism",
+    "lines": [
+     15305,
+     15335
+    ]
+   },
+   {
+    "poem": "To Him That Was Crucified",
+    "second": "to him that was crucified",
+    "lines": [
+     15346,
+     15358
+    ]
+   },
+   {
+    "poem": "You Felons on Trial in Courts",
+    "second": "you felons on trial in courts",
+    "lines": [
+     15368,
+     15389
+    ]
+   },
+   {
+    "poem": "Laws for Creations",
+    "second": "laws for creations",
+    "lines": [
+     15399,
+     15413
+    ]
+   },
+   {
+    "poem": "To a Common Prostitute",
+    "second": "to a common prostitute",
+    "lines": [
+     15423,
+     15433
+    ]
+   },
+   {
+    "poem": "I Was Looking a Long While",
+    "second": "i was looking a long while",
+    "lines": [
+     15443,
+     15452
+    ]
+   },
+   {
+    "poem": "Miracles",
+    "second": "miracles",
+    "lines": [
+     15481,
+     15507
+    ]
+   },
+   {
+    "poem": "Sparkles from the Wheel",
+    "second": "sparkles from the wheel",
+    "lines": [
+     15517,
+     15537
+    ]
+   },
+   {
+    "poem": "To a Pupil",
+    "second": "to a pupil",
+    "lines": [
+     15547,
+     15557
+    ]
+   },
+   {
+    "poem": "Unfolded Out of the Folds",
+    "second": "unfolded out of the folds",
+    "lines": [
+     15567,
+     15579
+    ]
+   },
+   {
+    "poem": "What Am I After All",
+    "second": "what am i after all",
+    "lines": [
+     15589,
+     15594
+    ]
+   },
+   {
+    "poem": "Kosmos",
+    "second": "kosmos",
+    "lines": [
+     15604,
+     15615
+    ]
+   },
+   {
+    "poem": "Others May Praise What They Like",
+    "second": "others may praise what they like",
+    "lines": [
+     15625,
+     15628
+    ]
+   },
+   {
+    "poem": "Who Learns my Lesson Complete?",
+    "second": "who learns my lesson complete",
+    "lines": [
+     15638,
+     15682
+    ]
+   },
+   {
+    "poem": "Tests",
+    "second": "tests",
+    "lines": [
+     15692,
+     15696
+    ]
+   },
+   {
+    "poem": "The Torch",
+    "second": "the torch",
+    "lines": [
+     15706,
+     15709
+    ]
+   },
+   {
+    "poem": "O Star of France",
+    "second": "o star of france",
+    "lines": [
+     15721,
+     15774
+    ]
+   },
+   {
+    "poem": "The Ox-tamer",
+    "second": "the oxtamer",
+    "lines": [
+     15784,
+     15803
+    ]
+   },
+   {
+    "poem": "An Old Man's Thought of School",
+    "second": "an old mans thought of school",
+    "lines": [
+     15815,
+     15843
+    ]
+   },
+   {
+    "poem": "Wandering at Morn",
+    "second": "wandering at morn",
+    "lines": [
+     15853,
+     15869
+    ]
+   },
+   {
+    "poem": "Italian Music in Dakota",
+    "second": "italian music in dakota",
+    "lines": [
+     15880,
+     15899
+    ]
+   },
+   {
+    "poem": "With All Thy Gifts",
+    "second": "with all thy gifts",
+    "lines": [
+     15909,
+     15915
+    ]
+   },
+   {
+    "poem": "My Picture-gallery",
+    "second": "my picturegallery",
+    "lines": [
+     15926,
+     15931
+    ]
+   },
+   {
+    "poem": "The Prairie States",
+    "second": "the prairie states",
+    "lines": [
+     15941,
+     15946
+    ]
+   },
+   {
+    "poem": "Proud Music of the Storm",
+    "second": "proud music of the storm",
+    "lines": [
+     15960,
+     16211
+    ]
+   },
+   {
+    "poem": "Passage to India",
+    "second": "passage to india",
+    "lines": [
+     16225,
+     16593
+    ]
+   },
+   {
+    "poem": "Prayer of Columbus",
+    "second": "prayer of columbus",
+    "lines": [
+     16605,
+     16694
+    ]
+   },
+   {
+    "poem": "The Sleepers",
+    "second": "the sleepers",
+    "lines": [
+     16707,
+     17018
+    ]
+   },
+   {
+    "poem": "Transpositions",
+    "second": "transpositions",
+    "lines": [
+     17030,
+     17032
+    ]
+   },
+   {
+    "poem": "To Think of Time",
+    "second": "to think of time",
+    "lines": [
+     17045,
+     17269
+    ]
+   },
+   {
+    "poem": "Darest Thou Now O Soul",
+    "second": "darest thou now o soul",
+    "lines": [
+     17288,
+     17310
+    ]
+   },
+   {
+    "poem": "Whispers of Heavenly Death",
+    "second": "whispers of heavenly death",
+    "lines": [
+     17320,
+     17335
+    ]
+   },
+   {
+    "poem": "Chanting the Square Deific",
+    "second": "chanting the square deific",
+    "lines": [
+     17348,
+     17408
+    ]
+   },
+   {
+    "poem": "Of Him I Love Day and Night",
+    "second": "of him i love day and night",
+    "lines": [
+     17419,
+     17433
+    ]
+   },
+   {
+    "poem": "Yet, Yet, Ye Downcast Hours",
+    "second": "yet yet ye downcast hours",
+    "lines": [
+     17443,
+     17467
+    ]
+   },
+   {
+    "poem": "As If a Phantom Caress'd Me",
+    "second": "as if a phantom caressd me",
+    "lines": [
+     17478,
+     17482
+    ]
+   },
+   {
+    "poem": "Assurances",
+    "second": "assurances",
+    "lines": [
+     17493,
+     17504
+    ]
+   },
+   {
+    "poem": "Quicksand Years",
+    "second": "quicksand years",
+    "lines": [
+     17514,
+     17519
+    ]
+   },
+   {
+    "poem": "That Music Always Round Me",
+    "second": "that music always round me",
+    "lines": [
+     17530,
+     17538
+    ]
+   },
+   {
+    "poem": "What Ship Puzzled at Sea",
+    "second": "what ship puzzled at sea",
+    "lines": [
+     17548,
+     17551
+    ]
+   },
+   {
+    "poem": "A Noiseless Patient Spider",
+    "second": "a noiseless patient spider",
+    "lines": [
+     17561,
+     17572
+    ]
+   },
+   {
+    "poem": "O Living Always, Always Dying",
+    "second": "o living always always dying",
+    "lines": [
+     17583,
+     17588
+    ]
+   },
+   {
+    "poem": "To One Shortly to Die",
+    "second": "to one shortly to die",
+    "lines": [
+     17598,
+     17616
+    ]
+   },
+   {
+    "poem": "Night on the Prairies",
+    "second": "night on the prairies",
+    "lines": [
+     17626,
+     17653
+    ]
+   },
+   {
+    "poem": "The Last Invocation",
+    "second": "the last invocation",
+    "lines": [
+     17683,
+     17696
+    ]
+   },
+   {
+    "poem": "Pensive and Faltering",
+    "second": "pensive and faltering",
+    "lines": [
+     17719,
+     17723
+    ]
+   },
+   {
+    "poem": "Thou Mother with Thy Equal Brood",
+    "second": "thou mother with thy equal brood",
+    "lines": [
+     17737,
+     17919
+    ]
+   },
+   {
+    "poem": "A Paumanok Picture",
+    "second": "a paumanok picture",
+    "lines": [
+     17931,
+     17937
+    ]
+   },
+   {
+    "poem": "Thou Orb Aloft Full-dazzling",
+    "second": "thou orb aloft fulldazzling",
+    "lines": [
+     17955,
+     17987
+    ]
+   },
+   {
+    "poem": "Faces",
+    "second": "faces",
+    "lines": [
+     18000,
+     18157
+    ]
+   },
+   {
+    "poem": "The Mystic Trumpeter",
+    "second": "the mystic trumpeter",
+    "lines": [
+     18170,
+     18292
+    ]
+   },
+   {
+    "poem": "To a Locomotive in Winter",
+    "second": "to a locomotive in winter",
+    "lines": [
+     18303,
+     18330
+    ]
+   },
+   {
+    "poem": "O Magnet-south",
+    "second": "o magnetsouth",
+    "lines": [
+     18340,
+     18362
+    ]
+   },
+   {
+    "poem": "All Is Truth",
+    "second": "all is truth",
+    "lines": [
+     18404,
+     18427
+    ]
+   },
+   {
+    "poem": "A Riddle Song",
+    "second": "a riddle song",
+    "lines": [
+     18437,
+     18483
+    ]
+   },
+   {
+    "poem": "Excelsior",
+    "second": "excelsior",
+    "lines": [
+     18493,
+     18504
+    ]
+   },
+   {
+    "poem": "Ah Poverties, Wincings, and Sulky Retreats",
+    "second": "ah poverties wincings and sulky retreats",
+    "lines": [
+     18515,
+     18525
+    ]
+   },
+   {
+    "poem": "Mediums",
+    "second": "mediums",
+    "lines": [
+     18558,
+     18569
+    ]
+   },
+   {
+    "poem": "Weave In, my Hardy Life",
+    "second": "weave in my hardy life",
+    "lines": [
+     18579,
+     18586
+    ]
+   },
+   {
+    "poem": "Spain, 1873-74",
+    "second": "spain 187374",
+    "lines": [
+     18596,
+     18611
+    ]
+   },
+   {
+    "poem": "By Broad Potomac's Shore",
+    "second": "by broad potomacs shore",
+    "lines": [
+     18621,
+     18634
+    ]
+   },
+   {
+    "poem": "Old War-dreams",
+    "second": "old wardreams",
+    "lines": [
+     18690,
+     18705
+    ]
+   },
+   {
+    "poem": "Thick-sprinkled Bunting",
+    "second": "thicksprinkled bunting",
+    "lines": [
+     18715,
+     18725
+    ]
+   },
+   {
+    "poem": "What Best I See in Thee",
+    "second": "what best i see in thee",
+    "lines": [
+     18736,
+     18746
+    ]
+   },
+   {
+    "poem": "Spirit That Form'd This Scene",
+    "second": "spirit that formd this scene",
+    "lines": [
+     18757,
+     18768
+    ]
+   },
+   {
+    "poem": "As I Walk These Broad Majestic Days",
+    "second": "as i walk these broad majestic days",
+    "lines": [
+     18779,
+     18805
+    ]
+   },
+   {
+    "poem": "A Clear Midnight",
+    "second": "a clear midnight",
+    "lines": [
+     18815,
+     18818
+    ]
+   },
+   {
+    "poem": "As the Time Draws Nigh",
+    "second": "as the time draws nigh",
+    "lines": [
+     18841,
+     18852
+    ]
+   },
+   {
+    "poem": "Years of the Modern",
+    "second": "years of the modern",
+    "lines": [
+     18862,
+     18892
+    ]
+   },
+   {
+    "poem": "Ashes of Soldiers",
+    "second": "ashes of soldiers",
+    "lines": [
+     18902,
+     18965
+    ]
+   },
+   {
+    "poem": "Song at Sunset",
+    "second": "song at sunset",
+    "lines": [
+     19029,
+     19111
+    ]
+   },
+   {
+    "poem": "As at Thy Portals Also Death",
+    "second": "as at thy portals also death",
+    "lines": [
+     19121,
+     19130
+    ]
+   },
+   {
+    "poem": "My Legacy",
+    "second": "my legacy",
+    "lines": [
+     19140,
+     19152
+    ]
+   },
+   {
+    "poem": "Pensive on Her Dead Gazing",
+    "second": "pensive on her dead gazing",
+    "lines": [
+     19162,
+     19178
+    ]
+   },
+   {
+    "poem": "Camps of Green",
+    "second": "camps of green",
+    "lines": [
+     19188,
+     19218
+    ]
+   },
+   {
+    "poem": "The Sobbing of the Bells",
+    "second": "the sobbing of the bells",
+    "lines": [
+     19229,
+     19234
+    ]
+   },
+   {
+    "poem": "As They Draw to a Close",
+    "second": "as they draw to a close",
+    "lines": [
+     19245,
+     19258
+    ]
+   },
+   {
+    "poem": "Joy, Shipmate, Joy!",
+    "second": "joy shipmate joy",
+    "lines": [
+     19268,
+     19274
+    ]
+   },
+   {
+    "poem": "The Untold Want",
+    "second": "the untold want",
+    "lines": [
+     19284,
+     19285
+    ]
+   },
+   {
+    "poem": "Portals",
+    "second": "portals",
+    "lines": [
+     19295,
+     19296
+    ]
+   },
+   {
+    "poem": "These Carols",
+    "second": "these carols",
+    "lines": [
+     19306,
+     19307
+    ]
+   },
+   {
+    "poem": "Now Finalè to the Shore",
+    "second": "now finale to the shore",
+    "lines": [
+     19318,
+     19327
+    ]
+   },
+   {
+    "poem": "So Long!",
+    "second": "so long",
+    "lines": [
+     19337,
+     19453
+    ]
+   },
+   {
+    "poem": "Paumanok",
+    "second": "paumanok",
+    "lines": [
+     19687,
+     19691
+    ]
+   },
+   {
+    "poem": "From Montauk Point",
+    "second": "from montauk point",
+    "lines": [
+     19701,
+     19705
+    ]
+   },
+   {
+    "poem": "To Those Who've Fail'd",
+    "second": "to those whove faild",
+    "lines": [
+     19715,
+     19721
+    ]
+   },
+   {
+    "poem": "A Carol Closing Sixty-nine",
+    "second": "a carol closing sixtynine",
+    "lines": [
+     19732,
+     19740
+    ]
+   },
+   {
+    "poem": "The Bravest Soldiers",
+    "second": "the bravest soldiers",
+    "lines": [
+     19750,
+     19751
+    ]
+   },
+   {
+    "poem": "A Font of Type",
+    "second": "a font of type",
+    "lines": [
+     19761,
+     19766
+    ]
+   },
+   {
+    "poem": "As I Sit Writing Here",
+    "second": "as i sit writing here",
+    "lines": [
+     19776,
+     19781
+    ]
+   },
+   {
+    "poem": "My Canary Bird",
+    "second": "my canary bird",
+    "lines": [
+     19791,
+     19795
+    ]
+   },
+   {
+    "poem": "Queries to my Seventieth Year",
+    "second": "queries to my seventieth year",
+    "lines": [
+     19806,
+     19811
+    ]
+   },
+   {
+    "poem": "The Wallabout Martyrs",
+    "second": "the wallabout martyrs",
+    "lines": [
+     19822,
+     19826
+    ]
+   },
+   {
+    "poem": "The First Dandelion",
+    "second": "the first dandelion",
+    "lines": [
+     19836,
+     19839
+    ]
+   },
+   {
+    "poem": "America",
+    "second": "america",
+    "lines": [
+     19849,
+     19854
+    ]
+   },
+   {
+    "poem": "Memories",
+    "second": "memories",
+    "lines": [
+     19864,
+     19865
+    ]
+   },
+   {
+    "poem": "To-day and Thee",
+    "second": "today and thee",
+    "lines": [
+     19876,
+     19881
+    ]
+   },
+   {
+    "poem": "After the Dazzle of Day",
+    "second": "after the dazzle of day",
+    "lines": [
+     19891,
+     19894
+    ]
+   },
+   {
+    "poem": "Abraham Lincoln, Born Feb. 12, 1809",
+    "second": "abraham lincoln born feb 12 1809",
+    "lines": [
+     19904,
+     19905
+    ]
+   },
+   {
+    "poem": "Out of May's Shows Selected",
+    "second": "out of mays shows selected",
+    "lines": [
+     19916,
+     19920
+    ]
+   },
+   {
+    "poem": "Halcyon Days",
+    "second": "halcyon days",
+    "lines": [
+     19930,
+     19937
+    ]
+   },
+   {
+    "poem": "Election Day, November, 1884",
+    "second": "election day november 1884",
+    "lines": [
+     20081,
+     20096
+    ]
+   },
+   {
+    "poem": "With Husky-haughty Lips, O Sea!",
+    "second": "with huskyhaughty lips o sea",
+    "lines": [
+     20107,
+     20129
+    ]
+   },
+   {
+    "poem": "Death of General Grant",
+    "second": "death of general grant",
+    "lines": [
+     20139,
+     20148
+    ]
+   },
+   {
+    "poem": "Red Jacket (from Aloft.)",
+    "second": "red jacket from aloft",
+    "lines": [
+     20159,
+     20166
+    ]
+   },
+   {
+    "poem": "Washington's Monument, February, 1885",
+    "second": "washingtons monument february 1885",
+    "lines": [
+     20176,
+     20189
+    ]
+   },
+   {
+    "poem": "Of That Blithe Throat of Thine",
+    "second": "of that blithe throat of thine",
+    "lines": [
+     20201,
+     20209
+    ]
+   },
+   {
+    "poem": "Broadway",
+    "second": "broadway",
+    "lines": [
+     20219,
+     20230
+    ]
+   },
+   {
+    "poem": "To Get the Final Lilt of Songs",
+    "second": "to get the final lilt of songs",
+    "lines": [
+     20240,
+     20245
+    ]
+   },
+   {
+    "poem": "Old Salt Kossabone",
+    "second": "old salt kossabone",
+    "lines": [
+     20256,
+     20268
+    ]
+   },
+   {
+    "poem": "The Dead Tenor",
+    "second": "the dead tenor",
+    "lines": [
+     20278,
+     20294
+    ]
+   },
+   {
+    "poem": "Continuities",
+    "second": "continuities",
+    "lines": [
+     20306,
+     20315
+    ]
+   },
+   {
+    "poem": "Yonnondio",
+    "second": "yonnondio",
+    "lines": [
+     20326,
+     20337
+    ]
+   },
+   {
+    "poem": "Life",
+    "second": "life",
+    "lines": [
+     20347,
+     20352
+    ]
+   },
+   {
+    "poem": "\"going Somewhere.\"",
+    "second": "going somewhere",
+    "lines": [
+     20363,
+     20370
+    ]
+   },
+   {
+    "poem": "Small the Theme of my Chant",
+    "second": "small the theme of my chant",
+    "lines": [
+     20381,
+     20386
+    ]
+   },
+   {
+    "poem": "True Conquerors",
+    "second": "true conquerors",
+    "lines": [
+     20395,
+     20400
+    ]
+   },
+   {
+    "poem": "The United States to Old World Critics",
+    "second": "the united states to old world critics",
+    "lines": [
+     20409,
+     20413
+    ]
+   },
+   {
+    "poem": "The Calming Thought of All",
+    "second": "the calming thought of all",
+    "lines": [
+     20421,
+     20424
+    ]
+   },
+   {
+    "poem": "Thanks in Old Age",
+    "second": "thanks in old age",
+    "lines": [
+     20432,
+     20445
+    ]
+   },
+   {
+    "poem": "Life and Death",
+    "second": "life and death",
+    "lines": [
+     20453,
+     20456
+    ]
+   },
+   {
+    "poem": "The Voice of the Rain",
+    "second": "the voice of the rain",
+    "lines": [
+     20465,
+     20474
+    ]
+   },
+   {
+    "poem": "Soon Shall the Winter's Foil Be Here",
+    "second": "soon shall the winters foil be here",
+    "lines": [
+     20482,
+     20491
+    ]
+   },
+   {
+    "poem": "While Not the Past Forgetting",
+    "second": "while not the past forgetting",
+    "lines": [
+     20499,
+     20504
+    ]
+   },
+   {
+    "poem": "The Dying Veteran",
+    "second": "the dying veteran",
+    "lines": [
+     20515,
+     20532
+    ]
+   },
+   {
+    "poem": "Stronger Lessons",
+    "second": "stronger lessons",
+    "lines": [
+     20540,
+     20541
+    ]
+   },
+   {
+    "poem": "A Prairie Sunset",
+    "second": "a prairie sunset",
+    "lines": [
+     20549,
+     20553
+    ]
+   },
+   {
+    "poem": "Twenty Years",
+    "second": "twenty years",
+    "lines": [
+     20562,
+     20573
+    ]
+   },
+   {
+    "poem": "Orange Buds by Mail from Florida",
+    "second": "orange buds by mail from florida",
+    "lines": [
+     20582,
+     20588
+    ]
+   },
+   {
+    "poem": "Twilight",
+    "second": "twilight",
+    "lines": [
+     20596,
+     20598
+    ]
+   },
+   {
+    "poem": "You Lingering Sparse Leaves of Me",
+    "second": "you lingering sparse leaves of me",
+    "lines": [
+     20607,
+     20612
+    ]
+   },
+   {
+    "poem": "Not Meagre, Latent Boughs Alone",
+    "second": "not meagre latent boughs alone",
+    "lines": [
+     20620,
+     20624
+    ]
+   },
+   {
+    "poem": "The Dead Emperor",
+    "second": "the dead emperor",
+    "lines": [
+     20632,
+     20635
+    ]
+   },
+   {
+    "poem": "As the Greek's Signal Flame",
+    "second": "as the greeks signal flame",
+    "lines": [
+     20645,
+     20650
+    ]
+   },
+   {
+    "poem": "The Dismantled Ship",
+    "second": "the dismantled ship",
+    "lines": [
+     20659,
+     20663
+    ]
+   },
+   {
+    "poem": "Now Precedent Songs, Farewell",
+    "second": "now precedent songs farewell",
+    "lines": [
+     20671,
+     20684
+    ]
+   },
+   {
+    "poem": "An Evening Lull",
+    "second": "an evening lull",
+    "lines": [
+     20692,
+     20695
+    ]
+   },
+   {
+    "poem": "Old Age's Lambent Peaks",
+    "second": "old ages lambent peaks",
+    "lines": [
+     20709,
+     20716
+    ]
+   },
+   {
+    "poem": "After the Supper and Talk",
+    "second": "after the supper and talk",
+    "lines": [
+     20724,
+     20735
+    ]
+   },
+   {
+    "poem": "Sail Out for Good, Eidólon Yacht!",
+    "second": "sail out for good eidolon yacht",
+    "lines": [
+     20885,
+     20893
+    ]
+   },
+   {
+    "poem": "Lingering Last Drops",
+    "second": "lingering last drops",
+    "lines": [
+     20902,
+     20908
+    ]
+   },
+   {
+    "poem": "Good-bye my Fancy",
+    "second": "goodbye my fancy",
+    "lines": [
+     20917,
+     21525
+    ]
+   },
+   {
+    "poem": "On, on the Same, Ye Jocund Twain!",
+    "second": "on on the same ye jocund twain",
+    "lines": [
+     20934,
+     20947
+    ]
+   },
+   {
+    "poem": "My 71st Year",
+    "second": "my 71st year",
+    "lines": [
+     20955,
+     20961
+    ]
+   },
+   {
+    "poem": "Apparitions",
+    "second": "apparitions",
+    "lines": [
+     20969,
+     20971
+    ]
+   },
+   {
+    "poem": "The Pallid Wreath",
+    "second": "the pallid wreath",
+    "lines": [
+     20980,
+     20990
+    ]
+   },
+   {
+    "poem": "An Ended Day",
+    "second": "an ended day",
+    "lines": [
+     20998,
+     21000
+    ]
+   },
+   {
+    "poem": "Old Age's Ship & Crafty Death's",
+    "second": "old ages ship  crafty deaths",
+    "lines": [
+     21017,
+     21024
+    ]
+   },
+   {
+    "poem": "To the Pending Year",
+    "second": "to the pending year",
+    "lines": [
+     21033,
+     21041
+    ]
+   },
+   {
+    "poem": "Shakspere-bacon's Cipher",
+    "second": "shaksperebacons cipher",
+    "lines": [
+     21051,
+     21056
+    ]
+   },
+   {
+    "poem": "Long, Long Hence",
+    "second": "long long hence",
+    "lines": [
+     21064,
+     21068
+    ]
+   },
+   {
+    "poem": "Bravo, Paris Exposition!",
+    "second": "bravo paris exposition",
+    "lines": [
+     21078,
+     21083
+    ]
+   },
+   {
+    "poem": "Interpolation Sounds",
+    "second": "interpolation sounds",
+    "lines": [
+     21093,
+     21100
+    ]
+   },
+   {
+    "poem": "To the Sun-set Breeze",
+    "second": "to the sunset breeze",
+    "lines": [
+     21113,
+     21128
+    ]
+   },
+   {
+    "poem": "Old Chants",
+    "second": "old chants",
+    "lines": [
+     21137,
+     21171
+    ]
+   },
+   {
+    "poem": "A Christmas Greeting",
+    "second": "a christmas greeting",
+    "lines": [
+     21182,
+     21190
+    ]
+   },
+   {
+    "poem": "Sounds of the Winter",
+    "second": "sounds of the winter",
+    "lines": [
+     21198,
+     21207
+    ]
+   },
+   {
+    "poem": "A Twilight Song",
+    "second": "a twilight song",
+    "lines": [
+     21218,
+     21232
+    ]
+   },
+   {
+    "poem": "When the Full-grown Poet Came",
+    "second": "when the fullgrown poet came",
+    "lines": [
+     21240,
+     21248
+    ]
+   },
+   {
+    "poem": "Osceola",
+    "second": "osceola",
+    "lines": [
+     21258,
+     21267
+    ]
+   },
+   {
+    "poem": "A Voice from Death",
+    "second": "a voice from death",
+    "lines": [
+     21277,
+     21329
+    ]
+   },
+   {
+    "poem": "A Persian Lesson",
+    "second": "a persian lesson",
+    "lines": [
+     21339,
+     21361
+    ]
+   },
+   {
+    "poem": "The Commonplace",
+    "second": "the commonplace",
+    "lines": [
+     21370,
+     21377
+    ]
+   },
+   {
+    "poem": "\"the Rounded Catalogue Divine Complete.\"",
+    "second": "the rounded catalogue divine complete",
+    "lines": [
+     21386,
+     21392
+    ]
+   },
+   {
+    "poem": "Mirages",
+    "second": "mirages",
+    "lines": [
+     21402,
+     21417
+    ]
+   },
+   {
+    "poem": "L. of G.'s Purport",
+    "second": "l of gs purport",
+    "lines": [
+     21426,
+     21443
+    ]
+   },
+   {
+    "poem": "The Unexpress'd",
+    "second": "the unexpressd",
+    "lines": [
+     21453,
+     21462
+    ]
+   },
+   {
+    "poem": "Grand Is the Seen",
+    "second": "grand is the seen",
+    "lines": [
+     21470,
+     21477
+    ]
+   },
+   {
+    "poem": "Unseen Buds",
+    "second": "unseen buds",
+    "lines": [
+     21485,
+     21492
+    ]
+   }
+  ],
+  "disagreements": [
+   {
+    "lines": [
+     1871,
+     1874
+    ],
+    "kind": "form",
+    "ours": "eidólons",
+    "second": "eidolons"
+   },
+   {
+    "lines": [
+     1877,
+     1880
+    ],
+    "kind": "form",
+    "ours": "eidólons",
+    "second": "eidolons"
+   },
+   {
+    "lines": [
+     1883,
+     1886
+    ],
+    "kind": "form",
+    "ours": "Eidólons eidólons",
+    "second": "Eidolons eidolons"
+   },
+   {
+    "lines": [
+     1889,
+     1892
+    ],
+    "kind": "form",
+    "ours": "eidólons",
+    "second": "eidolons"
+   },
+   {
+    "lines": [
+     1895,
+     1898
+    ],
+    "kind": "form",
+    "ours": "eidólons",
+    "second": "eidolons"
+   },
+   {
+    "lines": [
+     1901,
+     1904
+    ],
+    "kind": "form",
+    "ours": "eidólon",
+    "second": "eidolon"
+   },
+   {
+    "lines": [
+     1907,
+     1910
+    ],
+    "kind": "form",
+    "ours": "eidólon",
+    "second": "eidolon"
+   },
+   {
+    "lines": [
+     1913,
+     1916
+    ],
+    "kind": "form",
+    "ours": "eidólons",
+    "second": "eidolons"
+   },
+   {
+    "lines": [
+     1919,
+     1922
+    ],
+    "kind": "form",
+    "ours": "eidólons",
+    "second": "eidolons"
+   },
+   {
+    "lines": [
+     1926,
+     1929
+    ],
+    "kind": "form",
+    "ours": "eidólons",
+    "second": "eidolons"
+   },
+   {
+    "lines": [
+     1932,
+     1935
+    ],
+    "kind": "form",
+    "ours": "façades",
+    "second": "facades"
+   },
+   {
+    "lines": [
+     1932,
+     1935
+    ],
+    "kind": "form",
+    "ours": "Eidólons",
+    "second": "Eidolons"
+   },
+   {
+    "lines": [
+     1938,
+     1941
+    ],
+    "kind": "form",
+    "ours": "Exaltè",
+    "second": "Exalte"
+   },
+   {
+    "lines": [
+     1938,
+     1941
+    ],
+    "kind": "form",
+    "ours": "earth-eidólon",
+    "second": "earth-eidolon"
+   },
+   {
+    "lines": [
+     1944,
+     1947
+    ],
+    "kind": "form",
+    "ours": "eidólons",
+    "second": "eidolons"
+   },
+   {
+    "lines": [
+     1950,
+     1953
+    ],
+    "kind": "form",
+    "ours": "eidólons",
+    "second": "eidolons"
+   },
+   {
+    "lines": [
+     1956,
+     1959
+    ],
+    "kind": "form",
+    "ours": "Eidólons eidólons",
+    "second": "Eidolons eidolons"
+   },
+   {
+    "lines": [
+     1962,
+     1965
+    ],
+    "kind": "form",
+    "ours": "eidólons",
+    "second": "eidolons"
+   },
+   {
+    "lines": [
+     1968,
+     1971
+    ],
+    "kind": "form",
+    "ours": "Eidólons eidólons eidólons",
+    "second": "Eidolons eidolons eidolons"
+   },
+   {
+    "lines": [
+     1974,
+     1977
+    ],
+    "kind": "form",
+    "ours": "eidólons",
+    "second": "eidolons"
+   },
+   {
+    "lines": [
+     1981,
+     1984
+    ],
+    "kind": "form",
+    "ours": "eidólons",
+    "second": "eidolons"
+   },
+   {
+    "lines": [
+     1987,
+     1990
+    ],
+    "kind": "form",
+    "ours": "eidólon",
+    "second": "eidolon"
+   },
+   {
+    "lines": [
+     1993,
+     1996
+    ],
+    "kind": "form",
+    "ours": "eidólon",
+    "second": "eidolon"
+   },
+   {
+    "lines": [
+     2354,
+     2357
+    ],
+    "kind": "form",
+    "ours": "offspring",
+    "second": "off-spring"
+   },
+   {
+    "lines": [
+     2383,
+     2389
+    ],
+    "kind": "form",
+    "ours": "finalè",
+    "second": "finale"
+   },
+   {
+    "lines": [
+     2460,
+     2463
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "just"
+   },
+   {
+    "lines": [
+     2522,
+     2525
+    ],
+    "kind": "word",
+    "ours": "set-ing",
+    "second": "setting"
+   },
+   {
+    "lines": [
+     2899,
+     2901
+    ],
+    "kind": "form",
+    "ours": "valvèd",
+    "second": "valved"
+   },
+   {
+    "lines": [
+     3372,
+     3377
+    ],
+    "kind": "word",
+    "ours": "the",
+    "second": ""
+   },
+   {
+    "lines": [
+     3469,
+     3471
+    ],
+    "kind": "word",
+    "ours": "a",
+    "second": ""
+   },
+   {
+    "lines": [
+     3515,
+     3520
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Thruster holding me tight and that I hold tight We hurt each other as the bridegroom and the bride hurt each other"
+   },
+   {
+    "lines": [
+     3515,
+     3520
+    ],
+    "kind": "word",
+    "ours": "inviting",
+    "second": ""
+   },
+   {
+    "lines": [
+     3552,
+     3554
+    ],
+    "kind": "word",
+    "ours": "antipodal",
+    "second": "antipedal"
+   },
+   {
+    "lines": [
+     3561,
+     3562
+    ],
+    "kind": "word",
+    "ours": "a",
+    "second": ""
+   },
+   {
+    "lines": [
+     3584,
+     3588
+    ],
+    "kind": "word",
+    "ours": "scalpel",
+    "second": "scalper"
+   },
+   {
+    "lines": [
+     3889,
+     3896
+    ],
+    "kind": "form",
+    "ours": "journey-work",
+    "second": "journey work"
+   },
+   {
+    "lines": [
+     3889,
+     3896
+    ],
+    "kind": "word",
+    "ours": "chef-d'oeuvre",
+    "second": "chef-d'œuvre"
+   },
+   {
+    "lines": [
+     3977,
+     4060
+    ],
+    "kind": "form",
+    "ours": "lumbermen",
+    "second": "lumber-men"
+   },
+   {
+    "lines": [
+     3977,
+     4060
+    ],
+    "kind": "word",
+    "ours": "hoeing",
+    "second": "hosing"
+   },
+   {
+    "lines": [
+     3977,
+     4060
+    ],
+    "kind": "word",
+    "ours": "tail",
+    "second": "tall"
+   },
+   {
+    "lines": [
+     4104,
+     4117
+    ],
+    "kind": "form",
+    "ours": "steam-ship",
+    "second": "steamship"
+   },
+   {
+    "lines": [
+     4193,
+     4196
+    ],
+    "kind": "word",
+    "ours": "enemy's",
+    "second": "enemies"
+   },
+   {
+    "lines": [
+     4210,
+     4218
+    ],
+    "kind": "word",
+    "ours": "hem",
+    "second": "them"
+   },
+   {
+    "lines": [
+     4392,
+     4395
+    ],
+    "kind": "form",
+    "ours": "naivetè",
+    "second": "naivete"
+   },
+   {
+    "lines": [
+     4573,
+     4588
+    ],
+    "kind": "word",
+    "ours": "skull-cup",
+    "second": "skull-cap"
+   },
+   {
+    "lines": [
+     4591,
+     4591
+    ],
+    "kind": "word",
+    "ours": "a",
+    "second": ""
+   },
+   {
+    "lines": [
+     4613,
+     4613
+    ],
+    "kind": "word",
+    "ours": "a",
+    "second": ""
+   },
+   {
+    "lines": [
+     4613,
+     4613
+    ],
+    "kind": "word",
+    "ours": "fail",
+    "second": "fall"
+   },
+   {
+    "lines": [
+     4616,
+     4626
+    ],
+    "kind": "word",
+    "ours": "fail",
+    "second": "fall"
+   },
+   {
+    "lines": [
+     4739,
+     4742
+    ],
+    "kind": "word",
+    "ours": "in",
+    "second": ""
+   },
+   {
+    "lines": [
+     4857,
+     4859
+    ],
+    "kind": "word",
+    "ours": "a",
+    "second": ""
+   },
+   {
+    "lines": [
+     5178,
+     5192
+    ],
+    "kind": "word",
+    "ours": "fro in",
+    "second": "from"
+   },
+   {
+    "lines": [
+     5178,
+     5192
+    ],
+    "kind": "form",
+    "ours": "horseman",
+    "second": "horse-man"
+   },
+   {
+    "lines": [
+     5178,
+     5192
+    ],
+    "kind": "word",
+    "ours": "hoeing",
+    "second": "hosing"
+   },
+   {
+    "lines": [
+     5198,
+     5210
+    ],
+    "kind": "word",
+    "ours": "of",
+    "second": "a"
+   },
+   {
+    "lines": [
+     5230,
+     5242
+    ],
+    "kind": "word",
+    "ours": "juice",
+    "second": "nice"
+   },
+   {
+    "lines": [
+     5366,
+     5403
+    ],
+    "kind": "word",
+    "ours": "child's",
+    "second": "child"
+   },
+   {
+    "lines": [
+     5366,
+     5403
+    ],
+    "kind": "form",
+    "ours": "neckslue",
+    "second": "neck-slue"
+   },
+   {
+    "lines": [
+     5459,
+     5467
+    ],
+    "kind": "form",
+    "ours": "interpenetrate",
+    "second": "inter-penetrate"
+   },
+   {
+    "lines": [
+     5477,
+     5524
+    ],
+    "kind": "form",
+    "ours": "birchbark",
+    "second": "birch-bark"
+   },
+   {
+    "lines": [
+     5716,
+     5720
+    ],
+    "kind": "form",
+    "ours": "long-stretch'd",
+    "second": "long stretch'd"
+   },
+   {
+    "lines": [
+     5774,
+     5792
+    ],
+    "kind": "word",
+    "ours": "of",
+    "second": ""
+   },
+   {
+    "lines": [
+     5969,
+     5986
+    ],
+    "kind": "word",
+    "ours": "defiances",
+    "second": "defiancies"
+   },
+   {
+    "lines": [
+     6022,
+     6024
+    ],
+    "kind": "form",
+    "ours": "finalè",
+    "second": "finale"
+   },
+   {
+    "lines": [
+     6093,
+     6101
+    ],
+    "kind": "form",
+    "ours": "façade",
+    "second": "facade"
+   },
+   {
+    "lines": [
+     6132,
+     6141
+    ],
+    "kind": "word",
+    "ours": "Wafted",
+    "second": "Waited"
+   },
+   {
+    "lines": [
+     6172,
+     6180
+    ],
+    "kind": "word",
+    "ours": "you illustrious",
+    "second": ""
+   },
+   {
+    "lines": [
+     6206,
+     6219
+    ],
+    "kind": "word",
+    "ours": "leaves",
+    "second": ""
+   },
+   {
+    "lines": [
+     6206,
+     6219
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "in a wide"
+   },
+   {
+    "lines": [
+     6248,
+     6254
+    ],
+    "kind": "word",
+    "ours": "Japan",
+    "second": ""
+   },
+   {
+    "lines": [
+     6359,
+     6365
+    ],
+    "kind": "word",
+    "ours": "a",
+    "second": ""
+   },
+   {
+    "lines": [
+     6452,
+     6457
+    ],
+    "kind": "form",
+    "ours": "exaltè",
+    "second": "exalte"
+   },
+   {
+    "lines": [
+     6805,
+     6817
+    ],
+    "kind": "word",
+    "ours": "I",
+    "second": ""
+   },
+   {
+    "lines": [
+     6914,
+     6918
+    ],
+    "kind": "word",
+    "ours": "Salut au monde",
+    "second": ""
+   },
+   {
+    "lines": [
+     6988,
+     6997
+    ],
+    "kind": "word",
+    "ours": "sides",
+    "second": "side"
+   },
+   {
+    "lines": [
+     6988,
+     6997
+    ],
+    "kind": "form",
+    "ours": "façades",
+    "second": "facades"
+   },
+   {
+    "lines": [
+     7047,
+     7053
+    ],
+    "kind": "word",
+    "ours": "I",
+    "second": ""
+   },
+   {
+    "lines": [
+     7202,
+     7218
+    ],
+    "kind": "form",
+    "ours": "Habituès",
+    "second": "Habitues"
+   },
+   {
+    "lines": [
+     7202,
+     7218
+    ],
+    "kind": "form",
+    "ours": "habituès",
+    "second": "habitues"
+   },
+   {
+    "lines": [
+     7374,
+     7396
+    ],
+    "kind": "form",
+    "ours": "pilot-houses",
+    "second": "pilothouses"
+   },
+   {
+    "lines": [
+     7374,
+     7396
+    ],
+    "kind": "form",
+    "ours": "frolicsome",
+    "second": "frolic-some"
+   },
+   {
+    "lines": [
+     7470,
+     7476
+    ],
+    "kind": "word",
+    "ours": "I",
+    "second": ""
+   },
+   {
+    "lines": [
+     7487,
+     7512
+    ],
+    "kind": "form",
+    "ours": "ebbtide",
+    "second": "ebb-tide"
+   },
+   {
+    "lines": [
+     7660,
+     7661
+    ],
+    "kind": "word",
+    "ours": "makers",
+    "second": "maker"
+   },
+   {
+    "lines": [
+     7832,
+     7833
+    ],
+    "kind": "word",
+    "ours": "joy",
+    "second": ""
+   },
+   {
+    "lines": [
+     7856,
+     7860
+    ],
+    "kind": "word",
+    "ours": "joints",
+    "second": "oints"
+   },
+   {
+    "lines": [
+     7961,
+     7967
+    ],
+    "kind": "word",
+    "ours": "of",
+    "second": ""
+   },
+   {
+    "lines": [
+     7970,
+     7974
+    ],
+    "kind": "word",
+    "ours": "Know'st",
+    "second": "Knowist"
+   },
+   {
+    "lines": [
+     7977,
+     7984
+    ],
+    "kind": "word",
+    "ours": "Know'st",
+    "second": "Knowist"
+   },
+   {
+    "lines": [
+     8075,
+     8145
+    ],
+    "kind": "word",
+    "ours": "a",
+    "second": ""
+   },
+   {
+    "lines": [
+     8075,
+     8145
+    ],
+    "kind": "word",
+    "ours": "wailing",
+    "second": "walling"
+   },
+   {
+    "lines": [
+     8160,
+     8163
+    ],
+    "kind": "word",
+    "ours": "chef-d'oeuvres",
+    "second": "chef-d'œuvres"
+   },
+   {
+    "lines": [
+     8299,
+     8312
+    ],
+    "kind": "word",
+    "ours": "jamb",
+    "second": "lamb"
+   },
+   {
+    "lines": [
+     8315,
+     8321
+    ],
+    "kind": "word",
+    "ours": "Kennebec",
+    "second": "Kenebec"
+   },
+   {
+    "lines": [
+     8350,
+     8358
+    ],
+    "kind": "form",
+    "ours": "footsteps",
+    "second": "foot steps"
+   },
+   {
+    "lines": [
+     8457,
+     8478
+    ],
+    "kind": "form",
+    "ours": "century-baffling",
+    "second": "century baffling"
+   },
+   {
+    "lines": [
+     8481,
+     8486
+    ],
+    "kind": "form",
+    "ours": "emigré",
+    "second": "emigre"
+   },
+   {
+    "lines": [
+     8529,
+     8536
+    ],
+    "kind": "form",
+    "ours": "façades",
+    "second": "facades"
+   },
+   {
+    "lines": [
+     8641,
+     8646
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "in"
+   },
+   {
+    "lines": [
+     8703,
+     8710
+    ],
+    "kind": "form",
+    "ours": "storehouse",
+    "second": "store-house"
+   },
+   {
+    "lines": [
+     8790,
+     8796
+    ],
+    "kind": "word",
+    "ours": "mighty",
+    "second": "might"
+   },
+   {
+    "lines": [
+     9110,
+     9111
+    ],
+    "kind": "form",
+    "ours": "indoors",
+    "second": "in-doors"
+   },
+   {
+    "lines": [
+     9193,
+     9197
+    ],
+    "kind": "word",
+    "ours": "mails",
+    "second": "malls"
+   },
+   {
+    "lines": [
+     9230,
+     9261
+    ],
+    "kind": "form",
+    "ours": "brick-kiln",
+    "second": "brickkiln"
+   },
+   {
+    "lines": [
+     9230,
+     9261
+    ],
+    "kind": "form",
+    "ours": "T-rail",
+    "second": "Trail"
+   },
+   {
+    "lines": [
+     9230,
+     9261
+    ],
+    "kind": "form",
+    "ours": "façades",
+    "second": "facades"
+   },
+   {
+    "lines": [
+     9230,
+     9261
+    ],
+    "kind": "form",
+    "ours": "papier-maché",
+    "second": "papier-mache"
+   },
+   {
+    "lines": [
+     9230,
+     9261
+    ],
+    "kind": "form",
+    "ours": "yourself you",
+    "second": "yourself-you"
+   },
+   {
+    "lines": [
+     9362,
+     9365
+    ],
+    "kind": "word",
+    "ours": "fail",
+    "second": "fall"
+   },
+   {
+    "lines": [
+     9368,
+     9370
+    ],
+    "kind": "word",
+    "ours": "fail",
+    "second": "fall"
+   },
+   {
+    "lines": [
+     9368,
+     9370
+    ],
+    "kind": "word",
+    "ours": "fail",
+    "second": "fall"
+   },
+   {
+    "lines": [
+     9368,
+     9370
+    ],
+    "kind": "word",
+    "ours": "fail",
+    "second": "fall"
+   },
+   {
+    "lines": [
+     9388,
+     9396
+    ],
+    "kind": "word",
+    "ours": "fail",
+    "second": "fall"
+   },
+   {
+    "lines": [
+     9505,
+     9510
+    ],
+    "kind": "word",
+    "ours": "fail",
+    "second": "fall"
+   },
+   {
+    "lines": [
+     9526,
+     9527
+    ],
+    "kind": "form",
+    "ours": "splendid day",
+    "second": "splendid-day"
+   },
+   {
+    "lines": [
+     9634,
+     9637
+    ],
+    "kind": "word",
+    "ours": "measur'd",
+    "second": "measure'd"
+   },
+   {
+    "lines": [
+     10103,
+     10109
+    ],
+    "kind": "form",
+    "ours": "demi-god",
+    "second": "demigod"
+   },
+   {
+    "lines": [
+     10151,
+     10163
+    ],
+    "kind": "word",
+    "ours": "I",
+    "second": ""
+   },
+   {
+    "lines": [
+     10151,
+     10163
+    ],
+    "kind": "form",
+    "ours": "footstanders",
+    "second": "foot-standers"
+   },
+   {
+    "lines": [
+     10151,
+     10163
+    ],
+    "kind": "form",
+    "ours": "façades",
+    "second": "facades"
+   },
+   {
+    "lines": [
+     10251,
+     10253
+    ],
+    "kind": "word",
+    "ours": "Were",
+    "second": "Here"
+   },
+   {
+    "lines": [
+     10648,
+     10649
+    ],
+    "kind": "word",
+    "ours": "clew",
+    "second": "clue"
+   },
+   {
+    "lines": [
+     10850,
+     10857
+    ],
+    "kind": "word",
+    "ours": "look'st",
+    "second": "lookist"
+   },
+   {
+    "lines": [
+     11315,
+     11321
+    ],
+    "kind": "word",
+    "ours": "in",
+    "second": ""
+   },
+   {
+    "lines": [
+     11384,
+     11385
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Answer"
+   },
+   {
+    "lines": [
+     11428,
+     11432
+    ],
+    "kind": "word",
+    "ours": "I",
+    "second": ""
+   },
+   {
+    "lines": [
+     11695,
+     11722
+    ],
+    "kind": "form",
+    "ours": "up arm'd",
+    "second": "up-arm'd"
+   },
+   {
+    "lines": [
+     11748,
+     11764
+    ],
+    "kind": "word",
+    "ours": "a",
+    "second": ""
+   },
+   {
+    "lines": [
+     11748,
+     11764
+    ],
+    "kind": "word",
+    "ours": "Alleghanies",
+    "second": "Allghanies"
+   },
+   {
+    "lines": [
+     11831,
+     11838
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Poet"
+   },
+   {
+    "lines": [
+     11862,
+     11866
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Pennant"
+   },
+   {
+    "lines": [
+     11872,
+     11873
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Child"
+   },
+   {
+    "lines": [
+     11879,
+     11884
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Father"
+   },
+   {
+    "lines": [
+     11879,
+     11884
+    ],
+    "kind": "form",
+    "ours": "money-shops",
+    "second": "money shops"
+   },
+   {
+    "lines": [
+     11890,
+     11894
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Poet"
+   },
+   {
+    "lines": [
+     11911,
+     11915
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Child"
+   },
+   {
+    "lines": [
+     11922,
+     11925
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Father"
+   },
+   {
+    "lines": [
+     11922,
+     11925
+    ],
+    "kind": "word",
+    "ours": "it",
+    "second": "t"
+   },
+   {
+    "lines": [
+     11931,
+     11935
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Banner and Pennant"
+   },
+   {
+    "lines": [
+     11941,
+     11961
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Poet"
+   },
+   {
+    "lines": [
+     11967,
+     11980
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Banner and Pennant"
+   },
+   {
+    "lines": [
+     11986,
+     11989
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Child"
+   },
+   {
+    "lines": [
+     11995,
+     12000
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Father"
+   },
+   {
+    "lines": [
+     12006,
+     12022
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Banner"
+   },
+   {
+    "lines": [
+     12028,
+     12052
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Poet"
+   },
+   {
+    "lines": [
+     12028,
+     12052
+    ],
+    "kind": "word",
+    "ours": "I",
+    "second": ""
+   },
+   {
+    "lines": [
+     12065,
+     12080
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "amid"
+   },
+   {
+    "lines": [
+     12086,
+     12102
+    ],
+    "kind": "word",
+    "ours": "wail",
+    "second": "wall"
+   },
+   {
+    "lines": [
+     12108,
+     12124
+    ],
+    "kind": "word",
+    "ours": "I",
+    "second": ""
+   },
+   {
+    "lines": [
+     12160,
+     12177
+    ],
+    "kind": "form",
+    "ours": "façades",
+    "second": "facades"
+   },
+   {
+    "lines": [
+     12189,
+     12193
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Volunteer of 1861-2 at Washington Park Brooklyn assisting the Centenarian"
+   },
+   {
+    "lines": [
+     12225,
+     12233
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "The Centenarian"
+   },
+   {
+    "lines": [
+     12225,
+     12233
+    ],
+    "kind": "form",
+    "ours": "south-east",
+    "second": "south east"
+   },
+   {
+    "lines": [
+     12225,
+     12233
+    ],
+    "kind": "form",
+    "ours": "a-gone",
+    "second": "agone"
+   },
+   {
+    "lines": [
+     12292,
+     12293
+    ],
+    "kind": "word",
+    "ours": "manoeuvr'd",
+    "second": "manœuvr'd"
+   },
+   {
+    "lines": [
+     12342,
+     12344
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "Terminus"
+   },
+   {
+    "lines": [
+     12559,
+     12584
+    ],
+    "kind": "word",
+    "ours": "the",
+    "second": ""
+   },
+   {
+    "lines": [
+     12625,
+     12631
+    ],
+    "kind": "word",
+    "ours": "I",
+    "second": ""
+   },
+   {
+    "lines": [
+     12653,
+     12657
+    ],
+    "kind": "word",
+    "ours": "a",
+    "second": ""
+   },
+   {
+    "lines": [
+     12740,
+     12745
+    ],
+    "kind": "word",
+    "ours": "I",
+    "second": ""
+   },
+   {
+    "lines": [
+     12748,
+     12752
+    ],
+    "kind": "form",
+    "ours": "sidefalling",
+    "second": "side falling"
+   },
+   {
+    "lines": [
+     12807,
+     12817
+    ],
+    "kind": "word",
+    "ours": "juicy",
+    "second": ""
+   },
+   {
+    "lines": [
+     12820,
+     12828
+    ],
+    "kind": "word",
+    "ours": "I",
+    "second": ""
+   },
+   {
+    "lines": [
+     12991,
+     13017
+    ],
+    "kind": "word",
+    "ours": "I",
+    "second": ""
+   },
+   {
+    "lines": [
+     13097,
+     13101
+    ],
+    "kind": "word",
+    "ours": "weft",
+    "second": "wet"
+   },
+   {
+    "lines": [
+     13138,
+     13144
+    ],
+    "kind": "word",
+    "ours": "soil'd",
+    "second": "solid"
+   },
+   {
+    "lines": [
+     13155,
+     13165
+    ],
+    "kind": "word",
+    "ours": "I",
+    "second": ""
+   },
+   {
+    "lines": [
+     13279,
+     13285
+    ],
+    "kind": "word",
+    "ours": "manoeuvre",
+    "second": "manœuvre"
+   },
+   {
+    "lines": [
+     13406,
+     13408
+    ],
+    "kind": "form",
+    "ours": "would'st",
+    "second": "wouldst"
+   },
+   {
+    "lines": [
+     13618,
+     13621
+    ],
+    "kind": "word",
+    "ours": "sky",
+    "second": "shy"
+   },
+   {
+    "lines": [
+     13879,
+     13882
+    ],
+    "kind": "form",
+    "ours": "honey-juice",
+    "second": "honey juice"
+   },
+   {
+    "lines": [
+     14025,
+     14042
+    ],
+    "kind": "word",
+    "ours": "falling",
+    "second": "failing"
+   },
+   {
+    "lines": [
+     14025,
+     14042
+    ],
+    "kind": "word",
+    "ours": "a",
+    "second": ""
+   },
+   {
+    "lines": [
+     14165,
+     14179
+    ],
+    "kind": "word",
+    "ours": "alms",
+    "second": "aims"
+   },
+   {
+    "lines": [
+     14223,
+     14224
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "in myself"
+   },
+   {
+    "lines": [
+     14382,
+     14386
+    ],
+    "kind": "form",
+    "ours": "cañons",
+    "second": "canons"
+   },
+   {
+    "lines": [
+     14428,
+     14432
+    ],
+    "kind": "word",
+    "ours": "Tuning",
+    "second": "Turning"
+   },
+   {
+    "lines": [
+     14444,
+     14456
+    ],
+    "kind": "form",
+    "ours": "high dilating",
+    "second": "high-dilating"
+   },
+   {
+    "lines": [
+     14462,
+     14475
+    ],
+    "kind": "form",
+    "ours": "to-day",
+    "second": "today"
+   },
+   {
+    "lines": [
+     14657,
+     14663
+    ],
+    "kind": "form",
+    "ours": "pondside",
+    "second": "pond-side"
+   },
+   {
+    "lines": [
+     14681,
+     14699
+    ],
+    "kind": "form",
+    "ours": "suppertable",
+    "second": "supper-table"
+   },
+   {
+    "lines": [
+     14681,
+     14699
+    ],
+    "kind": "form",
+    "ours": "façades",
+    "second": "facades"
+   },
+   {
+    "lines": [
+     14809,
+     14819
+    ],
+    "kind": "word",
+    "ours": "a",
+    "second": ""
+   },
+   {
+    "lines": [
+     14858,
+     14868
+    ],
+    "kind": "form",
+    "ours": "garroté",
+    "second": "garrote"
+   },
+   {
+    "lines": [
+     15130,
+     15156
+    ],
+    "kind": "word",
+    "ours": "lilac-time",
+    "second": ""
+   },
+   {
+    "lines": [
+     15220,
+     15229
+    ],
+    "kind": "word",
+    "ours": "toil",
+    "second": "toll"
+   },
+   {
+    "lines": [
+     15263,
+     15277
+    ],
+    "kind": "word",
+    "ours": "O",
+    "second": "0"
+   },
+   {
+    "lines": [
+     15305,
+     15316
+    ],
+    "kind": "word",
+    "ours": "a",
+    "second": ""
+   },
+   {
+    "lines": [
+     15379,
+     15381
+    ],
+    "kind": "form",
+    "ours": "exposé",
+    "second": "expose"
+   },
+   {
+    "lines": [
+     15567,
+     15579
+    ],
+    "kind": "word",
+    "ours": "I",
+    "second": ""
+   },
+   {
+    "lines": [
+     15567,
+     15579
+    ],
+    "kind": "word",
+    "ours": "jot",
+    "second": ""
+   },
+   {
+    "lines": [
+     15784,
+     15803
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "straight"
+   },
+   {
+    "lines": [
+     15992,
+     15994
+    ],
+    "kind": "form",
+    "ours": "see'st",
+    "second": "seest"
+   },
+   {
+    "lines": [
+     16284,
+     16290
+    ],
+    "kind": "word",
+    "ours": "Eugenie's",
+    "second": "Engenie's"
+   },
+   {
+    "lines": [
+     16294,
+     16310
+    ],
+    "kind": "form",
+    "ours": "steamwhistle",
+    "second": "steam-whistle"
+   },
+   {
+    "lines": [
+     16718,
+     16720
+    ],
+    "kind": "form",
+    "ours": "ennuyés",
+    "second": "ennuyes"
+   },
+   {
+    "lines": [
+     16760,
+     16762
+    ],
+    "kind": "word",
+    "ours": "I",
+    "second": ""
+   },
+   {
+    "lines": [
+     16845,
+     16849
+    ],
+    "kind": "word",
+    "ours": "out",
+    "second": "ought"
+   },
+   {
+    "lines": [
+     16934,
+     16942
+    ],
+    "kind": "form",
+    "ours": "well-known",
+    "second": "well known"
+   },
+   {
+    "lines": [
+     16945,
+     16956
+    ],
+    "kind": "form",
+    "ours": "ennuyé",
+    "second": "ennuye"
+   },
+   {
+    "lines": [
+     16988,
+     17004
+    ],
+    "kind": "word",
+    "ours": "wrong'd is",
+    "second": "wrong d"
+   },
+   {
+    "lines": [
+     17127,
+     17130
+    ],
+    "kind": "form",
+    "ours": "badlooking",
+    "second": "bad-looking"
+   },
+   {
+    "lines": [
+     17169,
+     17172
+    ],
+    "kind": "word",
+    "ours": "daily",
+    "second": "dally"
+   },
+   {
+    "lines": [
+     17189,
+     17189
+    ],
+    "kind": "word",
+    "ours": "weft",
+    "second": "wet"
+   },
+   {
+    "lines": [
+     17348,
+     17359
+    ],
+    "kind": "word",
+    "ours": "ever",
+    "second": "never"
+   },
+   {
+    "lines": [
+     17365,
+     17377
+    ],
+    "kind": "word",
+    "ours": "Wending",
+    "second": "Wanding"
+   },
+   {
+    "lines": [
+     17493,
+     17504
+    ],
+    "kind": "form",
+    "ours": "pre-occupied",
+    "second": "preoccupied"
+   },
+   {
+    "lines": [
+     17530,
+     17538
+    ],
+    "kind": "word",
+    "ours": "I",
+    "second": ""
+   },
+   {
+    "lines": [
+     17603,
+     17608
+    ],
+    "kind": "word",
+    "ours": "just",
+    "second": "ust"
+   },
+   {
+    "lines": [
+     17626,
+     17629
+    ],
+    "kind": "word",
+    "ours": "I",
+    "second": ""
+   },
+   {
+    "lines": [
+     17637,
+     17638
+    ],
+    "kind": "form",
+    "ours": "resumé",
+    "second": "resume"
+   },
+   {
+    "lines": [
+     17792,
+     17797
+    ],
+    "kind": "form",
+    "ours": "may-be",
+    "second": "maybe"
+   },
+   {
+    "lines": [
+     17812,
+     17822
+    ],
+    "kind": "form",
+    "ours": "résumé",
+    "second": "resume"
+   },
+   {
+    "lines": [
+     17828,
+     17848
+    ],
+    "kind": "word",
+    "ours": "western",
+    "second": "westernr"
+   },
+   {
+    "lines": [
+     17851,
+     17871
+    ],
+    "kind": "form",
+    "ours": "fêtes",
+    "second": "fetes"
+   },
+   {
+    "lines": [
+     17851,
+     17871
+    ],
+    "kind": "word",
+    "ours": "ultimata",
+    "second": "ultimate"
+   },
+   {
+    "lines": [
+     17975,
+     17982
+    ],
+    "kind": "form",
+    "ours": "Kana-da's",
+    "second": "Kanada's"
+   },
+   {
+    "lines": [
+     17975,
+     17982
+    ],
+    "kind": "word",
+    "ours": "infoldest",
+    "second": "enfoldest"
+   },
+   {
+    "lines": [
+     18000,
+     18012
+    ],
+    "kind": "word",
+    "ours": "lo such",
+    "second": ""
+   },
+   {
+    "lines": [
+     18022,
+     18022
+    ],
+    "kind": "form",
+    "ours": "finalè",
+    "second": "finale"
+   },
+   {
+    "lines": [
+     18034,
+     18035
+    ],
+    "kind": "word",
+    "ours": "wabbling",
+    "second": "wobbling"
+   },
+   {
+    "lines": [
+     18340,
+     18362
+    ],
+    "kind": "word",
+    "ours": "silvery",
+    "second": "slivery"
+   },
+   {
+    "lines": [
+     18468,
+     18478
+    ],
+    "kind": "form",
+    "ours": "ne'er",
+    "second": "neer"
+   },
+   {
+    "lines": [
+     18579,
+     18586
+    ],
+    "kind": "word",
+    "ours": "weft",
+    "second": "wet"
+   },
+   {
+    "lines": [
+     18757,
+     18768
+    ],
+    "kind": "form",
+    "ours": "Was't",
+    "second": "Wast"
+   },
+   {
+    "lines": [
+     18801,
+     18805
+    ],
+    "kind": "form",
+    "ours": "luminè",
+    "second": "lumine"
+   },
+   {
+    "lines": [
+     18924,
+     18926
+    ],
+    "kind": "form",
+    "ours": "reveillé",
+    "second": "reveille"
+   },
+   {
+    "lines": [
+     18924,
+     18926
+    ],
+    "kind": "word",
+    "ours": "a",
+    "second": ""
+   },
+   {
+    "lines": [
+     19102,
+     19107
+    ],
+    "kind": "form",
+    "ours": "finalés",
+    "second": "finales"
+   },
+   {
+    "lines": [
+     19188,
+     19198
+    ],
+    "kind": "word",
+    "ours": "Not",
+    "second": "Nor"
+   },
+   {
+    "lines": [
+     19318,
+     19327
+    ],
+    "kind": "form",
+    "ours": "finalè",
+    "second": "finale"
+   },
+   {
+    "lines": [
+     19318,
+     19327
+    ],
+    "kind": "form",
+    "ours": "finalè",
+    "second": "finale"
+   },
+   {
+    "lines": [
+     19715,
+     19721
+    ],
+    "kind": "word",
+    "ours": "a",
+    "second": ""
+   },
+   {
+    "lines": [
+     19732,
+     19740
+    ],
+    "kind": "form",
+    "ours": "résumé",
+    "second": "resume"
+   },
+   {
+    "lines": [
+     19776,
+     19781
+    ],
+    "kind": "word",
+    "ours": "daily",
+    "second": "dally"
+   },
+   {
+    "lines": [
+     20081,
+     20096
+    ],
+    "kind": "form",
+    "ours": "geyserloops",
+    "second": "geyser-loops"
+   },
+   {
+    "lines": [
+     20219,
+     20230
+    ],
+    "kind": "form",
+    "ours": "façades",
+    "second": "facades"
+   },
+   {
+    "lines": [
+     20240,
+     20245
+    ],
+    "kind": "word",
+    "ours": "Shakspere",
+    "second": "Shakespere"
+   },
+   {
+    "lines": [
+     20256,
+     20268
+    ],
+    "kind": "form",
+    "ours": "crosstides",
+    "second": "cross-tides"
+   },
+   {
+    "lines": [
+     20432,
+     20445
+    ],
+    "kind": "form",
+    "ours": "ne'er",
+    "second": "neer"
+   },
+   {
+    "lines": [
+     20515,
+     20532
+    ],
+    "kind": "word",
+    "ours": "aids",
+    "second": "aides"
+   },
+   {
+    "lines": [
+     20582,
+     20588
+    ],
+    "kind": "word",
+    "ours": "mail",
+    "second": "mall"
+   },
+   {
+    "lines": [
+     20709,
+     20716
+    ],
+    "kind": "word",
+    "ours": "falling",
+    "second": "failing"
+   },
+   {
+    "lines": [
+     20885,
+     20893
+    ],
+    "kind": "form",
+    "ours": "eidólon",
+    "second": "eidolon"
+   },
+   {
+    "lines": [
+     20934,
+     20947
+    ],
+    "kind": "word",
+    "ours": "no",
+    "second": ""
+   },
+   {
+    "lines": [
+     21078,
+     21083
+    ],
+    "kind": "form",
+    "ours": "great-grand-sons",
+    "second": "great-grandsons"
+   },
+   {
+    "lines": [
+     21078,
+     21083
+    ],
+    "kind": "form",
+    "ours": "grand-sires",
+    "second": "grandsires"
+   },
+   {
+    "lines": [
+     21078,
+     21083
+    ],
+    "kind": "form",
+    "ours": "over-sea",
+    "second": "oversea"
+   },
+   {
+    "lines": [
+     21093,
+     21100
+    ],
+    "kind": "word",
+    "ours": "aids",
+    "second": "aides"
+   },
+   {
+    "lines": [
+     21113,
+     21128
+    ],
+    "kind": "word",
+    "ours": "on",
+    "second": ""
+   },
+   {
+    "lines": [
+     21113,
+     21128
+    ],
+    "kind": "form",
+    "ours": "messenger-magical",
+    "second": "messenger magical"
+   },
+   {
+    "lines": [
+     21137,
+     21143
+    ],
+    "kind": "word",
+    "ours": "for",
+    "second": ""
+   },
+   {
+    "lines": [
+     21152,
+     21171
+    ],
+    "kind": "word",
+    "ours": "Shakspere",
+    "second": "Shakespere"
+   },
+   {
+    "lines": [
+     21182,
+     21190
+    ],
+    "kind": "word",
+    "ours": "hail",
+    "second": "hall"
+   },
+   {
+    "lines": [
+     21218,
+     21232
+    ],
+    "kind": "word",
+    "ours": "",
+    "second": "from"
+   },
+   {
+    "lines": [
+     21218,
+     21232
+    ],
+    "kind": "word",
+    "ours": "from",
+    "second": ""
+   },
+   {
+    "lines": [
+     21218,
+     21232
+    ],
+    "kind": "word",
+    "ours": "a",
+    "second": ""
+   },
+   {
+    "lines": [
+     21258,
+     21267
+    ],
+    "kind": "word",
+    "ours": "a",
+    "second": ""
+   },
+   {
+    "lines": [
+     21290,
+     21296
+    ],
+    "kind": "word",
+    "ours": "engulf'd",
+    "second": "engulfed"
+   },
+   {
+    "lines": [
+     21347,
+     21349
+    ],
+    "kind": "word",
+    "ours": "is",
+    "second": ""
+   },
+   {
+    "lines": [
+     21402,
+     21417
+    ],
+    "kind": "word",
+    "ours": "aloft",
+    "second": ""
+   }
+  ]
+ }
+}

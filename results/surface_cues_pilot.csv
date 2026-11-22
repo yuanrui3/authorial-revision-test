@@ -1,0 +1,301 @@
+pair_id,author,feature,early,late,later_has
+shelley-frankenstein-0001,Mary Shelley,words,101,98,fewer
+shelley-frankenstein-0001,Mary Shelley,characters,575,565,fewer
+shelley-frankenstein-0001,Mary Shelley,lines,1,1,same
+shelley-frankenstein-0001,Mary Shelley,paragraph_breaks,0,0,same
+shelley-frankenstein-0001,Mary Shelley,commas,1,2,more
+shelley-frankenstein-0001,Mary Shelley,semicolons_colons,3,3,same
+shelley-frankenstein-0001,Mary Shelley,dashes,0,0,same
+shelley-frankenstein-0001,Mary Shelley,exclamations,0,0,same
+shelley-frankenstein-0001,Mary Shelley,dot_runs,0,0,same
+shelley-frankenstein-0001,Mary Shelley,elided_d,0,0,same
+shelley-frankenstein-0001,Mary Shelley,contractions,0,0,same
+shelley-frankenstein-0001,Mary Shelley,capitals_mid_sentence,1,1,same
+shelley-frankenstein-0001,Mary Shelley,all_caps_words,0,0,same
+shelley-frankenstein-0001,Mary Shelley,line_initial_quotes,0,0,same
+shelley-frankenstein-0001,Mary Shelley,hyphenated_words,0,0,same
+shelley-frankenstein-0002,Mary Shelley,words,65,85,more
+shelley-frankenstein-0002,Mary Shelley,characters,372,474,more
+shelley-frankenstein-0002,Mary Shelley,lines,1,1,same
+shelley-frankenstein-0002,Mary Shelley,paragraph_breaks,0,0,same
+shelley-frankenstein-0002,Mary Shelley,commas,10,12,more
+shelley-frankenstein-0002,Mary Shelley,semicolons_colons,0,1,more
+shelley-frankenstein-0002,Mary Shelley,dashes,1,3,more
+shelley-frankenstein-0002,Mary Shelley,exclamations,0,0,same
+shelley-frankenstein-0002,Mary Shelley,dot_runs,0,0,same
+shelley-frankenstein-0002,Mary Shelley,elided_d,0,0,same
+shelley-frankenstein-0002,Mary Shelley,contractions,0,0,same
+shelley-frankenstein-0002,Mary Shelley,capitals_mid_sentence,0,0,same
+shelley-frankenstein-0002,Mary Shelley,all_caps_words,0,0,same
+shelley-frankenstein-0002,Mary Shelley,line_initial_quotes,1,1,same
+shelley-frankenstein-0002,Mary Shelley,hyphenated_words,0,0,same
+shelley-frankenstein-0003,Mary Shelley,words,113,133,more
+shelley-frankenstein-0003,Mary Shelley,characters,639,764,more
+shelley-frankenstein-0003,Mary Shelley,lines,1,1,same
+shelley-frankenstein-0003,Mary Shelley,paragraph_breaks,0,0,same
+shelley-frankenstein-0003,Mary Shelley,commas,7,9,more
+shelley-frankenstein-0003,Mary Shelley,semicolons_colons,3,3,same
+shelley-frankenstein-0003,Mary Shelley,dashes,0,0,same
+shelley-frankenstein-0003,Mary Shelley,exclamations,0,0,same
+shelley-frankenstein-0003,Mary Shelley,dot_runs,0,0,same
+shelley-frankenstein-0003,Mary Shelley,elided_d,0,0,same
+shelley-frankenstein-0003,Mary Shelley,contractions,0,0,same
+shelley-frankenstein-0003,Mary Shelley,capitals_mid_sentence,1,1,same
+shelley-frankenstein-0003,Mary Shelley,all_caps_words,0,0,same
+shelley-frankenstein-0003,Mary Shelley,line_initial_quotes,0,0,same
+shelley-frankenstein-0003,Mary Shelley,hyphenated_words,0,0,same
+shelley-frankenstein-0004,Mary Shelley,words,114,118,more
+shelley-frankenstein-0004,Mary Shelley,characters,621,635,more
+shelley-frankenstein-0004,Mary Shelley,lines,1,1,same
+shelley-frankenstein-0004,Mary Shelley,paragraph_breaks,0,0,same
+shelley-frankenstein-0004,Mary Shelley,commas,11,10,fewer
+shelley-frankenstein-0004,Mary Shelley,semicolons_colons,2,4,more
+shelley-frankenstein-0004,Mary Shelley,dashes,0,1,more
+shelley-frankenstein-0004,Mary Shelley,exclamations,0,1,more
+shelley-frankenstein-0004,Mary Shelley,dot_runs,0,0,same
+shelley-frankenstein-0004,Mary Shelley,elided_d,0,0,same
+shelley-frankenstein-0004,Mary Shelley,contractions,0,0,same
+shelley-frankenstein-0004,Mary Shelley,capitals_mid_sentence,1,0,fewer
+shelley-frankenstein-0004,Mary Shelley,all_caps_words,0,0,same
+shelley-frankenstein-0004,Mary Shelley,line_initial_quotes,1,1,same
+shelley-frankenstein-0004,Mary Shelley,hyphenated_words,1,2,more
+shelley-frankenstein-0005,Mary Shelley,words,122,105,fewer
+shelley-frankenstein-0005,Mary Shelley,characters,641,546,fewer
+shelley-frankenstein-0005,Mary Shelley,lines,1,1,same
+shelley-frankenstein-0005,Mary Shelley,paragraph_breaks,0,0,same
+shelley-frankenstein-0005,Mary Shelley,commas,7,5,fewer
+shelley-frankenstein-0005,Mary Shelley,semicolons_colons,2,3,more
+shelley-frankenstein-0005,Mary Shelley,dashes,0,0,same
+shelley-frankenstein-0005,Mary Shelley,exclamations,0,0,same
+shelley-frankenstein-0005,Mary Shelley,dot_runs,0,0,same
+shelley-frankenstein-0005,Mary Shelley,elided_d,0,0,same
+shelley-frankenstein-0005,Mary Shelley,contractions,0,0,same
+shelley-frankenstein-0005,Mary Shelley,capitals_mid_sentence,0,0,same
+shelley-frankenstein-0005,Mary Shelley,all_caps_words,0,0,same
+shelley-frankenstein-0005,Mary Shelley,line_initial_quotes,1,1,same
+shelley-frankenstein-0005,Mary Shelley,hyphenated_words,0,0,same
+coleridge-ancient-mariner-0001,Samuel Taylor Coleridge,words,99,73,fewer
+coleridge-ancient-mariner-0001,Samuel Taylor Coleridge,characters,539,394,fewer
+coleridge-ancient-mariner-0001,Samuel Taylor Coleridge,lines,16,12,fewer
+coleridge-ancient-mariner-0001,Samuel Taylor Coleridge,paragraph_breaks,3,2,fewer
+coleridge-ancient-mariner-0001,Samuel Taylor Coleridge,commas,9,7,fewer
+coleridge-ancient-mariner-0001,Samuel Taylor Coleridge,semicolons_colons,2,2,same
+coleridge-ancient-mariner-0001,Samuel Taylor Coleridge,dashes,5,0,fewer
+coleridge-ancient-mariner-0001,Samuel Taylor Coleridge,exclamations,2,2,same
+coleridge-ancient-mariner-0001,Samuel Taylor Coleridge,dot_runs,0,0,same
+coleridge-ancient-mariner-0001,Samuel Taylor Coleridge,elided_d,1,0,fewer
+coleridge-ancient-mariner-0001,Samuel Taylor Coleridge,contractions,1,1,same
+coleridge-ancient-mariner-0001,Samuel Taylor Coleridge,capitals_mid_sentence,8,2,fewer
+coleridge-ancient-mariner-0001,Samuel Taylor Coleridge,all_caps_words,0,0,same
+coleridge-ancient-mariner-0001,Samuel Taylor Coleridge,line_initial_quotes,10,3,fewer
+coleridge-ancient-mariner-0001,Samuel Taylor Coleridge,hyphenated_words,2,1,fewer
+coleridge-ancient-mariner-0002,Samuel Taylor Coleridge,words,68,108,more
+coleridge-ancient-mariner-0002,Samuel Taylor Coleridge,characters,371,588,more
+coleridge-ancient-mariner-0002,Samuel Taylor Coleridge,lines,12,18,more
+coleridge-ancient-mariner-0002,Samuel Taylor Coleridge,paragraph_breaks,2,3,more
+coleridge-ancient-mariner-0002,Samuel Taylor Coleridge,commas,4,11,more
+coleridge-ancient-mariner-0002,Samuel Taylor Coleridge,semicolons_colons,2,3,more
+coleridge-ancient-mariner-0002,Samuel Taylor Coleridge,dashes,2,1,fewer
+coleridge-ancient-mariner-0002,Samuel Taylor Coleridge,exclamations,3,0,fewer
+coleridge-ancient-mariner-0002,Samuel Taylor Coleridge,dot_runs,0,0,same
+coleridge-ancient-mariner-0002,Samuel Taylor Coleridge,elided_d,1,0,fewer
+coleridge-ancient-mariner-0002,Samuel Taylor Coleridge,contractions,0,0,same
+coleridge-ancient-mariner-0002,Samuel Taylor Coleridge,capitals_mid_sentence,9,0,fewer
+coleridge-ancient-mariner-0002,Samuel Taylor Coleridge,all_caps_words,0,2,more
+coleridge-ancient-mariner-0002,Samuel Taylor Coleridge,line_initial_quotes,0,1,more
+coleridge-ancient-mariner-0002,Samuel Taylor Coleridge,hyphenated_words,1,1,same
+coleridge-ancient-mariner-0003,Samuel Taylor Coleridge,words,79,93,more
+coleridge-ancient-mariner-0003,Samuel Taylor Coleridge,characters,373,446,more
+coleridge-ancient-mariner-0003,Samuel Taylor Coleridge,lines,12,14,more
+coleridge-ancient-mariner-0003,Samuel Taylor Coleridge,paragraph_breaks,2,2,same
+coleridge-ancient-mariner-0003,Samuel Taylor Coleridge,commas,3,8,more
+coleridge-ancient-mariner-0003,Samuel Taylor Coleridge,semicolons_colons,2,2,same
+coleridge-ancient-mariner-0003,Samuel Taylor Coleridge,dashes,0,0,same
+coleridge-ancient-mariner-0003,Samuel Taylor Coleridge,exclamations,1,3,more
+coleridge-ancient-mariner-0003,Samuel Taylor Coleridge,dot_runs,0,0,same
+coleridge-ancient-mariner-0003,Samuel Taylor Coleridge,elided_d,2,0,fewer
+coleridge-ancient-mariner-0003,Samuel Taylor Coleridge,contractions,1,0,fewer
+coleridge-ancient-mariner-0003,Samuel Taylor Coleridge,capitals_mid_sentence,7,1,fewer
+coleridge-ancient-mariner-0003,Samuel Taylor Coleridge,all_caps_words,0,0,same
+coleridge-ancient-mariner-0003,Samuel Taylor Coleridge,line_initial_quotes,0,0,same
+coleridge-ancient-mariner-0003,Samuel Taylor Coleridge,hyphenated_words,0,0,same
+coleridge-ancient-mariner-0004,Samuel Taylor Coleridge,words,97,66,fewer
+coleridge-ancient-mariner-0004,Samuel Taylor Coleridge,characters,505,344,fewer
+coleridge-ancient-mariner-0004,Samuel Taylor Coleridge,lines,14,10,fewer
+coleridge-ancient-mariner-0004,Samuel Taylor Coleridge,paragraph_breaks,2,1,fewer
+coleridge-ancient-mariner-0004,Samuel Taylor Coleridge,commas,9,5,fewer
+coleridge-ancient-mariner-0004,Samuel Taylor Coleridge,semicolons_colons,3,1,fewer
+coleridge-ancient-mariner-0004,Samuel Taylor Coleridge,dashes,0,0,same
+coleridge-ancient-mariner-0004,Samuel Taylor Coleridge,exclamations,0,0,same
+coleridge-ancient-mariner-0004,Samuel Taylor Coleridge,dot_runs,0,0,same
+coleridge-ancient-mariner-0004,Samuel Taylor Coleridge,elided_d,2,0,fewer
+coleridge-ancient-mariner-0004,Samuel Taylor Coleridge,contractions,1,2,more
+coleridge-ancient-mariner-0004,Samuel Taylor Coleridge,capitals_mid_sentence,2,3,more
+coleridge-ancient-mariner-0004,Samuel Taylor Coleridge,all_caps_words,0,4,more
+coleridge-ancient-mariner-0004,Samuel Taylor Coleridge,line_initial_quotes,0,0,same
+coleridge-ancient-mariner-0004,Samuel Taylor Coleridge,hyphenated_words,1,1,same
+coleridge-ancient-mariner-0005,Samuel Taylor Coleridge,words,145,145,same
+coleridge-ancient-mariner-0005,Samuel Taylor Coleridge,characters,734,730,fewer
+coleridge-ancient-mariner-0005,Samuel Taylor Coleridge,lines,22,22,same
+coleridge-ancient-mariner-0005,Samuel Taylor Coleridge,paragraph_breaks,4,4,same
+coleridge-ancient-mariner-0005,Samuel Taylor Coleridge,commas,7,9,more
+coleridge-ancient-mariner-0005,Samuel Taylor Coleridge,semicolons_colons,6,5,fewer
+coleridge-ancient-mariner-0005,Samuel Taylor Coleridge,dashes,0,0,same
+coleridge-ancient-mariner-0005,Samuel Taylor Coleridge,exclamations,4,3,fewer
+coleridge-ancient-mariner-0005,Samuel Taylor Coleridge,dot_runs,0,0,same
+coleridge-ancient-mariner-0005,Samuel Taylor Coleridge,elided_d,4,0,fewer
+coleridge-ancient-mariner-0005,Samuel Taylor Coleridge,contractions,0,0,same
+coleridge-ancient-mariner-0005,Samuel Taylor Coleridge,capitals_mid_sentence,2,3,more
+coleridge-ancient-mariner-0005,Samuel Taylor Coleridge,all_caps_words,0,0,same
+coleridge-ancient-mariner-0005,Samuel Taylor Coleridge,line_initial_quotes,0,0,same
+coleridge-ancient-mariner-0005,Samuel Taylor Coleridge,hyphenated_words,1,1,same
+whitman-leaves-of-grass-0001,Walt Whitman,words,84,75,fewer
+whitman-leaves-of-grass-0001,Walt Whitman,characters,478,440,fewer
+whitman-leaves-of-grass-0001,Walt Whitman,lines,9,8,fewer
+whitman-leaves-of-grass-0001,Walt Whitman,paragraph_breaks,0,0,same
+whitman-leaves-of-grass-0001,Walt Whitman,commas,10,13,more
+whitman-leaves-of-grass-0001,Walt Whitman,semicolons_colons,0,0,same
+whitman-leaves-of-grass-0001,Walt Whitman,dashes,1,0,fewer
+whitman-leaves-of-grass-0001,Walt Whitman,exclamations,0,0,same
+whitman-leaves-of-grass-0001,Walt Whitman,dot_runs,0,0,same
+whitman-leaves-of-grass-0001,Walt Whitman,elided_d,0,2,more
+whitman-leaves-of-grass-0001,Walt Whitman,contractions,0,0,same
+whitman-leaves-of-grass-0001,Walt Whitman,capitals_mid_sentence,0,0,same
+whitman-leaves-of-grass-0001,Walt Whitman,all_caps_words,0,0,same
+whitman-leaves-of-grass-0001,Walt Whitman,line_initial_quotes,0,0,same
+whitman-leaves-of-grass-0001,Walt Whitman,hyphenated_words,0,1,more
+whitman-leaves-of-grass-0002,Walt Whitman,words,48,46,fewer
+whitman-leaves-of-grass-0002,Walt Whitman,characters,230,214,fewer
+whitman-leaves-of-grass-0002,Walt Whitman,lines,3,4,more
+whitman-leaves-of-grass-0002,Walt Whitman,paragraph_breaks,0,0,same
+whitman-leaves-of-grass-0002,Walt Whitman,commas,1,4,more
+whitman-leaves-of-grass-0002,Walt Whitman,semicolons_colons,1,0,fewer
+whitman-leaves-of-grass-0002,Walt Whitman,dashes,0,0,same
+whitman-leaves-of-grass-0002,Walt Whitman,exclamations,3,1,fewer
+whitman-leaves-of-grass-0002,Walt Whitman,dot_runs,1,0,fewer
+whitman-leaves-of-grass-0002,Walt Whitman,elided_d,0,5,more
+whitman-leaves-of-grass-0002,Walt Whitman,contractions,0,0,same
+whitman-leaves-of-grass-0002,Walt Whitman,capitals_mid_sentence,1,1,same
+whitman-leaves-of-grass-0002,Walt Whitman,all_caps_words,0,0,same
+whitman-leaves-of-grass-0002,Walt Whitman,line_initial_quotes,0,0,same
+whitman-leaves-of-grass-0002,Walt Whitman,hyphenated_words,0,0,same
+whitman-leaves-of-grass-0003,Walt Whitman,words,55,45,fewer
+whitman-leaves-of-grass-0003,Walt Whitman,characters,279,225,fewer
+whitman-leaves-of-grass-0003,Walt Whitman,lines,3,4,more
+whitman-leaves-of-grass-0003,Walt Whitman,paragraph_breaks,0,0,same
+whitman-leaves-of-grass-0003,Walt Whitman,commas,3,4,more
+whitman-leaves-of-grass-0003,Walt Whitman,semicolons_colons,0,0,same
+whitman-leaves-of-grass-0003,Walt Whitman,dashes,0,0,same
+whitman-leaves-of-grass-0003,Walt Whitman,exclamations,0,0,same
+whitman-leaves-of-grass-0003,Walt Whitman,dot_runs,1,0,fewer
+whitman-leaves-of-grass-0003,Walt Whitman,elided_d,0,1,more
+whitman-leaves-of-grass-0003,Walt Whitman,contractions,0,0,same
+whitman-leaves-of-grass-0003,Walt Whitman,capitals_mid_sentence,0,0,same
+whitman-leaves-of-grass-0003,Walt Whitman,all_caps_words,0,0,same
+whitman-leaves-of-grass-0003,Walt Whitman,line_initial_quotes,0,0,same
+whitman-leaves-of-grass-0003,Walt Whitman,hyphenated_words,0,0,same
+whitman-leaves-of-grass-0004,Walt Whitman,words,43,42,fewer
+whitman-leaves-of-grass-0004,Walt Whitman,characters,217,219,more
+whitman-leaves-of-grass-0004,Walt Whitman,lines,3,3,same
+whitman-leaves-of-grass-0004,Walt Whitman,paragraph_breaks,0,0,same
+whitman-leaves-of-grass-0004,Walt Whitman,commas,1,5,more
+whitman-leaves-of-grass-0004,Walt Whitman,semicolons_colons,1,0,fewer
+whitman-leaves-of-grass-0004,Walt Whitman,dashes,0,0,same
+whitman-leaves-of-grass-0004,Walt Whitman,exclamations,0,0,same
+whitman-leaves-of-grass-0004,Walt Whitman,dot_runs,0,0,same
+whitman-leaves-of-grass-0004,Walt Whitman,elided_d,0,0,same
+whitman-leaves-of-grass-0004,Walt Whitman,contractions,0,0,same
+whitman-leaves-of-grass-0004,Walt Whitman,capitals_mid_sentence,0,0,same
+whitman-leaves-of-grass-0004,Walt Whitman,all_caps_words,0,0,same
+whitman-leaves-of-grass-0004,Walt Whitman,line_initial_quotes,0,0,same
+whitman-leaves-of-grass-0004,Walt Whitman,hyphenated_words,0,1,more
+whitman-leaves-of-grass-0005,Walt Whitman,words,79,61,fewer
+whitman-leaves-of-grass-0005,Walt Whitman,characters,434,331,fewer
+whitman-leaves-of-grass-0005,Walt Whitman,lines,3,3,same
+whitman-leaves-of-grass-0005,Walt Whitman,paragraph_breaks,0,0,same
+whitman-leaves-of-grass-0005,Walt Whitman,commas,2,3,more
+whitman-leaves-of-grass-0005,Walt Whitman,semicolons_colons,0,1,more
+whitman-leaves-of-grass-0005,Walt Whitman,dashes,0,1,more
+whitman-leaves-of-grass-0005,Walt Whitman,exclamations,0,0,same
+whitman-leaves-of-grass-0005,Walt Whitman,dot_runs,5,0,fewer
+whitman-leaves-of-grass-0005,Walt Whitman,elided_d,0,1,more
+whitman-leaves-of-grass-0005,Walt Whitman,contractions,1,1,same
+whitman-leaves-of-grass-0005,Walt Whitman,capitals_mid_sentence,1,0,fewer
+whitman-leaves-of-grass-0005,Walt Whitman,all_caps_words,0,0,same
+whitman-leaves-of-grass-0005,Walt Whitman,line_initial_quotes,0,0,same
+whitman-leaves-of-grass-0005,Walt Whitman,hyphenated_words,0,0,same
+james-the-american-0001,Henry James,words,143,133,fewer
+james-the-american-0001,Henry James,characters,812,750,fewer
+james-the-american-0001,Henry James,lines,2,1,fewer
+james-the-american-0001,Henry James,paragraph_breaks,1,0,fewer
+james-the-american-0001,Henry James,commas,7,3,fewer
+james-the-american-0001,Henry James,semicolons_colons,2,2,same
+james-the-american-0001,Henry James,dashes,0,0,same
+james-the-american-0001,Henry James,exclamations,0,0,same
+james-the-american-0001,Henry James,dot_runs,0,0,same
+james-the-american-0001,Henry James,elided_d,0,0,same
+james-the-american-0001,Henry James,contractions,2,1,fewer
+james-the-american-0001,Henry James,capitals_mid_sentence,3,1,fewer
+james-the-american-0001,Henry James,all_caps_words,0,0,same
+james-the-american-0001,Henry James,line_initial_quotes,1,0,fewer
+james-the-american-0001,Henry James,hyphenated_words,0,0,same
+james-the-american-0002,Henry James,words,150,160,more
+james-the-american-0002,Henry James,characters,813,899,more
+james-the-american-0002,Henry James,lines,1,1,same
+james-the-american-0002,Henry James,paragraph_breaks,0,0,same
+james-the-american-0002,Henry James,commas,9,7,fewer
+james-the-american-0002,Henry James,semicolons_colons,2,2,same
+james-the-american-0002,Henry James,dashes,0,2,more
+james-the-american-0002,Henry James,exclamations,1,1,same
+james-the-american-0002,Henry James,dot_runs,0,0,same
+james-the-american-0002,Henry James,elided_d,0,0,same
+james-the-american-0002,Henry James,contractions,1,1,same
+james-the-american-0002,Henry James,capitals_mid_sentence,5,5,same
+james-the-american-0002,Henry James,all_caps_words,0,0,same
+james-the-american-0002,Henry James,line_initial_quotes,0,0,same
+james-the-american-0002,Henry James,hyphenated_words,1,1,same
+james-the-american-0003,Henry James,words,165,172,more
+james-the-american-0003,Henry James,characters,864,922,more
+james-the-american-0003,Henry James,lines,2,1,fewer
+james-the-american-0003,Henry James,paragraph_breaks,1,0,fewer
+james-the-american-0003,Henry James,commas,12,9,fewer
+james-the-american-0003,Henry James,semicolons_colons,0,1,more
+james-the-american-0003,Henry James,dashes,1,2,more
+james-the-american-0003,Henry James,exclamations,0,0,same
+james-the-american-0003,Henry James,dot_runs,0,0,same
+james-the-american-0003,Henry James,elided_d,0,0,same
+james-the-american-0003,Henry James,contractions,0,6,more
+james-the-american-0003,Henry James,capitals_mid_sentence,1,0,fewer
+james-the-american-0003,Henry James,all_caps_words,0,0,same
+james-the-american-0003,Henry James,line_initial_quotes,1,0,fewer
+james-the-american-0003,Henry James,hyphenated_words,1,1,same
+james-the-american-0004,Henry James,words,109,106,fewer
+james-the-american-0004,Henry James,characters,600,605,more
+james-the-american-0004,Henry James,lines,1,1,same
+james-the-american-0004,Henry James,paragraph_breaks,0,0,same
+james-the-american-0004,Henry James,commas,8,6,fewer
+james-the-american-0004,Henry James,semicolons_colons,0,1,more
+james-the-american-0004,Henry James,dashes,0,0,same
+james-the-american-0004,Henry James,exclamations,1,1,same
+james-the-american-0004,Henry James,dot_runs,0,0,same
+james-the-american-0004,Henry James,elided_d,0,0,same
+james-the-american-0004,Henry James,contractions,0,4,more
+james-the-american-0004,Henry James,capitals_mid_sentence,9,6,fewer
+james-the-american-0004,Henry James,all_caps_words,0,0,same
+james-the-american-0004,Henry James,line_initial_quotes,0,0,same
+james-the-american-0004,Henry James,hyphenated_words,2,2,same
+james-the-american-0005,Henry James,words,98,121,more
+james-the-american-0005,Henry James,characters,519,618,more
+james-the-american-0005,Henry James,lines,2,1,fewer
+james-the-american-0005,Henry James,paragraph_breaks,1,0,fewer
+james-the-american-0005,Henry James,commas,4,5,more
+james-the-american-0005,Henry James,semicolons_colons,3,3,same
+james-the-american-0005,Henry James,dashes,0,0,same
+james-the-american-0005,Henry James,exclamations,0,0,same
+james-the-american-0005,Henry James,dot_runs,0,0,same
+james-the-american-0005,Henry James,elided_d,0,0,same
+james-the-american-0005,Henry James,contractions,0,0,same
+james-the-american-0005,Henry James,capitals_mid_sentence,0,0,same
+james-the-american-0005,Henry James,all_caps_words,0,0,same
+james-the-american-0005,Henry James,line_initial_quotes,0,0,same
+james-the-american-0005,Henry James,hyphenated_words,0,0,same
