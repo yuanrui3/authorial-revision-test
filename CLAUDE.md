@@ -47,7 +47,7 @@ the rules.
 | `data/transcription_slips.tsv` | Known transcription slips; passages containing one are not used |
 | `data/pairs/` | The dataset `pairs.jsonl`; `candidates.jsonl`, `sample.json`, `checks.json` and `transcription_check.json` behind it; the milestone 1 pilot, `pilot.jsonl`, built from `selection.json` |
 | `src/` | Download, alignment, runner and scoring code |
-| `tests/` | Tests; run with `python3 -m pytest` |
+| `tests/` | Tests; run with `.venv/bin/python -I -m pytest` |
 | `results/` | Baselines, model judgments (`judgments.csv`), scores, reason themes (`reasons.csv`), `summary.md`, the run log; the reply cache `results/cache/` stays out of git |
 | `site/` | Static results page |
 
@@ -128,9 +128,9 @@ Rebuild order after any change: `src/candidates.py`, `src/transcheck.py`,
 `src/score.py` and `src/reasons.py`. After a model run, only `src/score.py` and
 `src/reasons.py`.
 
-Tests: the system `python3` has no pytest. The tests used to run with
-`~/opt/anaconda3/bin/python3 -m pytest`, but that Python is an Intel build and stopped
-starting by 2026-11-28 (no Rosetta). Until Rosetta or a pytest install is in place,
-they run under a stand-in (milestone 4 report, section 6).
+Tests: run them with `.venv/bin/python -I -m pytest`. The virtual environment is
+gitignored and built from the system `python3` with pytest pinned in
+`requirements-dev.txt` (README). It replaced `~/opt/anaconda3/bin/python3` on
+2026-11-28, when that Intel build stopped starting on this Mac.
 
 Run scripts that read `data/raw/` with `python3 -I`.

@@ -28,7 +28,13 @@ Status: milestone 4 of 5 is under way.
 
 ## Run it
 
-Python 3.8 or later, standard library only. `pytest` is needed for the tests.
+Python 3.8 or later, standard library only. The tests need pytest, pinned in
+`requirements-dev.txt`; install it once into a virtual environment:
+
+```
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements-dev.txt
+```
 
 ```
 python3 -I src/download.py     # fetch the raw texts into data/raw/ and verify checksums
@@ -44,7 +50,7 @@ python3 -I src/run.py --model haiku-5.5 --estimate   # cost of a model run; send
 python3 -I src/run.py --model haiku-5.5 --batch      # submit, then rerun to collect
 python3 -I src/score.py        # scores and results/summary.md
 python3 -I src/reasons.py      # themes in the models' reasons, results/reasons.csv
-python3 -m pytest              # tests
+.venv/bin/python -I -m pytest  # tests
 ```
 
 Model runs need an Anthropic API key in `.env` (`ANTHROPIC_API_KEY=...`), which is

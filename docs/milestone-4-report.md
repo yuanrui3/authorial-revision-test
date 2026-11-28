@@ -167,15 +167,15 @@ In this report, pair ids are shortened by dropping the work prefix: `c0214` is
 
 ## 6. Problems
 
-- **The test Python no longer starts.**
-  - The Anaconda Python 3.8 that `CLAUDE.md` names for the tests is an Intel build.
+- **The test Python no longer starts (fixed).**
+  - The Anaconda Python 3.8 that `CLAUDE.md` named for the tests is an Intel build.
     This Mac now refuses to start it ("bad CPU type"), because Rosetta is not
-    installed. No other Python here has pytest.
-  - This milestone's tests ran under a small stand-in for the pytest features they
-    use, kept outside the project. It catches failures: it caught a wrong fixture in
-    one of the new tests.
-  - To restore the normal command, the owner can either install Rosetta, or create a
-    virtual environment and install pytest into it. Either needs a download.
+    installed. No other Python here had pytest.
+  - At first the tests ran under a small stand-in for the pytest features they use,
+    kept outside the project. It caught a wrong fixture in one of the new tests.
+  - With the owner's approval, the tests now run in a virtual environment, `.venv`,
+    built from the system Python 3.9.10. pytest 8.4.2 is pinned in
+    `requirements-dev.txt`. Under real pytest the same 108 tests pass.
 - **Whitman's "work named" understates recognition.**
   - Haiku names "Song of Myself" for most Whitman pairs, but the pattern in
     `data/works.json` counts only "Leaves of Grass". So the work-named figure for
