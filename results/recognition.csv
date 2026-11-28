@@ -1,1 +1,5 @@
 model,author,pairs,author_named,work_named
+haiku-5.5,Mary Shelley,75,0.9333,0.92
+haiku-5.5,Samuel Taylor Coleridge,36,1.0,1.0
+haiku-5.5,Walt Whitman,75,1.0,0.3333
+haiku-5.5,Henry James,75,0.88,0.6533

@@ -39,6 +39,12 @@ variant:
 Every T1 score gets a verdict against each: "clearly above" when the lower end
 of its interval is above the bar, "above, within noise" when only the point is,
 and "not above". Neither verdict replaces the other.
+
+Which models are scored (2026-11-28). Only a model whose T1 judgments cover
+every pair, in both orders and on both text variants. A smoke run on a few pairs
+per author is named in the summary with its coverage but has no scores, since a
+handful of pairs from each author is not the sample. Its rows stay in
+results/judgments.csv.
 """
 
 import argparse
@@ -53,6 +59,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import baselines  # noqa: E402
 import prompts  # noqa: E402
 import stats  # noqa: E402
+from normalize import word_count  # noqa: E402
 
 ROOT = baselines.ROOT
 PAIRS = baselines.PAIRS
@@ -146,8 +153,29 @@ def groups(pairs, recog):
     return out
 
 
-def t1_summary(judged, variant, ids, label):
-    scores, both, answers, unanswered = [], [], [], 0
+def lengths(pairs):
+    """{(variant, pair_id): "late" or "early", whichever version has more words;
+    None on a tie}. Words are counted as the length baseline counts them."""
+    out = {}
+    for p in pairs:
+        for variant, field in (("text", "text"), ("levelled", "text_levelled")):
+            e = word_count(p["early"].get(field, p["early"]["text"]))
+            l = word_count(p["late"].get(field, p["late"]["text"]))
+            out[(variant, p["pair_id"])] = None if e == l else ("late" if l > e else "early")
+    return out
+
+
+def longer_share(picks, side):
+    """1/0 per answered call: did it pick the longer version? Nothing on a tie."""
+    return [1.0 if c == side else 0.0 for c in picks if c] if side else []
+
+
+def t1_summary(judged, variant, ids, label, longer=None):
+    """Besides accuracy: "decided" is the share of pairs where the model picked
+    the same version in both orders (a model that only reads the position never
+    does), "later_when_decided" how often that version was the later one, and
+    "picks_longer" the share of answered calls that chose the longer version."""
+    scores, both, answers, unanswered, decided, later_decided, longer_picks = [], [], [], 0, 0, 0, []
     for pid in ids:
         calls = t1_calls(judged, variant, pid)
         if not calls:
@@ -155,19 +183,27 @@ def t1_summary(judged, variant, ids, label):
         right = [1.0 if r["correct"] == "1" else 0.0 for r in calls]
         scores.append(sum(right) / 2.0)
         both.append(right[0] * right[1])
+        picks = [r.get("choice", "") for r in calls]
+        if picks[0] and picks[0] == picks[1]:
+            decided += 1
+            later_decided += picks[0] == "late"
+        longer_picks += longer_share(picks, (longer or {}).get((variant, pid)))
         for r in calls:
             if r["answer"]:
                 answers.append(r["answer"])
             else:
                 unanswered += 1
     lo, hi = stats.bootstrap_ci(scores, label)
-    return {"pairs": len(scores), "accuracy": stats.mean(scores), "ci_low": lo, "ci_high": hi,
+    n = len(scores)
+    return {"pairs": n, "accuracy": stats.mean(scores), "ci_low": lo, "ci_high": hi,
             "both_orders": stats.mean(both), "picks_a": stats.mean(1.0 if a == "A" else 0.0 for a in answers),
-            "unanswered": unanswered}
+            "unanswered": unanswered, "decided": decided / float(n) if n else float("nan"),
+            "later_when_decided": later_decided / float(decided) if decided else float("nan"),
+            "picks_longer": stats.mean(longer_picks)}
 
 
-def t2_summary(judged, ids, label):
-    later, consistent_later, consistent_early, answers, unanswered = [], 0, 0, [], 0
+def t2_summary(judged, ids, label, longer=None):
+    later, consistent_later, consistent_early, answers, unanswered, longer_picks = [], 0, 0, [], 0, []
     for pid in ids:
         calls = [judged.get(("t2", "text", pid, o)) for o in ORDERS]
         if not all(calls):
@@ -176,6 +212,7 @@ def t2_summary(judged, ids, label):
         later.append(sum(1.0 for c in picks if c == "late") / 2.0)
         consistent_later += picks == ["late", "late"]
         consistent_early += picks == ["early", "early"]
+        longer_picks += longer_share(picks, (longer or {}).get(("text", pid)))
         for r in calls:
             if r["answer"]:
                 answers.append(r["answer"])
@@ -186,7 +223,8 @@ def t2_summary(judged, ids, label):
     return {"pairs": n, "prefers_later": stats.mean(later), "ci_low": lo, "ci_high": hi,
             "later_both_orders": consistent_later / float(n) if n else float("nan"),
             "earlier_both_orders": consistent_early / float(n) if n else float("nan"),
-            "picks_a": stats.mean(1.0 if a == "A" else 0.0 for a in answers), "unanswered": unanswered}
+            "picks_a": stats.mean(1.0 if a == "A" else 0.0 for a in answers), "unanswered": unanswered,
+            "picks_longer": stats.mean(longer_picks)}
 
 
 def pct(x):
@@ -197,15 +235,26 @@ def r4(x):
     return "" if x != x else round(x, 4)
 
 
+def complete(judged, pairs):
+    """True when a model has both T1 calls, on both text variants, for every pair."""
+    return all(t1_calls(judged, v, p["pair_id"]) for p in pairs for v in ("text", "levelled"))
+
+
 def score(pairs, rows, per_pair, labels, works):
+    """Returns (t1, t2, recognition, per_pair, partial); partial lists the models
+    not scored, as (model, pairs with T1 on `text` in both orders)."""
     judged_by = index(rows)
-    t1, t2, rec, per = [], [], [], []
+    longer = lengths(pairs)
+    t1, t2, rec, per, partial = [], [], [], [], []
     for model in sorted(judged_by):
         judged = judged_by[model]
+        if not complete(judged, pairs):
+            partial.append((model, sum(1 for p in pairs if t1_calls(judged, "text", p["pair_id"]))))
+            continue
         recog = recognition(judged, pairs, works)
         for kind, group, ids in groups(pairs, recog):
             for variant in ("text", "levelled"):
-                s = t1_summary(judged, variant, ids, "%s:t1:%s:%s" % (model, variant, group))
+                s = t1_summary(judged, variant, ids, "%s:t1:%s:%s" % (model, variant, group), longer)
                 if not s["pairs"]:
                     continue
                 scored = [pid for pid in ids if t1_calls(judged, variant, pid)]
@@ -215,7 +264,7 @@ def score(pairs, rows, per_pair, labels, works):
                                verdict=verdict(s["accuracy"], s["ci_low"], b), transfer_bar=tb,
                                transfer_baseline=tb_name,
                                transfer_verdict=verdict(s["accuracy"], s["ci_low"], tb)))
-            s = t2_summary(judged, ids, "%s:t2:%s" % (model, group))
+            s = t2_summary(judged, ids, "%s:t2:%s" % (model, group), longer)
             if s["pairs"]:
                 t2.append(dict(s, model=model, kind=kind, group=group))
         for author in collections.OrderedDict((p["author"], 1) for p in pairs):
@@ -236,7 +285,7 @@ def score(pairs, rows, per_pair, labels, works):
             row["probe_work"] = probe[0]["named_work"] if probe else ""
             row["author_named"] = int(recog[pid][0]) if pid in recog else ""
             per.append(row)
-    return t1, t2, rec, per
+    return t1, t2, rec, per, partial
 
 
 def write_csv(path, rows, fields):
@@ -255,7 +304,7 @@ def verdict(acc, lo, b):
     return "not above"
 
 
-def summary(pairs, t1, t2, rec, per_pair, labels, details):
+def summary(pairs, t1, t2, rec, per_pair, labels, details, partial=()):
     lines = ["# Results summary", "",
              "Written by `src/score.py` from `data/pairs/pairs.jsonl`, `results/judgments.csv` and the "
              "baselines (`src/baselines.py`). Do not edit by hand. Percentages are per pair: each pair is shown "
@@ -287,8 +336,12 @@ def summary(pairs, t1, t2, rec, per_pair, labels, details):
     models = sorted(set(r["model"] for r in t1))
     lines += ["Change types are set by length (a cut loses words on balance, an expansion gains them), so on "
               "those pairs the length rule is right by construction and the bar is 100%.", ""]
+    if partial:
+        lines += ["Not scored, because their T1 judgments do not cover every pair: " + "; ".join(
+            "%s (%d of %d pairs)" % (m, n, len(pairs)) for m, n in partial) +
+            ". Their replies stay in `results/judgments.csv`.", ""]
     if not models:
-        lines += ["No model has been run yet.", ""]
+        lines += ["No model has been scored yet.", ""]
         return "\n".join(lines)
     for model in models:
         lines += ["## %s" % model, "", "### T1, direction", "",
@@ -316,13 +369,30 @@ def summary(pairs, t1, t2, rec, per_pair, labels, details):
             lines.append("| %s | %d | %s | %s | %s | %s |" % (label, a["pairs"], " | ".join(cells), pct(a["both_orders"]),
                                                            pct(a["picks_a"]), a["unanswered"]))
         lines.append("")
+        lines += ["### T1, position and length", "",
+                  "A model that answers by position gives the same letter in both orders, so it never picks the "
+                  "same version twice. \"Same version\" is the share of pairs where it did; \"later, of those\" is "
+                  "how often that version was the later one. \"Picks the longer\" counts answered calls on pairs "
+                  "whose versions differ in length (chance 50%).", "",
+                  "| Group | Pairs | Same version, `text` | Later, of those | Picks the longer, `text` | "
+                  "Same version, `text_levelled` | Later, of those | Picks the longer, `text_levelled` |",
+                  "|---|---|---|---|---|---|---|---|"]
+        for kind, group in [("author", a) for a in authors] + [("all", "all pairs")]:
+            a, b = keyed.get((kind, group, "text")), keyed.get((kind, group, "levelled"))
+            if not a or not b:
+                continue
+            lines.append("| %s | %d | %s |" % (group, a["pairs"], " | ".join(
+                "%s | %s | %s" % (pct(r["decided"]), pct(r["later_when_decided"]), pct(r["picks_longer"]))
+                for r in (a, b))))
+        lines.append("")
         lines += ["### T2, preference", "", "| Group | Pairs | Prefers the later version | Later in both orders | "
-                  "Earlier in both orders | Picks A | No answer |", "|---|---|---|---|---|---|---|"]
+                  "Earlier in both orders | Picks A | Picks the longer | No answer |", "|---|---|---|---|---|---|---|---|"]
         for r in [r for r in t2 if r["model"] == model and r["kind"] in ("author", "all", "change_type")]:
             label = r["group"] if r["kind"] != "change_type" else "change type: " + r["group"]
-            lines.append("| %s | %d | %s [%s, %s] | %s | %s | %s | %d |" % (
+            lines.append("| %s | %d | %s [%s, %s] | %s | %s | %s | %s | %d |" % (
                 label, r["pairs"], pct(r["prefers_later"]), pct(r["ci_low"]), pct(r["ci_high"]),
-                pct(r["later_both_orders"]), pct(r["earlier_both_orders"]), pct(r["picks_a"]), r["unanswered"]))
+                pct(r["later_both_orders"]), pct(r["earlier_both_orders"]), pct(r["picks_a"]),
+                pct(r["picks_longer"]), r["unanswered"]))
         lines.append("")
         lines += ["### Recognition probe", "", "| Author | Pairs | Author named | Work named |", "|---|---|---|---|"]
         for r in [r for r in rec if r["model"] == model]:
@@ -332,9 +402,10 @@ def summary(pairs, t1, t2, rec, per_pair, labels, details):
 
 
 T1_FIELDS = ["model", "variant", "kind", "group", "pairs", "accuracy", "ci_low", "ci_high", "both_orders", "picks_a",
-             "unanswered", "bar", "bar_baseline", "verdict", "transfer_bar", "transfer_baseline", "transfer_verdict"]
+             "unanswered", "decided", "later_when_decided", "picks_longer", "bar", "bar_baseline", "verdict",
+             "transfer_bar", "transfer_baseline", "transfer_verdict"]
 T2_FIELDS = ["model", "kind", "group", "pairs", "prefers_later", "ci_low", "ci_high", "later_both_orders",
-             "earlier_both_orders", "picks_a", "unanswered"]
+             "earlier_both_orders", "picks_a", "picks_longer", "unanswered"]
 REC_FIELDS = ["model", "author", "pairs", "author_named", "work_named"]
 
 
@@ -354,7 +425,7 @@ def main(argv=None):
     stray = sorted(set(r["pair_id"] for r in rows) - known)
     if stray:
         raise SystemExit("judgments for pairs not in %s, e.g. %s" % (os.path.relpath(args.pairs, ROOT), stray[0]))
-    t1, t2, rec, per = score(pairs, rows, per_pair, labels, works)
+    t1, t2, rec, per, partial = score(pairs, rows, per_pair, labels, works)
     write_csv(os.path.join(args.results, "scores_t1.csv"), t1, T1_FIELDS)
     write_csv(os.path.join(args.results, "scores_t2.csv"), t2, T2_FIELDS)
     write_csv(os.path.join(args.results, "recognition.csv"), rec, REC_FIELDS)
@@ -362,7 +433,7 @@ def main(argv=None):
                                                    (("t1", "text"), ("t1", "levelled"), ("t2", "text"))
                                                    for o in ORDERS] + ["probe_author", "probe_work", "author_named"]
     write_csv(os.path.join(args.results, "per_pair.csv"), per, per_fields)
-    text = summary(pairs, t1, t2, rec, per_pair, labels, details)
+    text = summary(pairs, t1, t2, rec, per_pair, labels, details, partial)
     with open(os.path.join(args.results, "summary.md"), "w", encoding="utf-8") as handle:
         handle.write(text + "\n")
     print(text)

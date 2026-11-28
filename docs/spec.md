@@ -315,6 +315,10 @@ bar means beating the cues a model could use without labelled pairs.
    at effort `low`, and only after the owner approves an estimate based on the
    measured replies (about $6.83 by batch before measurement). Then a qualitative
    summary of the T2 reasons.
+   - Under way since 2026-11-28 (`docs/milestone-4-report.md`).
+   - Haiku 5.5 has run on all pairs ($0.07), and its T2 reasons are summarized.
+   - Sonnet 5.5 has run on 8 pairs. Its full batch, measured at $1.48, waits for
+     credit (owner's decision).
 5. **Results page and methods note.** A static page in `site/` and a one-page
    methods note with limitations. The methods note cites the closest existing work
    listed in `docs/prior-art.md` and compares the T2 result with it.

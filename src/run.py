@@ -315,8 +315,9 @@ def run_batch(config, backend, calls, todo, cache_dir, run_log, est_args, progre
         entry["failed"] = dict(failed)
         save_batches(cache_dir, batches)
         errors = [backends.APIError("batch", kind, "", False) for kind, n in failed.items() for _ in range(n)]
-        log_end(run_log, config, len(entry["keys"]), answered, errors, tokens_in, tokens_out, True,
-                note="Batch %s collected." % entry["id"])
+        # Its own heading: other runs may have been logged since the batch was submitted.
+        log(run_log, "\n## %s: %s, batch %s collected\n\n" % (_now(), config["name"], entry["id"]))
+        log_end(run_log, config, len(entry["keys"]), answered, errors, tokens_in, tokens_out, True)
         progress("batch %s collected: %d answered, %d not" % (entry["id"], answered, sum(failed.values())))
     if any(not b.get("collected") for b in batches if b["model"] == config["name"]):
         return False

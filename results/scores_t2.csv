@@ -1,1 +1,17 @@
-model,kind,group,pairs,prefers_later,ci_low,ci_high,later_both_orders,earlier_both_orders,picks_a,unanswered
+model,kind,group,pairs,prefers_later,ci_low,ci_high,later_both_orders,earlier_both_orders,picks_a,picks_longer,unanswered
+haiku-5.5,all,all pairs,261,0.5862,0.546,0.6264,0.3257,0.1533,0.4502,0.5502,0
+haiku-5.5,editions,both editions stated,186,0.6371,0.5914,0.6828,0.3763,0.1022,0.4059,0.5304,0
+haiku-5.5,author,Mary Shelley,75,0.6133,0.54,0.6867,0.3333,0.1067,0.4067,0.6167,0
+haiku-5.5,author,Samuel Taylor Coleridge,36,0.6528,0.5556,0.75,0.3889,0.0833,0.5694,0.5909,0
+haiku-5.5,author,Walt Whitman,75,0.6533,0.58,0.72,0.4133,0.1067,0.3267,0.4318,0
+haiku-5.5,author,Henry James,75,0.46,0.38,0.5333,0.2,0.28,0.56,0.5915,0
+haiku-5.5,genre,prose,150,0.5367,0.48,0.59,0.2667,0.1933,0.4833,0.6031,0
+haiku-5.5,genre,poetry,111,0.6532,0.5946,0.7162,0.4054,0.0991,0.4054,0.4716,0
+haiku-5.5,change_type,expansion,47,0.734,0.6489,0.8191,0.5319,0.0638,0.5532,0.734,0
+haiku-5.5,change_type,substitution,249,0.6004,0.5602,0.6406,0.3373,0.1365,0.4498,0.5459,0
+haiku-5.5,change_type,cut,30,0.4667,0.35,0.5833,0.2333,0.3,0.3333,0.5333,0
+haiku-5.5,change_type,reordering,4,0.375,0.125,0.5,0.0,0.25,0.875,0.375,0
+haiku-5.5,fame,not famous,195,0.5615,0.5154,0.6128,0.2974,0.1744,0.4513,0.5512,0
+haiku-5.5,fame,famous,66,0.6591,0.5833,0.7348,0.4091,0.0909,0.447,0.5472,0
+haiku-5.5,recognized,author named by the probe,247,0.581,0.5405,0.6215,0.3198,0.1579,0.4494,0.5457,0
+haiku-5.5,recognized,author not named,14,0.6786,0.5357,0.8214,0.4286,0.0714,0.4643,0.6364,0

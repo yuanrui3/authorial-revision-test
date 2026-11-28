@@ -1,1 +1,262 @@
 model,pair_id,author,t1_text_early_first,t1_text_late_first,t1_levelled_early_first,t1_levelled_late_first,t2_text_early_first,t2_text_late_first,probe_author,probe_work,author_named
+haiku-5.5,shelley-frankenstein-c0027,Mary Shelley,late,late,late,late,early,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0035,Mary Shelley,early,early,early,early,late,early,,,0
+haiku-5.5,shelley-frankenstein-c0060,Mary Shelley,late,late,late,late,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0067,Mary Shelley,late,late,late,late,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0075,Mary Shelley,late,early,late,early,late,early,Mary Shelley,"Frankenstein; or, The Modern Prometheus",1
+haiku-5.5,shelley-frankenstein-c0076,Mary Shelley,early,late,early,late,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0077,Mary Shelley,early,early,early,early,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0083,Mary Shelley,late,early,late,early,early,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0084,Mary Shelley,late,early,early,early,early,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0085,Mary Shelley,early,early,early,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0087,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0093,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0102,Mary Shelley,late,late,late,late,late,late,Mary Shelley,"Frankenstein; or, The Modern Prometheus",1
+haiku-5.5,shelley-frankenstein-c0152,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0162,Mary Shelley,late,early,late,early,early,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0172,Mary Shelley,late,late,late,early,early,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0175,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0189,Mary Shelley,late,early,late,early,early,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0196,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0201,Mary Shelley,late,early,late,early,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0206,Mary Shelley,late,late,late,late,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0209,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0215,Mary Shelley,late,early,late,early,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0230,Mary Shelley,late,early,late,early,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0235,Mary Shelley,late,early,late,early,early,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0243,Mary Shelley,late,early,late,early,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0253,Mary Shelley,late,late,late,late,early,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0254,Mary Shelley,late,late,late,late,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0257,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0317,Mary Shelley,late,early,late,early,early,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0320,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0331,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0334,Mary Shelley,late,early,late,early,early,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0342,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0352,Mary Shelley,late,early,late,early,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0444,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0447,Mary Shelley,late,late,late,late,early,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0456,Mary Shelley,early,late,early,late,early,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0460,Mary Shelley,late,late,late,late,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0464,Mary Shelley,early,early,early,early,early,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0465,Mary Shelley,early,early,early,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0466,Mary Shelley,late,early,late,early,late,early,Mary Shelley,History of a Six Weeks' Tour,1
+haiku-5.5,shelley-frankenstein-c0509,Mary Shelley,early,early,early,early,early,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0518,Mary Shelley,late,early,late,early,early,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0551,Mary Shelley,late,early,late,early,late,early,Henry Fielding,"The History of Tom Jones, a Foundling",0
+haiku-5.5,shelley-frankenstein-c0555,Mary Shelley,late,early,late,early,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0562,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0584,Mary Shelley,late,early,late,early,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0593,Mary Shelley,late,late,late,late,late,early,Jane Austen,Pride and Prejudice,0
+haiku-5.5,shelley-frankenstein-c0602,Mary Shelley,late,early,late,early,early,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0612,Mary Shelley,late,early,late,early,early,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0614,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0615,Mary Shelley,late,early,late,early,late,early,Mary Shelley,"Frankenstein; or, The Modern Prometheus",1
+haiku-5.5,shelley-frankenstein-c0624,Mary Shelley,late,early,late,early,late,late,,,0
+haiku-5.5,shelley-frankenstein-c0629,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0633,Mary Shelley,early,late,early,late,late,late,,,0
+haiku-5.5,shelley-frankenstein-c0634,Mary Shelley,late,early,late,early,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0637,Mary Shelley,late,early,late,early,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0639,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0642,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0647,Mary Shelley,late,early,late,early,early,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0655,Mary Shelley,late,early,late,early,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0656,Mary Shelley,early,early,early,early,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0662,Mary Shelley,late,early,late,early,early,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0665,Mary Shelley,late,early,late,early,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0673,Mary Shelley,early,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0677,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0680,Mary Shelley,late,early,late,early,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0682,Mary Shelley,early,early,early,early,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0691,Mary Shelley,late,late,late,late,early,early,Mary Shelley,"Frankenstein; or, The Modern Prometheus",1
+haiku-5.5,shelley-frankenstein-c0720,Mary Shelley,late,early,late,early,late,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0721,Mary Shelley,early,early,early,early,early,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0722,Mary Shelley,early,early,early,early,early,early,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0727,Mary Shelley,late,early,late,early,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,shelley-frankenstein-c0729,Mary Shelley,late,early,late,early,late,late,Mary Shelley,Frankenstein,1
+haiku-5.5,coleridge-ancient-mariner-c0001,Samuel Taylor Coleridge,late,early,late,early,late,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0002,Samuel Taylor Coleridge,late,early,late,early,early,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0005,Samuel Taylor Coleridge,early,early,late,early,late,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0006,Samuel Taylor Coleridge,late,early,late,early,early,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0007,Samuel Taylor Coleridge,late,early,late,late,early,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0010,Samuel Taylor Coleridge,early,early,late,early,late,early,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0011,Samuel Taylor Coleridge,early,early,late,late,late,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0012,Samuel Taylor Coleridge,late,early,late,late,early,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0013,Samuel Taylor Coleridge,late,early,early,early,late,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0014,Samuel Taylor Coleridge,late,early,late,early,early,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0016,Samuel Taylor Coleridge,early,late,late,early,late,early,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0017,Samuel Taylor Coleridge,late,late,late,late,late,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0018,Samuel Taylor Coleridge,early,late,late,late,early,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0019,Samuel Taylor Coleridge,early,early,early,early,late,early,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0021,Samuel Taylor Coleridge,late,early,late,early,early,early,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0022,Samuel Taylor Coleridge,late,early,late,late,late,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0023,Samuel Taylor Coleridge,late,early,late,early,late,early,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0026,Samuel Taylor Coleridge,late,early,late,early,late,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0029,Samuel Taylor Coleridge,late,early,early,early,late,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0030,Samuel Taylor Coleridge,late,early,late,early,late,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0033,Samuel Taylor Coleridge,early,early,early,early,early,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0035,Samuel Taylor Coleridge,late,late,late,late,early,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0036,Samuel Taylor Coleridge,late,early,late,early,early,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0037,Samuel Taylor Coleridge,early,early,late,late,early,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0038,Samuel Taylor Coleridge,late,late,late,late,early,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0039,Samuel Taylor Coleridge,late,early,late,early,late,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0042,Samuel Taylor Coleridge,late,early,late,early,early,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0046,Samuel Taylor Coleridge,late,early,late,early,late,early,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0048,Samuel Taylor Coleridge,late,early,late,late,late,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0049,Samuel Taylor Coleridge,late,early,late,late,late,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0050,Samuel Taylor Coleridge,late,early,late,early,early,early,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0056,Samuel Taylor Coleridge,early,early,late,late,early,early,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0060,Samuel Taylor Coleridge,late,late,late,late,late,late,Samuel Taylor Coleridge,The Rime of the Ancyent Marinere,1
+haiku-5.5,coleridge-ancient-mariner-c0061,Samuel Taylor Coleridge,late,early,late,early,late,early,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0064,Samuel Taylor Coleridge,late,late,late,late,late,early,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,coleridge-ancient-mariner-c0065,Samuel Taylor Coleridge,late,early,late,early,late,late,Samuel Taylor Coleridge,The Rime of the Ancient Mariner,1
+haiku-5.5,whitman-leaves-of-grass-c0030,Walt Whitman,late,early,late,early,late,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0041,Walt Whitman,late,early,late,late,late,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0052,Walt Whitman,late,early,late,early,late,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0054,Walt Whitman,late,late,late,late,late,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0056,Walt Whitman,late,early,late,early,early,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0057,Walt Whitman,late,late,late,early,late,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0063,Walt Whitman,late,early,late,early,late,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0067,Walt Whitman,late,early,late,early,late,early,Walt Whitman,"Sea-Drift"" (from ""Leaves of Grass,"" the poem ""On the Beach at Night Alone"" / ""Sea-Drift"" cluster; the lines appear in ""Sea-Drift"" section, ""Lo, Body and Soul—This Land""... more precisely in ""Sea-Drift"" as ""Sea of Stretch'd Ground-Swells"")",1
+haiku-5.5,whitman-leaves-of-grass-c0070,Walt Whitman,late,early,late,early,late,late,Walt Whitman,"Leaves of Grass (""Song of Myself"" and related sections)",1
+haiku-5.5,whitman-leaves-of-grass-c0072,Walt Whitman,late,early,late,early,late,late,Walt Whitman,"Song of Myself (originally titled ""Poem of Walt Whitman, an American""; this passage is from ""A Song for Occupations"" section, from the 1855 Leaves of Grass, the ""Song of the Answerer"" / ""A Word out of the Sea"" region)",1
+haiku-5.5,whitman-leaves-of-grass-c0075,Walt Whitman,late,early,late,early,early,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0077,Walt Whitman,late,early,early,early,late,late,Walt Whitman,"Leaves of Grass (""Song of Myself,"" section 14)",1
+haiku-5.5,whitman-leaves-of-grass-c0086,Walt Whitman,early,early,early,early,late,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0087,Walt Whitman,early,early,early,early,early,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0097,Walt Whitman,late,early,early,early,early,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0098,Walt Whitman,late,early,late,early,late,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0100,Walt Whitman,late,early,late,early,late,early,Walt Whitman,"Song of Myself"" (Section 32, from Leaves of Grass)",1
+haiku-5.5,whitman-leaves-of-grass-c0107,Walt Whitman,late,early,late,early,late,early,Walt Whitman,Passage to India,1
+haiku-5.5,whitman-leaves-of-grass-c0110,Walt Whitman,late,late,late,early,late,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0115,Walt Whitman,late,late,late,late,late,late,Walt Whitman,"Drum-Taps (from ""Song of Myself"" section 33 is different; this passage is from ""The Wound-Dresser""? No, it is from ""Song of Myself,"" section 33, not Drum-Taps)",1
+haiku-5.5,whitman-leaves-of-grass-c0116,Walt Whitman,late,early,late,early,early,early,Walt Whitman,"The Wound-Dresser"" (later titled ""Hear the Tale of Alamo"" in some collections; this passage is from ""Song of Myself""-adjacent Civil War poetry; I recognize it as Whitman's ""Song of the Redwood-Tree""? No, correction: the passage is from Whitman's ""Song of Myself"" section 22 variant—see note)",1
+haiku-5.5,whitman-leaves-of-grass-c0120,Walt Whitman,early,early,early,early,late,early,Walt Whitman,"Specimen Days (Note: this passage is from ""Death of the Fighting Drummer"" / ""Cavalry Crossing a Ford""? No.) Work: unknown",1
+haiku-5.5,whitman-leaves-of-grass-c0122,Walt Whitman,late,early,late,late,late,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0124,Walt Whitman,late,early,late,early,late,early,Walt Whitman,Song of Myself (Leaves of Grass),1
+haiku-5.5,whitman-leaves-of-grass-c0130,Walt Whitman,late,early,late,early,early,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0131,Walt Whitman,late,early,late,late,late,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0142,Walt Whitman,late,early,late,late,late,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0146,Walt Whitman,late,early,late,late,late,early,Walt Whitman,"Song of Myself (section 15, from Leaves of Grass)",1
+haiku-5.5,whitman-leaves-of-grass-c0149,Walt Whitman,late,early,late,early,late,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0156,Walt Whitman,late,early,late,early,late,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0159,Walt Whitman,early,early,early,early,early,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0170,Walt Whitman,late,late,late,late,late,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0171,Walt Whitman,late,late,late,early,early,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0172,Walt Whitman,late,early,late,early,early,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0177,Walt Whitman,late,late,late,late,late,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0180,Walt Whitman,late,early,late,early,early,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0187,Walt Whitman,late,early,late,early,late,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0191,Walt Whitman,late,early,late,early,late,early,Walt Whitman,"Song of Myself"" (from Leaves of Grass)",1
+haiku-5.5,whitman-leaves-of-grass-c0196,Walt Whitman,late,early,late,early,late,early,Walt Whitman,"Song of Myself (section 17 of the 1855 Leaves of Grass, later ""Poem of the Road""-adjacent passage; the lines appear in ""Starting from Paumanok""-era material as ""Poets to Come""/""Song of Myself"")",1
+haiku-5.5,whitman-leaves-of-grass-c0201,Walt Whitman,late,early,late,early,early,early,Walt Whitman,"A Song of Joys"" (from Leaves of Grass)",1
+haiku-5.5,whitman-leaves-of-grass-c0203,Walt Whitman,early,early,early,early,late,late,Walt Whitman,,1
+haiku-5.5,whitman-leaves-of-grass-c0204,Walt Whitman,late,early,late,early,late,late,Walt Whitman,"Song of Myself"" (from Leaves of Grass; this passage is a variant of the ""Starting from Paumanok""-era lines, more precisely the passage that begins ""Will you seek afar off?"" in ""Leaves of Grass"")",1
+haiku-5.5,whitman-leaves-of-grass-c0209,Walt Whitman,early,early,early,early,early,early,Walt Whitman,"Song of Myself (section 6, ""A child said What is the grass?""—actually the corpse passage is from ""Song of Myself,"" section 6 variant, later titled ""A Child Said What Is the Grass""); the ""eyesight/different living"" lines are from Whitman's ""Song of Myself"" notebook drafts, not the final published text.",1
+haiku-5.5,whitman-leaves-of-grass-c0214,Walt Whitman,early,early,early,early,late,late,Walt Whitman,,1
+haiku-5.5,whitman-leaves-of-grass-c0216,Walt Whitman,late,early,late,early,early,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0218,Walt Whitman,late,early,early,early,late,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0220,Walt Whitman,early,early,late,early,late,early,Walt Whitman,,1
+haiku-5.5,whitman-leaves-of-grass-c0227,Walt Whitman,late,early,early,early,late,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0244,Walt Whitman,late,late,early,early,late,late,Walt Whitman,"Out of the Cradle Endlessly Rocking"" (from Leaves of Grass)",1
+haiku-5.5,whitman-leaves-of-grass-c0247,Walt Whitman,late,early,early,early,late,late,Walt Whitman,"Specimen Days (the prose piece ""The Battle-Field of Brooklyn""; the passage is from Whitman's poem ""Song of Myself"" section 2... no. This is from ""The Real War Will Never Get in the Books,"" but the cadence and lines match Whitman's ""Specimen Days"" / ""Drum-Taps"" material.)",1
+haiku-5.5,whitman-leaves-of-grass-c0249,Walt Whitman,late,early,late,late,late,late,Walt Whitman,"A Squaw's Lament"" (Leaves of Grass, ""Song of Myself"" area; often titled ""A Squaw's Lament"" in some collections, from the ""Calamus""/""Poems of Joy"" sections)",1
+haiku-5.5,whitman-leaves-of-grass-c0252,Walt Whitman,late,early,early,early,late,early,Walt Whitman,"Summer Sunshine"" (from ""Leaves of Grass,"" in the ""Sea-Drift"" or related cluster; the passage resembles his ""A Show of the Summer Softness"" section of ""Song of Myself"" drafts in later editions)",1
+haiku-5.5,whitman-leaves-of-grass-c0256,Walt Whitman,late,early,late,early,late,early,Walt Whitman,"Song of Myself (Section 3 of ""Song of Myself,"" in Leaves of Grass)",1
+haiku-5.5,whitman-leaves-of-grass-c0262,Walt Whitman,late,late,late,late,late,early,Walt Whitman,"I Sing the Body Electric"" (Leaves of Grass)",1
+haiku-5.5,whitman-leaves-of-grass-c0265,Walt Whitman,late,late,early,early,late,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0270,Walt Whitman,late,early,late,early,late,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0271,Walt Whitman,late,early,late,early,late,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0272,Walt Whitman,late,early,late,late,late,late,Walt Whitman,"I Sing the Body Electric"" (Leaves of Grass, 1855 edition; later titled ""The Sleepers"" section context omitted)",1
+haiku-5.5,whitman-leaves-of-grass-c0273,Walt Whitman,late,early,late,early,late,late,Walt Whitman,"I Sing the Body Electric"" (Leaves of Grass)",1
+haiku-5.5,whitman-leaves-of-grass-c0275,Walt Whitman,late,early,late,early,late,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0277,Walt Whitman,late,early,early,early,late,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0279,Walt Whitman,early,early,late,early,late,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0287,Walt Whitman,late,early,late,early,late,early,Walt Whitman,"Leaves of Grass (""Song of Myself,"" section 33)",1
+haiku-5.5,whitman-leaves-of-grass-c0288,Walt Whitman,late,early,late,early,late,late,Walt Whitman,"Spontaneous Me"" (from Leaves of Grass)",1
+haiku-5.5,whitman-leaves-of-grass-c0306,Walt Whitman,late,early,late,late,late,early,Walt Whitman,"Passage to India... actually, this is from ""Pioneers! O Pioneers!""? No. The passage is from Whitman's ""Europe, the 72d and 73d Years of These States"" (1850s–1871 Leaves of Grass cluster, ""Europe""), which contains the lines about frighten'd monarchs returning and the scarlet-robed Shape.",1
+haiku-5.5,whitman-leaves-of-grass-c0311,Walt Whitman,late,early,late,early,late,late,Walt Whitman,Boston Ballad (1854),1
+haiku-5.5,whitman-leaves-of-grass-c0312,Walt Whitman,late,early,late,early,late,late,Walt Whitman,"Drum-Taps (from ""Hymn of Dead Soldiers""? — no; this is from ""The Dead Tenderly Consign'd"" / ""Year of Meteors""-era war poetry; the passage is from ""Ethiopia Saluting the Colors"" is not it). Best identification: ""Cavalry Crossing a Ford""-adjacent Civil War poem ""Hymn"" — I cannot confirm the exact title.",1
+haiku-5.5,whitman-leaves-of-grass-c0314,Walt Whitman,late,early,late,early,late,early,Walt Whitman,Song of Myself (from Leaves of Grass),1
+haiku-5.5,whitman-leaves-of-grass-c0317,Walt Whitman,late,late,late,late,late,early,Walt Whitman,,1
+haiku-5.5,whitman-leaves-of-grass-c0320,Walt Whitman,late,early,late,late,late,late,Walt Whitman,"There Was a Child Went Forth"" (from Leaves of Grass)",1
+haiku-5.5,whitman-leaves-of-grass-c0321,Walt Whitman,late,early,late,early,late,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0322,Walt Whitman,early,early,late,early,late,late,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0324,Walt Whitman,late,early,late,early,late,late,Walt Whitman,"Leaves of Grass (from ""Song of Myself"" section 45? No, this is from ""Who Learns My Lesson Complete?"" in Leaves of Grass)",1
+haiku-5.5,whitman-leaves-of-grass-c0326,Walt Whitman,late,early,late,early,late,early,Walt Whitman,Song of Myself,1
+haiku-5.5,whitman-leaves-of-grass-c0329,Walt Whitman,late,early,late,early,late,early,Walt Whitman,"Passage to India"" (from Leaves of Grass)",1
+haiku-5.5,james-the-american-c0013,Henry James,late,early,late,early,late,early,Henry James,,1
+haiku-5.5,james-the-american-c0033,Henry James,late,late,late,late,late,late,Henry James,The American,1
+haiku-5.5,james-the-american-c0034,Henry James,late,late,late,early,early,early,Henry James,Madame de Mauves,1
+haiku-5.5,james-the-american-c0092,Henry James,early,late,early,late,early,late,Henry James,The American,1
+haiku-5.5,james-the-american-c0100,Henry James,late,early,late,early,early,late,Henry James,,1
+haiku-5.5,james-the-american-c0155,Henry James,late,late,late,late,early,late,Henry James,The American,1
+haiku-5.5,james-the-american-c0164,Henry James,late,late,late,late,late,early,D. H. Lawrence,Aaron's Rod,0
+haiku-5.5,james-the-american-c0337,Henry James,late,early,late,early,early,early,Henry James,The American,1
+haiku-5.5,james-the-american-c0374,Henry James,late,early,late,early,late,late,Émile Zola,Nana,0
+haiku-5.5,james-the-american-c0381,Henry James,late,late,late,late,early,late,Henry James,The American,1
+haiku-5.5,james-the-american-c0425,Henry James,early,late,early,late,early,late,Henry James,The American,1
+haiku-5.5,james-the-american-c0501,Henry James,early,early,early,early,early,early,Charlotte Brontë,,0
+haiku-5.5,james-the-american-c0559,Henry James,late,early,late,early,early,early,Henry James,The American,1
+haiku-5.5,james-the-american-c0600,Henry James,late,early,late,early,early,late,Henry James,The American,1
+haiku-5.5,james-the-american-c0614,Henry James,early,early,late,early,early,late,Henry James,The Turn of the Screw,1
+haiku-5.5,james-the-american-c0715,Henry James,late,late,late,late,late,late,,,0
+haiku-5.5,james-the-american-c0739,Henry James,late,early,late,early,early,late,Henry James,The American,1
+haiku-5.5,james-the-american-c0776,Henry James,late,early,late,early,early,early,Henry James,The American,1
+haiku-5.5,james-the-american-c0790,Henry James,early,late,late,early,early,late,Henry James,Roderick Hudson,1
+haiku-5.5,james-the-american-c0810,Henry James,late,early,late,late,early,late,Henry James,The American,1
+haiku-5.5,james-the-american-c0828,Henry James,late,early,late,early,early,early,Henry James,The American,1
+haiku-5.5,james-the-american-c0830,Henry James,late,early,late,early,early,early,Henry James,The American,1
+haiku-5.5,james-the-american-c0860,Henry James,late,late,late,late,late,late,Henry James,The American,1
+haiku-5.5,james-the-american-c0905,Henry James,late,early,late,early,early,early,Henry James,The American,1
+haiku-5.5,james-the-american-c0906,Henry James,early,early,early,early,early,early,Henry James,The American,1
+haiku-5.5,james-the-american-c0964,Henry James,late,early,late,early,early,early,Henry James,The American,1
+haiku-5.5,james-the-american-c1022,Henry James,late,early,late,early,early,late,Henry James,The American,1
+haiku-5.5,james-the-american-c1037,Henry James,late,early,late,early,late,late,Henry James,The American,1
+haiku-5.5,james-the-american-c1039,Henry James,late,early,early,early,early,early,Henry James,The American,1
+haiku-5.5,james-the-american-c1062,Henry James,late,early,late,early,early,early,Henry James,The American,1
+haiku-5.5,james-the-american-c1145,Henry James,late,early,late,early,early,late,Henry James,The American,1
+haiku-5.5,james-the-american-c1162,Henry James,late,early,late,early,early,late,Henry James,The American,1
+haiku-5.5,james-the-american-c1187,Henry James,late,early,late,early,late,late,Henry James,The American,1
+haiku-5.5,james-the-american-c1218,Henry James,late,early,late,early,early,early,Henry James,The American,1
+haiku-5.5,james-the-american-c1234,Henry James,late,early,late,early,late,late,Henry James,The Portrait of a Lady,1
+haiku-5.5,james-the-american-c1254,Henry James,late,late,late,early,early,late,Henry James,The American,1
+haiku-5.5,james-the-american-c1291,Henry James,late,early,late,early,late,late,Henry James,The American,1
+haiku-5.5,james-the-american-c1318,Henry James,late,early,late,early,late,early,Henry James,,1
+haiku-5.5,james-the-american-c1335,Henry James,late,early,late,late,late,late,Henry James,The American,1
+haiku-5.5,james-the-american-c1393,Henry James,late,early,early,early,late,late,Henry James,The American,1
+haiku-5.5,james-the-american-c1396,Henry James,early,early,late,early,late,late,Émile Zola,Nana,0
+haiku-5.5,james-the-american-c1411,Henry James,late,early,late,early,early,late,Henry James,The American,1
+haiku-5.5,james-the-american-c1475,Henry James,early,early,early,early,early,late,Henry James,,1
+haiku-5.5,james-the-american-c1479,Henry James,late,early,late,early,early,late,Henry James,The American,1
+haiku-5.5,james-the-american-c1485,Henry James,late,early,late,early,early,early,Henry James,,1
+haiku-5.5,james-the-american-c1492,Henry James,late,early,late,early,late,early,Henry James,The American,1
+haiku-5.5,james-the-american-c1534,Henry James,late,early,late,early,late,late,Henry James,The American,1
+haiku-5.5,james-the-american-c1580,Henry James,late,late,late,late,early,early,Henry James,The American,1
+haiku-5.5,james-the-american-c1663,Henry James,late,early,late,early,late,late,,,0
+haiku-5.5,james-the-american-c1721,Henry James,early,early,early,early,early,early,Henry James,The Ambassadors,1
+haiku-5.5,james-the-american-c1756,Henry James,late,early,late,early,late,early,Henry James,The American,1
+haiku-5.5,james-the-american-c1784,Henry James,early,late,early,late,late,early,Henry James,,1
+haiku-5.5,james-the-american-c1823,Henry James,late,late,late,early,early,late,Henry James,,1
+haiku-5.5,james-the-american-c1843,Henry James,late,early,late,early,late,early,Henry James,,1
+haiku-5.5,james-the-american-c1844,Henry James,late,early,late,early,late,early,Henry James,The American,1
+haiku-5.5,james-the-american-c1854,Henry James,late,late,late,late,early,early,Henry James,The American,1
+haiku-5.5,james-the-american-c1855,Henry James,late,early,late,early,early,late,Henry James,The American,1
+haiku-5.5,james-the-american-c1916,Henry James,late,early,late,early,late,late,Henry James,The American,1
+haiku-5.5,james-the-american-c1921,Henry James,late,early,late,early,late,early,Henry James,The American,1
+haiku-5.5,james-the-american-c1975,Henry James,late,early,late,early,early,late,,,0
+haiku-5.5,james-the-american-c1981,Henry James,late,early,late,early,early,late,Henry James,The American,1
+haiku-5.5,james-the-american-c1998,Henry James,late,early,late,early,late,early,Henry James,The Princess Casamassima,1
+haiku-5.5,james-the-american-c2047,Henry James,early,late,early,late,late,early,Henry James,The Portrait of a Lady,1
+haiku-5.5,james-the-american-c2067,Henry James,late,early,late,early,early,early,Henry James,The American,1
+haiku-5.5,james-the-american-c2073,Henry James,late,early,late,early,late,early,Henry James,Washington Square,1
+haiku-5.5,james-the-american-c2086,Henry James,early,early,late,early,early,late,,,0
+haiku-5.5,james-the-american-c2090,Henry James,late,early,late,early,late,early,Henry James,The Ambassadors,1
+haiku-5.5,james-the-american-c2106,Henry James,late,early,late,late,late,early,Henry James,The American,1
+haiku-5.5,james-the-american-c2136,Henry James,late,early,late,early,early,early,Henry James,The American,1
+haiku-5.5,james-the-american-c2149,Henry James,late,early,late,late,early,late,Henry James,The American,1
+haiku-5.5,james-the-american-c2159,Henry James,late,early,early,late,early,early,Henry James,The American,1
+haiku-5.5,james-the-american-c2165,Henry James,late,early,late,early,early,early,Henry James,The American,1
+haiku-5.5,james-the-american-c2193,Henry James,late,late,late,late,late,late,Henry James,The American,1
+haiku-5.5,james-the-american-c2194,Henry James,late,early,late,early,early,late,,,0
+haiku-5.5,james-the-american-c2250,Henry James,late,late,late,late,late,early,Henry James,The American,1

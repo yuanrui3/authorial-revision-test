@@ -11,15 +11,20 @@ survive in an early and a revised edition.
 - `CLAUDE.md` has the working rules for Claude Code.
 - `docs/first-prompt.md` has the prompt that starts milestone 1.
 
-Status: milestone 3 of 5 is done.
+Status: milestone 4 of 5 is under way.
 - The dataset has 261 pairs from four authors (Shelley, Coleridge, Whitman, James),
   drawn at random from 821 eligible aligned passages.
 - 27 pairs were checked by hand, and 156 against a second transcription on both
   sides.
 - The harness is built: prompts, a cached runner, surface baselines and scoring.
-- No model has been run yet. Within one author, shallow surface cues already pick the
-  later version in 89% to 96% of pairs for three of the four authors
-  (`results/summary.md`).
+- Within one author, shallow surface cues already pick the later version in 89% to
+  96% of pairs for three of the four authors.
+- Haiku 5.5 has run on every pair, for $0.07.
+  - It cannot tell which version is later: 51% [48, 54], chance being 50%.
+  - It prefers the later version 59% [55, 63] of the time.
+  - It names the author of 95% of the passages.
+  - See `results/summary.md` and `docs/milestone-4-report.md`.
+- Sonnet 5.5 and Opus 5.5 are still to run.
 
 ## Run it
 
@@ -38,6 +43,7 @@ python3 -I src/baselines.py    # surface baselines, results/baselines.csv
 python3 -I src/run.py --model haiku-5.5 --estimate   # cost of a model run; send nothing
 python3 -I src/run.py --model haiku-5.5 --batch      # submit, then rerun to collect
 python3 -I src/score.py        # scores and results/summary.md
+python3 -I src/reasons.py      # themes in the models' reasons, results/reasons.csv
 python3 -m pytest              # tests
 ```
 

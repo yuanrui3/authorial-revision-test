@@ -311,6 +311,9 @@ def test_batch_mode_submits_once_collects_later_and_resubmits_failures(tmp_path)
     assert len(fake.submitted) == 1
     log = (tmp_path / "run_log.md").read_text(encoding="utf-8")
     assert "msgbatch_test" in log and log.count("Estimate before sending") == 2
+    # The collection gets its own heading, so it can't land under another run's entry.
+    collected = log.split("haiku-5.5, batch msgbatch_test collected\n\n")
+    assert len(collected) == 2 and collected[1].startswith("- Done ")
     with open(str(tmp_path / "judgments.csv"), encoding="utf-8") as handle:
         assert len(list(csv.DictReader(handle))) == len(run.plan(PAIRS, models.get("haiku-5.5"))) - 1
 
@@ -388,6 +391,38 @@ def test_scoring_counts_unanswered_calls_as_wrong_and_both_orders():
     assert s["picks_a"] == pytest.approx(1 / 3.0)
 
 
+def test_reason_themes_are_counted_per_author_and_overall():
+    import reasons
+    def row(author, reply, task="t2", answer="A"):
+        return {"model": "m", "task": task, "variant": "text", "author": author, "reply": reply, "answer": answer}
+    rows = [row("X", "A\nTighter rhythm."), row("X", "B\nMore vivid imagery."),
+            row("Y", "A\nThe Whitman cadence."), row("Y", "A\nthe whitman line"),      # lower case: not a name
+            row("Y", "B\nIgnored, no answer.", answer=""), row("Y", "A\nIgnored, probe.", task="probe")]
+    got = dict((r["author"], r) for r in reasons.count(rows))
+    assert got["X"]["replies"] == 2 and got["X"]["concision"] == 0.5 and got["X"]["imagery"] == 0.5
+    assert got["Y"]["replies"] == 2 and got["Y"]["rhythm"] == 0.5 and got["Y"]["names the author or work"] == 0.5
+    assert got["all"]["replies"] == 4 and got["all"]["rhythm"] == 0.5
+
+
+def test_position_bound_answers_never_pick_the_same_version_twice():
+    """Always B: half right, never the same version in both orders. Always the
+    later version: the same version every time, and the longer one here."""
+    def rows(early_first, late_first):
+        return {("t1", "text", "p%d" % i, o): {"correct": str(int(c == "late")), "answer": "A" if c == shown_a else "B",
+                                                "choice": c}
+                for i in range(4) for o, c, shown_a in (("early_first", early_first, "early"),
+                                                         ("late_first", late_first, "late"))}
+    ids = ["p%d" % i for i in range(4)]
+    longer = dict((("text", pid), "late") for pid in ids)
+    always_b = score.t1_summary(rows("late", "early"), "text", ids, "t", longer)
+    assert always_b["accuracy"] == 0.5 and always_b["decided"] == 0.0 and always_b["picks_a"] == 0.0
+    assert always_b["later_when_decided"] != always_b["later_when_decided"]      # nan: nothing decided
+    assert always_b["picks_longer"] == 0.5
+    always_later = score.t1_summary(rows("late", "late"), "text", ids, "t", longer)
+    assert always_later["decided"] == 1.0 and always_later["later_when_decided"] == 1.0
+    assert always_later["picks_longer"] == 1.0
+
+
 def test_score_refuses_baselines_built_from_other_pairs(tmp_path):
     pairs_path = _write_pairs(tmp_path)
     with open(str(tmp_path / "baselines.csv"), "w", encoding="utf-8", newline="") as handle:
@@ -415,11 +450,17 @@ def test_every_t1_score_gets_a_verdict_against_both_bars(tmp_path):
     results = tmp_path / "results"
     results.mkdir()
     baselines.main(["--out", str(results / "baselines.csv"), "--out-pairs", str(results / "baseline_pairs.csv")])
-    run.main(["--model", "fake-longer", "--tasks", "t1", "--per-author", "5", "--judgments", str(tmp_path / "j.csv"),
-              "--cache", str(tmp_path / "cache")], progress=lambda *a: None)
+    for model, extra in (("fake-longer", []), ("fake-a", ["--per-author", "2"])):    # fake-a: a smoke run
+        run.main(["--model", model, "--tasks", "t1", "--judgments", str(tmp_path / "j.csv"),
+                  "--cache", str(tmp_path / "cache")] + extra, progress=lambda *a: None)
     score.main(["--judgments", str(tmp_path / "j.csv"), "--results", str(results)])
     with open(str(results / "scores_t1.csv"), encoding="utf-8") as handle:
         rows = list(csv.DictReader(handle))
     assert rows and all(r["verdict"] and r["transfer_verdict"] for r in rows)
     summary = (results / "summary.md").read_text(encoding="utf-8")
     assert "Against the transfer bar" in summary
+    # A rule that picks the longer version picks it on every pair whose lengths differ.
+    assert all(float(r["picks_longer"]) == 1.0 for r in rows if r["picks_longer"]), rows[0]
+    # A model that covers only some pairs is named with its coverage, not scored.
+    assert set(r["model"] for r in rows) == {"fake-longer"}
+    assert "fake-a (8 of 261 pairs)" in summary and "## fake-a" not in summary

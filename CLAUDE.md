@@ -38,6 +38,7 @@ the rules.
 | `docs/milestone-1-report.md` | What milestone 1 found, and proposed spec changes |
 | `docs/milestone-2-report.md` | What milestone 2 built and found, and proposed spec changes |
 | `docs/milestone-3-report.md` | The harness, the baselines, cost estimates, and decisions for milestone 4 |
+| `docs/milestone-4-report.md` | The runs so far (Haiku 5.5), what they cost, and what the replies show |
 | `data/sources.md` | Source registry with copyright status and terms |
 | `data/raw/` | Downloaded source texts, kept out of git |
 | `data/raw_manifest.json` | Every raw file: URL, checksum, retrieval date, edition, parser |
@@ -47,7 +48,7 @@ the rules.
 | `data/pairs/` | The dataset `pairs.jsonl`; `candidates.jsonl`, `sample.json`, `checks.json` and `transcription_check.json` behind it; the milestone 1 pilot, `pilot.jsonl`, built from `selection.json` |
 | `src/` | Download, alignment, runner and scoring code |
 | `tests/` | Tests; run with `python3 -m pytest` |
-| `results/` | Baselines, model judgments (`judgments.csv`), scores, `summary.md`, the run log; the reply cache `results/cache/` stays out of git |
+| `results/` | Baselines, model judgments (`judgments.csv`), scores, reason themes (`reasons.csv`), `summary.md`, the run log; the reply cache `results/cache/` stays out of git |
 | `site/` | Static results page |
 
 ## Working style
@@ -106,11 +107,30 @@ verdict against both bars. Milestone 4 runs Haiku 5.5 and then Sonnet 5.5 by bat
 with thinking off, once the owner has put an API key in `.env`. Opus 5.5 at low
 effort waits for the owner's approval of its measured estimate.
 
-Next is milestone 4: runs.
+Milestone 4 started on 2026-11-28 (`docs/milestone-4-report.md`).
+- **Haiku 5.5** ran on all 261 pairs for $0.07.
+  - T1 is at chance: 51% [48, 54] on `text`. It answers B in 81% of T1 calls. When it
+    picks the same version in both orders, that version is the later one only 54% of
+    the time.
+  - T2 prefers the later version 59% [55, 63] of the time, except for James.
+  - The probe names the author for 247 of 261 pairs.
+- **Sonnet 5.5** ran only a smoke run of 8 pairs ($0.09). Its full batch is measured at
+  $1.48, and about $0.79 of credit is left. The owner chose Haiku only for now; Sonnet
+  waits for more credit.
+- **The scorer** scores only models that cover every pair. It also measures
+  same-version picks and the length cue. `src/reasons.py` counts the themes in the
+  replies' reasons.
+
+Next: Sonnet 5.5 once credit allows, then Opus 5.5 on approval, then milestone 5.
 
 Rebuild order after any change: `src/candidates.py`, `src/transcheck.py`,
-`src/sample.py`, `src/editioncheck.py`, `src/build.py`, then `src/baselines.py` and
-`src/score.py`. After a model run, only `src/score.py`. The system `python3` has no pytest; run the tests
-with `~/opt/anaconda3/bin/python3 -m pytest`.
+`src/sample.py`, `src/editioncheck.py`, `src/build.py`, then `src/baselines.py`,
+`src/score.py` and `src/reasons.py`. After a model run, only `src/score.py` and
+`src/reasons.py`.
+
+Tests: the system `python3` has no pytest. The tests used to run with
+`~/opt/anaconda3/bin/python3 -m pytest`, but that Python is an Intel build and stopped
+starting by 2026-11-28 (no Rosetta). Until Rosetta or a pytest install is in place,
+they run under a stand-in (milestone 4 report, section 6).
 
 Run scripts that read `data/raw/` with `python3 -I`.
