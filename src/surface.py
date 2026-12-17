@@ -3,7 +3,7 @@
 
 Usage (from the project root):
 
-    python3 -I src/surface.py                     # the 261-pair sample, text as shown
+    python3 -I src/surface.py                     # the sample, text as shown     
     python3 -I src/surface.py --levelled          # the same, spelling levelled
     python3 -I src/surface.py --pairs data/pairs/pilot.jsonl
 

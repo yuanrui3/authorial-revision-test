@@ -1,17 +1,49 @@
 model,kind,group,pairs,prefers_later,ci_low,ci_high,later_both_orders,earlier_both_orders,picks_a,picks_longer,unanswered
-haiku-5.5,all,all pairs,261,0.5862,0.546,0.6264,0.3257,0.1533,0.4502,0.5502,0
-haiku-5.5,editions,both editions stated,186,0.6371,0.5914,0.6828,0.3763,0.1022,0.4059,0.5304,0
+haiku-5.5,all,all pairs,260,0.5865,0.5442,0.6269,0.3269,0.1538,0.4519,0.5505,0
+haiku-5.5,editions,both editions stated,185,0.6378,0.5919,0.6838,0.3784,0.1027,0.4081,0.5306,0
 haiku-5.5,author,Mary Shelley,75,0.6133,0.54,0.6867,0.3333,0.1067,0.4067,0.6167,0
-haiku-5.5,author,Samuel Taylor Coleridge,36,0.6528,0.5556,0.75,0.3889,0.0833,0.5694,0.5909,0
+haiku-5.5,author,Samuel Taylor Coleridge,35,0.6571,0.5571,0.7571,0.4,0.0857,0.5857,0.5952,0
 haiku-5.5,author,Walt Whitman,75,0.6533,0.58,0.72,0.4133,0.1067,0.3267,0.4318,0
-haiku-5.5,author,Henry James,75,0.46,0.38,0.5333,0.2,0.28,0.56,0.5915,0
+haiku-5.5,author,Henry James,75,0.46,0.3867,0.5333,0.2,0.28,0.56,0.5915,0
 haiku-5.5,genre,prose,150,0.5367,0.48,0.59,0.2667,0.1933,0.4833,0.6031,0
-haiku-5.5,genre,poetry,111,0.6532,0.5946,0.7162,0.4054,0.0991,0.4054,0.4716,0
+haiku-5.5,genre,poetry,110,0.6545,0.5955,0.7182,0.4091,0.1,0.4091,0.4713,0
 haiku-5.5,change_type,expansion,47,0.734,0.6489,0.8191,0.5319,0.0638,0.5532,0.734,0
-haiku-5.5,change_type,substitution,249,0.6004,0.5602,0.6406,0.3373,0.1365,0.4498,0.5459,0
+haiku-5.5,change_type,substitution,248,0.6008,0.5605,0.6411,0.3387,0.1371,0.4516,0.5461,0
 haiku-5.5,change_type,cut,30,0.4667,0.35,0.5833,0.2333,0.3,0.3333,0.5333,0
 haiku-5.5,change_type,reordering,4,0.375,0.125,0.5,0.0,0.25,0.875,0.375,0
 haiku-5.5,fame,not famous,195,0.5615,0.5154,0.6128,0.2974,0.1744,0.4513,0.5512,0
-haiku-5.5,fame,famous,66,0.6591,0.5833,0.7348,0.4091,0.0909,0.447,0.5472,0
-haiku-5.5,recognized,author named by the probe,247,0.581,0.5405,0.6215,0.3198,0.1579,0.4494,0.5457,0
-haiku-5.5,recognized,author not named,14,0.6786,0.5357,0.8214,0.4286,0.0714,0.4643,0.6364,0
+haiku-5.5,fame,famous,65,0.6615,0.5846,0.7385,0.4154,0.0923,0.4538,0.5481,0
+haiku-5.5,recognized,author named by the probe,245,0.5816,0.5367,0.6245,0.3224,0.1592,0.4531,0.5461,0
+haiku-5.5,recognized,author not named,15,0.6667,0.5333,0.8333,0.4,0.0667,0.4333,0.625,0
+opus-5.5-low,all,all pairs,260,0.6846,0.6346,0.7327,0.5885,0.2192,0.5269,0.4977,0
+opus-5.5-low,editions,both editions stated,185,0.8162,0.7676,0.8649,0.7405,0.1081,0.5378,0.5306,0
+opus-5.5-low,author,Mary Shelley,75,0.84,0.76,0.9133,0.7867,0.1067,0.5,0.6667,0
+opus-5.5-low,author,Samuel Taylor Coleridge,35,0.9857,0.9571,1.0,0.9714,0.0,0.5143,0.6429,0
+opus-5.5-low,author,Walt Whitman,75,0.7133,0.6267,0.7933,0.5867,0.16,0.5867,0.3712,0
+opus-5.5-low,author,Henry James,75,0.36,0.2733,0.4467,0.2133,0.4933,0.5,0.4296,0
+opus-5.5-low,genre,prose,150,0.6,0.5333,0.67,0.5,0.3,0.5,0.5382,0
+opus-5.5-low,genre,poetry,110,0.8,0.7364,0.8591,0.7091,0.1091,0.5636,0.4368,0
+opus-5.5-low,change_type,expansion,47,0.6277,0.5106,0.7447,0.5106,0.2553,0.5106,0.6277,0
+opus-5.5-low,change_type,substitution,248,0.6774,0.627,0.7298,0.5806,0.2258,0.5242,0.5073,0
+opus-5.5-low,change_type,cut,30,0.7,0.5667,0.8333,0.6,0.2,0.5667,0.3,0
+opus-5.5-low,change_type,reordering,4,0.375,0.0,0.875,0.25,0.5,0.625,0.625,0
+opus-5.5-low,fame,not famous,195,0.641,0.5821,0.7,0.5385,0.2564,0.5154,0.5211,0
+opus-5.5-low,fame,famous,65,0.8154,0.7308,0.8923,0.7385,0.1077,0.5615,0.4231,0
+opus-5.5-low,recognized,author named by the probe,259,0.6873,0.639,0.7375,0.5907,0.2162,0.527,0.4977,0
+opus-5.5-low,recognized,author not named,1,0.0,0.0,0.0,0.0,1.0,0.5,,0
+sonnet-5.5,all,all pairs,260,0.6615,0.6173,0.7038,0.4577,0.1346,0.5423,0.5252,0
+sonnet-5.5,editions,both editions stated,185,0.7378,0.6919,0.7811,0.5622,0.0865,0.5243,0.534,0
+sonnet-5.5,author,Mary Shelley,75,0.7,0.62,0.7733,0.5067,0.1067,0.56,0.6667,0
+sonnet-5.5,author,Samuel Taylor Coleridge,35,0.7429,0.6286,0.8429,0.6,0.1143,0.4143,0.5,0
+sonnet-5.5,author,Walt Whitman,75,0.7733,0.7067,0.84,0.6,0.0533,0.54,0.4242,0
+sonnet-5.5,author,Henry James,75,0.4733,0.4,0.5533,0.2,0.2533,0.5867,0.507,0
+sonnet-5.5,genre,prose,150,0.5867,0.53,0.6433,0.3533,0.18,0.5733,0.5802,0
+sonnet-5.5,genre,poetry,110,0.7636,0.7045,0.8227,0.6,0.0727,0.5,0.4425,0
+sonnet-5.5,change_type,expansion,47,0.6702,0.5532,0.7766,0.5319,0.1915,0.4894,0.6702,0
+sonnet-5.5,change_type,substitution,248,0.6673,0.623,0.7097,0.4597,0.125,0.5383,0.5291,0
+sonnet-5.5,change_type,cut,30,0.6833,0.5333,0.8167,0.5667,0.2,0.55,0.3167,0
+sonnet-5.5,change_type,reordering,4,0.25,0.0,0.5,0.0,0.5,0.5,0.25,0
+sonnet-5.5,fame,not famous,195,0.6333,0.5821,0.6821,0.4205,0.1538,0.5641,0.5482,0
+sonnet-5.5,fame,famous,65,0.7462,0.6692,0.8231,0.5692,0.0769,0.4769,0.4519,0
+sonnet-5.5,recognized,author named by the probe,255,0.6647,0.6196,0.7078,0.4667,0.1373,0.5333,0.5257,0
+sonnet-5.5,recognized,author not named,5,0.5,0.5,0.5,0.0,0.0,1.0,0.5,0

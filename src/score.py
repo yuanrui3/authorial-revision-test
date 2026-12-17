@@ -52,6 +52,7 @@ import collections
 import csv
 import json
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -202,6 +203,38 @@ def t1_summary(judged, variant, ids, label, longer=None):
             "picks_longer": stats.mean(longer_picks)}
 
 
+# A line holding only a letter, perhaps in markdown or after "Answer:" or "Version".
+LONE_LETTER = re.compile(r"(?m)^[\s*_#>]*(?:[Aa]nswer\s*:\s*)?(?:[Vv]ersion\s+)?([AB])[\s*_.:)]*$")
+
+
+def any_line_choice(row):
+    """The version a reply picks if a lone letter on any line counted, not only
+    on the first. A row with a first-line answer keeps it. A reply with lone A
+    and lone B lines, or neither, still has no answer. Used only for the
+    sensitivity line in the summary; the score reads the first line."""
+    if row.get("answer"):
+        return row.get("choice", "")
+    letters = set(LONE_LETTER.findall(row.get("reply", "")))
+    if len(letters) != 1:
+        return ""
+    other = "late" if row["a_is"] == "early" else "early"
+    return row["a_is"] if letters.pop() == "A" else other
+
+
+def any_line_summary(judged, variant, ids, label):
+    scores, recovered = [], 0
+    for pid in ids:
+        calls = t1_calls(judged, variant, pid)
+        if not calls:
+            continue
+        picks = [any_line_choice(r) for r in calls]
+        recovered += sum(1 for r, c in zip(calls, picks) if not r["answer"] and c)
+        scores.append(sum(1.0 for c in picks if c == "late") / 2.0)
+    lo, hi = stats.bootstrap_ci(scores, label)
+    return {"any_line_accuracy": stats.mean(scores), "any_line_ci_low": lo, "any_line_ci_high": hi,
+            "any_line_recovered": recovered}
+
+
 def t2_summary(judged, ids, label, longer=None):
     later, consistent_later, consistent_early, answers, unanswered, longer_picks = [], 0, 0, [], 0, []
     for pid in ids:
@@ -260,10 +293,13 @@ def score(pairs, rows, per_pair, labels, works):
                 scored = [pid for pid in ids if t1_calls(judged, variant, pid)]
                 b, b_name = bar(per_pair, variant, scored)
                 tb, tb_name = bar(per_pair, variant, scored, TRANSFER)
-                t1.append(dict(s, model=model, variant=variant, kind=kind, group=group, bar=b, bar_baseline=b_name,
-                               verdict=verdict(s["accuracy"], s["ci_low"], b), transfer_bar=tb,
-                               transfer_baseline=tb_name,
-                               transfer_verdict=verdict(s["accuracy"], s["ci_low"], tb)))
+                row = dict(s, model=model, variant=variant, kind=kind, group=group, bar=b, bar_baseline=b_name,
+                           verdict=verdict(s["accuracy"], s["ci_low"], b), transfer_bar=tb,
+                           transfer_baseline=tb_name,
+                           transfer_verdict=verdict(s["accuracy"], s["ci_low"], tb))
+                if kind == "all" and s["unanswered"]:
+                    row.update(any_line_summary(judged, variant, ids, "%s:t1-any-line:%s" % (model, variant)))
+                t1.append(row)
             s = t2_summary(judged, ids, "%s:t2:%s" % (model, group), longer)
             if s["pairs"]:
                 t2.append(dict(s, model=model, kind=kind, group=group))
@@ -369,6 +405,15 @@ def summary(pairs, t1, t2, rec, per_pair, labels, details, partial=()):
             lines.append("| %s | %d | %s | %s | %s | %s |" % (label, a["pairs"], " | ".join(cells), pct(a["both_orders"]),
                                                            pct(a["picks_a"]), a["unanswered"]))
         lines.append("")
+        sens = [keyed.get(("all", "all pairs", v)) for v in ("text", "levelled")]
+        if any(r and "any_line_accuracy" in r for r in sens):
+            parts = ["%s on `%s`, %d of its %d unanswered calls given an answer" % (
+                "%s [%s, %s]" % (pct(r["any_line_accuracy"]), pct(r["any_line_ci_low"]), pct(r["any_line_ci_high"])),
+                "text" if r["variant"] == "text" else "text_levelled", r["any_line_recovered"], r["unanswered"])
+                for r in sens if r and "any_line_accuracy" in r]
+            lines += ["Sensitivity, not a score: the scorer reads the letter from a reply's first line only. "
+                      "If a line holding only a letter counted wherever it stood, T1 on all pairs would be " +
+                      "; ".join(parts) + ".", ""]
         lines += ["### T1, position and length", "",
                   "A model that answers by position gives the same letter in both orders, so it never picks the "
                   "same version twice. \"Same version\" is the share of pairs where it did; \"later, of those\" is "
@@ -403,7 +448,8 @@ def summary(pairs, t1, t2, rec, per_pair, labels, details, partial=()):
 
 T1_FIELDS = ["model", "variant", "kind", "group", "pairs", "accuracy", "ci_low", "ci_high", "both_orders", "picks_a",
              "unanswered", "decided", "later_when_decided", "picks_longer", "bar", "bar_baseline", "verdict",
-             "transfer_bar", "transfer_baseline", "transfer_verdict"]
+             "transfer_bar", "transfer_baseline", "transfer_verdict", "any_line_accuracy", "any_line_ci_low",
+             "any_line_ci_high", "any_line_recovered"]
 T2_FIELDS = ["model", "kind", "group", "pairs", "prefers_later", "ci_low", "ci_high", "later_both_orders",
              "earlier_both_orders", "picks_a", "picks_longer", "unanswered"]
 REC_FIELDS = ["model", "author", "pairs", "author_named", "work_named"]

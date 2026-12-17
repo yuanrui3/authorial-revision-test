@@ -39,27 +39,40 @@ THEMES = [
     ("names the author or work", r"Whitman|Coleridge|James|Shelley|Frankenstein|Mariner|Leaves of Grass|"
                                  r"Song of Myself|The American\b", False),
     ("names a year or edition", r"\b1[78]\d\d\b|\b190\d\b|edition", True),
+    # T2 never says that one version is a revision. A T2 reply that speaks of one
+    # treats the preference as a question of which version came later.
+    ("speaks of revision", r"\brevis|\brevamp|\boriginal\b|\b(earlier|later|first|final) "
+                           r"(version|text|reading|draft|edition)", True),
 ]
 TASKS = (("t1", "text"), ("t2", "text"))
-FIELDS = ["model", "task", "variant", "author", "replies"] + [t for t, _, _ in THEMES]
+REVISION = "speaks of revision"
+FIELDS = ["model", "task", "variant", "author", "replies"] + [t for t, _, _ in THEMES] + [
+    "t2_later_if_revision", "t2_later_otherwise"]
 
 
 def count(rows):
     """[{model, task, variant, author, replies, <theme>: share}] for every
-    model, task and author, plus an "all" row per model and task."""
+    model, task and author, plus an "all" row per model and task. T2 rows also
+    give how often a reply preferred the later version when it spoke of
+    revision, and when it did not."""
     compiled = [(name, re.compile(p, re.I if fold else 0)) for name, p, fold in THEMES]
     groups = collections.OrderedDict()
     for r in rows:
         if (r["task"], r["variant"]) not in TASKS or not r["answer"]:
             continue
         for author in (r["author"], "all"):
-            groups.setdefault((r["model"], r["task"], r["variant"], author), []).append(r["reply"])
+            groups.setdefault((r["model"], r["task"], r["variant"], author), []).append((r["reply"], r["choice"]))
     out = []
     for (model, task, variant, author), replies in sorted(groups.items(), key=lambda kv: (
             kv[0][0], kv[0][1], kv[0][3] == "all")):
         row = {"model": model, "task": task, "variant": variant, "author": author, "replies": len(replies)}
         for name, rx in compiled:
-            row[name] = round(sum(1 for text in replies if rx.search(text)) / float(len(replies)), 4)
+            row[name] = round(sum(1 for text, _ in replies if rx.search(text)) / float(len(replies)), 4)
+        if task == "t2":
+            rx = dict(compiled)[REVISION]
+            for field, keep in (("t2_later_if_revision", True), ("t2_later_otherwise", False)):
+                picks = [c for text, c in replies if bool(rx.search(text)) == keep]
+                row[field] = round(sum(1 for c in picks if c == "late") / float(len(picks)), 4) if picks else ""
         out.append(row)
     return out
 

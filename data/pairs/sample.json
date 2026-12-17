@@ -3,7 +3,7 @@
  "seed": 20261122,
  "cap": 75,
  "drawn": "2026-11-22",
- "candidates_sha256": "72e84f49071dcf337731047bc4db391d92bf2ab54b0fa9958f132230daf8a00c",
+ "candidates_sha256": "3b21eba9f1023ce8d90b469b0344587541a2e41cadc46088bff8f667fd967340",
  "works": {
   "shelley-frankenstein": {
    "author": "Mary Shelley",
@@ -97,7 +97,7 @@
   },
   "coleridge-ancient-mariner": {
    "author": "Samuel Taylor Coleridge",
-   "eligible": 36,
+   "eligible": 35,
    "order": [
     "coleridge-ancient-mariner-c0035",
     "coleridge-ancient-mariner-c0018",
@@ -330,7 +330,7 @@
   },
   "james-the-american": {
    "author": "Henry James",
-   "eligible": 524,
+   "eligible": 523,
    "order": [
     "james-the-american-c0164",
     "james-the-american-c1855",
@@ -872,8 +872,10 @@
   "shelley-frankenstein-c0603": "known transcription slip or unresolved reading",
   "shelley-frankenstein-c0005": "known transcription slip or unresolved reading",
   "shelley-frankenstein-c0696": "known transcription slip or unresolved reading",
+  "coleridge-ancient-mariner-c0019": "known transcription slip or unresolved reading",
   "james-the-american-c1082": "known transcription slip or unresolved reading",
   "james-the-american-c0635": "known transcription slip or unresolved reading",
-  "james-the-american-c1733": "known transcription slip or unresolved reading"
+  "james-the-american-c1733": "known transcription slip or unresolved reading",
+  "james-the-american-c1998": "known transcription slip or unresolved reading"
  }
 }

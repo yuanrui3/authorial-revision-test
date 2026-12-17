@@ -107,24 +107,35 @@ verdict against both bars. Milestone 4 runs Haiku 5.5 and then Sonnet 5.5 by bat
 with thinking off, once the owner has put an API key in `.env`. Opus 5.5 at low
 effort waits for the owner's approval of its measured estimate.
 
-Milestone 4 started on 2026-11-28 (`docs/milestone-4-report.md`).
-- **Haiku 5.5** ran on all 261 pairs for $0.07.
-  - T1 is at chance: 51% [48, 54] on `text`. It answers B in 81% of T1 calls. When it
-    picks the same version in both orders, that version is the later one only 54% of
-    the time.
-  - T2 prefers the later version 59% [55, 63] of the time, except for James.
-  - The probe names the author for 247 of 261 pairs.
-- **Sonnet 5.5** ran only a smoke run of 8 pairs ($0.09). Its full batch is measured at
-  $1.48, and about $0.79 of credit is left. The owner chose Haiku only for now; Sonnet
-  waits for more credit.
-- **The scorer** scores only models that cover every pair. It also measures
-  same-version picks and the length cue. `src/reasons.py` counts the themes in the
-  replies' reasons.
+Milestone 4 finished on 2026-12-17 (`docs/milestone-4-report.md`). Three models ran on
+every pair, for $6.28 in all; the owner set a $12 budget for Sonnet and Opus.
 
-Next: Sonnet 5.5 once credit allows, then Opus 5.5 on approval, then milestone 5.
+| T1, all pairs, `text` | Haiku 5.5 | Sonnet 5.5 | Opus 5.5 (effort low) |
+|---|---|---|---|
+| Later version picked | 51% [48, 55] | 60% [56, 64] | 97% [96, 99] |
+| T2, prefers the later version | 59% [54, 63] | 66% [62, 70] | 68% [63, 73] |
+
+- **T1 measures recall for the larger models.** Sonnet and Opus name an edition or a
+  year in more than 80% of their T1 reasons. Haiku names the author nearly as often,
+  but rarely the edition, and it is at chance. On an unfamous replacement pair, Opus
+  judged by style and fell back on position.
+- **T2.** Every model prefers the later Shelley, Coleridge and Whitman, and none the
+  later James. Opus prefers the earlier James in both orders for 49% of pairs.
+- **Sonnet's first-line letters.** Sonnet gave no first-line letter in 81 calls. The
+  first-line rule stays, and the summary shows a sensitivity line (65%).
+- **Two slips removed.** The models' replies exposed two transcription slips:
+  "Bested" in the 1834 Rime, and "you d" in the 1907 *American*. Both are in
+  `data/transcription_slips.tsv`.
+  - The dataset is now 260 pairs, with Coleridge at 35. 156 pairs are
+    transcription-checked on both sides, and 65 are famous.
+- **Reasons.** `src/reasons.py` counts the reason themes and splits T2 by whether a
+  reply speaks of revision.
+
+Next: milestone 5, the results page and the methods note.
 
 Rebuild order after any change: `src/candidates.py`, `src/transcheck.py`,
-`src/sample.py`, `src/editioncheck.py`, `src/build.py`, then `src/baselines.py`,
+`src/sample.py`, `src/editioncheck.py`, `src/build.py`, then `src/surface.py` (with
+and without `--levelled`), `src/baselines.py`, any model runs on new pairs,
 `src/score.py` and `src/reasons.py`. After a model run, only `src/score.py` and
 `src/reasons.py`.
 

@@ -11,20 +11,24 @@ survive in an early and a revised edition.
 - `CLAUDE.md` has the working rules for Claude Code.
 - `docs/first-prompt.md` has the prompt that starts milestone 1.
 
-Status: milestone 4 of 5 is under way.
-- The dataset has 261 pairs from four authors (Shelley, Coleridge, Whitman, James),
-  drawn at random from 821 eligible aligned passages.
+Status: milestones 1 to 4 of 5 are done; the results page is next.
+- The dataset has 260 pairs from four authors (Shelley, Coleridge, Whitman, James),
+  drawn at random from 819 eligible aligned passages.
 - 27 pairs were checked by hand, and 156 against a second transcription on both
   sides.
 - The harness is built: prompts, a cached runner, surface baselines and scoring.
 - Within one author, shallow surface cues already pick the later version in 89% to
   96% of pairs for three of the four authors.
-- Haiku 5.5 has run on every pair, for $0.07.
-  - It cannot tell which version is later: 51% [48, 54], chance being 50%.
-  - It prefers the later version 59% [55, 63] of the time.
-  - It names the author of 95% of the passages.
+- Three models have run on every pair, for $6.28 in all:
+
+  | | Haiku 5.5 | Sonnet 5.5 | Opus 5.5 |
+  |---|---|---|---|
+  | T1: picks the later version | 51% [48, 55] | 60% [56, 64] | 97% [96, 99] |
+  | T2: prefers the later version | 59% [54, 63] | 66% [62, 70] | 68% [63, 73] |
+
+  - Opus's T1 score is recall: its reasons name the edition or year in 83% of calls.
+  - No model prefers the later James.
   - See `results/summary.md` and `docs/milestone-4-report.md`.
-- Sonnet 5.5 and Opus 5.5 are still to run.
 
 ## Run it
 

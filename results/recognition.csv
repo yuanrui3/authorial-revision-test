@@ -1,5 +1,13 @@
 model,author,pairs,author_named,work_named
 haiku-5.5,Mary Shelley,75,0.9333,0.92
-haiku-5.5,Samuel Taylor Coleridge,36,1.0,1.0
+haiku-5.5,Samuel Taylor Coleridge,35,1.0,1.0
 haiku-5.5,Walt Whitman,75,1.0,0.3333
-haiku-5.5,Henry James,75,0.88,0.6533
+haiku-5.5,Henry James,75,0.8667,0.6533
+opus-5.5-low,Mary Shelley,75,1.0,1.0
+opus-5.5-low,Samuel Taylor Coleridge,35,1.0,1.0
+opus-5.5-low,Walt Whitman,75,1.0,0.9867
+opus-5.5-low,Henry James,75,0.9867,0.9733
+sonnet-5.5,Mary Shelley,75,0.9867,0.9867
+sonnet-5.5,Samuel Taylor Coleridge,35,1.0,1.0
+sonnet-5.5,Walt Whitman,75,0.9867,0.92
+sonnet-5.5,Henry James,75,0.96,0.9067

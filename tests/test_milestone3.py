@@ -393,8 +393,9 @@ def test_scoring_counts_unanswered_calls_as_wrong_and_both_orders():
 
 def test_reason_themes_are_counted_per_author_and_overall():
     import reasons
-    def row(author, reply, task="t2", answer="A"):
-        return {"model": "m", "task": task, "variant": "text", "author": author, "reply": reply, "answer": answer}
+    def row(author, reply, task="t2", answer="A", choice="late"):
+        return {"model": "m", "task": task, "variant": "text", "author": author, "reply": reply, "answer": answer,
+                "choice": choice}
     rows = [row("X", "A\nTighter rhythm."), row("X", "B\nMore vivid imagery."),
             row("Y", "A\nThe Whitman cadence."), row("Y", "A\nthe whitman line"),      # lower case: not a name
             row("Y", "B\nIgnored, no answer.", answer=""), row("Y", "A\nIgnored, probe.", task="probe")]
@@ -402,6 +403,21 @@ def test_reason_themes_are_counted_per_author_and_overall():
     assert got["X"]["replies"] == 2 and got["X"]["concision"] == 0.5 and got["X"]["imagery"] == 0.5
     assert got["Y"]["replies"] == 2 and got["Y"]["rhythm"] == 0.5 and got["Y"]["names the author or work"] == 0.5
     assert got["all"]["replies"] == 4 and got["all"]["rhythm"] == 0.5
+    rows = [row("X", "A\nB is the revision."), row("X", "A\nThe original reads better.", choice="early"),
+            row("X", "A\nTighter.", choice="early"), row("X", "A\nPlainer.", choice="early")]
+    x = [r for r in reasons.count(rows) if r["author"] == "X"][0]
+    assert x["t2_later_if_revision"] == 0.5 and x["t2_later_otherwise"] == 0.0
+
+
+def test_any_line_reading_is_only_for_replies_without_a_first_line_answer():
+    def row(reply, a_is="early", answer="", choice=""):
+        return {"reply": reply, "a_is": a_is, "answer": answer, "choice": choice}
+    assert score.any_line_choice(row("Reasoning first.\n\nB\n\nBecause.")) == "late"
+    assert score.any_line_choice(row("Reasoning.\n**Version A**\nWhy.", a_is="late")) == "late"
+    assert score.any_line_choice(row("Reasoning.\nAnswer: A")) == "early"
+    assert score.any_line_choice(row("A\nNo, wait.\nB")) == ""              # both letters: still no answer
+    assert score.any_line_choice(row("Version A is plainer than B.")) == ""   # a sentence, not a lone letter
+    assert score.any_line_choice(row("B\nreason", answer="A", choice="early")) == "early"   # first line kept
 
 
 def test_position_bound_answers_never_pick_the_same_version_twice():
@@ -463,4 +479,6 @@ def test_every_t1_score_gets_a_verdict_against_both_bars(tmp_path):
     assert all(float(r["picks_longer"]) == 1.0 for r in rows if r["picks_longer"]), rows[0]
     # A model that covers only some pairs is named with its coverage, not scored.
     assert set(r["model"] for r in rows) == {"fake-longer"}
-    assert "fake-a (8 of 261 pairs)" in summary and "## fake-a" not in summary
+    with open(os.path.join(ROOT, "data", "pairs", "pairs.jsonl"), encoding="utf-8") as handle:
+        n = sum(1 for line in handle if line.strip())
+    assert "fake-a (8 of %d pairs)" % n in summary and "## fake-a" not in summary

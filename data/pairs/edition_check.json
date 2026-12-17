@@ -903,31 +903,6 @@
     }
    ]
   },
-  "james-the-american-c1998": {
-   "found": true,
-   "words": 158,
-   "agreement": 0.9779,
-   "disagreements": [
-    {
-     "kind": "ocr",
-     "gutenberg": "i",
-     "ocr": "",
-     "context": "you have your idea and"
-    },
-    {
-     "kind": "form",
-     "gutenberg": "anyone",
-     "ocr": "any one",
-     "context": "for the living what is"
-    },
-    {
-     "kind": "form",
-     "gutenberg": "wouldn",
-     "ocr": "would n",
-     "context": "i was too young they"
-    }
-   ]
-  },
   "james-the-american-c2047": {
    "found": true,
    "words": 52,
@@ -939,6 +914,25 @@
    "words": 60,
    "agreement": 1.0,
    "disagreements": []
+  },
+  "james-the-american-c2069": {
+   "found": true,
+   "words": 98,
+   "agreement": 0.9694,
+   "disagreements": [
+    {
+     "kind": "ocr",
+     "gutenberg": "pre established",
+     "ocr": "preéstablished",
+     "context": "bread s sense of the"
+    },
+    {
+     "kind": "form",
+     "gutenberg": "wouldn",
+     "ocr": "would n",
+     "context": "also in her arms that"
+    }
+   ]
   },
   "james-the-american-c2073": {
    "found": true,
@@ -1063,9 +1057,9 @@
  },
  "summary": {
   "pairs": 75,
-  "words": 6801,
+  "words": 6741,
   "disagreements": {
-   "form": 28,
+   "form": 27,
    "ocr": 34,
    "word": 31
   }

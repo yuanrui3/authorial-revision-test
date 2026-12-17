@@ -315,25 +315,29 @@ bar means beating the cues a model could use without labelled pairs.
    at effort `low`, and only after the owner approves an estimate based on the
    measured replies (about $6.83 by batch before measurement). Then a qualitative
    summary of the T2 reasons.
-   - Under way since 2026-11-28 (`docs/milestone-4-report.md`).
-   - Haiku 5.5 has run on all pairs ($0.07), and its T2 reasons are summarized.
-   - Sonnet 5.5 has run on 8 pairs. Its full batch, measured at $1.48, waits for
-     credit (owner's decision).
+   - Done on 2026-12-17 (`docs/milestone-4-report.md`). Haiku 5.5, Sonnet 5.5 and
+     Opus 5.5 (effort low) ran on all pairs for $6.28 in all, within the owner's $12
+     budget. The T2 reasons are summarized for all three.
+   - Two transcription slips found through the replies were removed. The dataset
+     is now 260 pairs.
 5. **Results page and methods note.** A static page in `site/` and a one-page
    methods note with limitations. The methods note cites the closest existing work
    listed in `docs/prior-art.md` and compares the T2 result with it.
 
 ## 9. Known weaknesses
 
-- Famous passages are likely memorized, and the recognition probe only partly
-  detects that.
+- Famous passages are memorized. In milestone 4, Sonnet and Opus named an edition or
+  year in more than 80% of their T1 reasons, and Opus placed 97% of pairs. On these
+  works T1 measures recall for strong models. The recognition probe names the author
+  for nearly every pair, so it cannot split the results.
 - Later does not mean better, so T2 measures a model's taste, not its accuracy.
 - Some differences between editions come from editors and printers, not authors.
   Whether a spelling is the author's or the printer's is not always known.
 - Alignment can mis-pair passages. Hand checks catch only a sample; the 28 checked in
   milestone 2 were all right.
 - A raw file is a transcription. Reading a pair against it cannot catch an error
-  the transcriber made.
+  the transcriber made. Two such slips were found only because models remarked on
+  them (milestone 4). Others may remain on sides with no second witness.
 - One source does not state its edition: James's early text, Gutenberg #177. A comparison
   with the 1877 first edition shows it is a later printing, probably 1879 or 1883, which
   already has a few of the readings James kept in 1907.
