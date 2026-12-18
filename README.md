@@ -12,8 +12,9 @@ survive in an early and a revised edition.
 - `docs/first-prompt.md` has the prompt that starts milestone 1.
 
 Status: all five milestones are done.
-- The results page is `site/index.html`. It is one self-contained file: open it in a
-  browser.
+- The results page is `site/index.html`, online at
+  https://yuanrui3.github.io/authorial-revision-test/. It is one self-contained file,
+  so it also opens straight from disk.
 - The methods note is `docs/methods.md`.
 - The dataset has 260 pairs from four authors (Shelley, Coleridge, Whitman, James),
   drawn at random from 819 eligible aligned passages.

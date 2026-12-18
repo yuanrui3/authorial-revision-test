@@ -51,6 +51,7 @@ the rules.
 | `tests/` | Tests; run with `.venv/bin/python -I -m pytest` |
 | `results/` | Baselines, model judgments (`judgments.csv`), scores, reason themes (`reasons.csv`), `summary.md`, the run log; the reply cache `results/cache/` stays out of git |
 | `site/` | The results page, `site/index.html`, built by `src/page.py`; one self-contained file |
+| `.github/workflows/pages.yml` | Serves `site/` on GitHub Pages whenever it changes on `main` |
 
 ## Working style
 
@@ -148,6 +149,11 @@ Milestone 5 finished on 2026-12-17.
     more often than other replies.
 
 All five milestones are done. Possible extensions are in `docs/spec.md`, section 10.
+
+The repository is public at https://github.com/yuanrui3/authorial-revision-test (owner's
+decision, 2026-12-17). The page is served at
+https://yuanrui3.github.io/authorial-revision-test/ by `.github/workflows/pages.yml`.
+After rebuilding the page, commit `site/index.html` and push to update it.
 
 Rebuild order after any change: `src/candidates.py`, `src/transcheck.py`,
 `src/sample.py`, `src/editioncheck.py`, `src/build.py`, then `src/surface.py` (with
