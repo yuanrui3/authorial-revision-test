@@ -38,7 +38,8 @@ the rules.
 | `docs/milestone-1-report.md` | What milestone 1 found, and proposed spec changes |
 | `docs/milestone-2-report.md` | What milestone 2 built and found, and proposed spec changes |
 | `docs/milestone-3-report.md` | The harness, the baselines, cost estimates, and decisions for milestone 4 |
-| `docs/milestone-4-report.md` | The runs so far (Haiku 5.5), what they cost, and what the replies show |
+| `docs/milestone-4-report.md` | The runs of Haiku, Sonnet and Opus 5.5, what they cost, and what the replies show |
+| `docs/methods.md` | The methods note: design, results, closest existing work, limitations |
 | `data/sources.md` | Source registry with copyright status and terms |
 | `data/raw/` | Downloaded source texts, kept out of git |
 | `data/raw_manifest.json` | Every raw file: URL, checksum, retrieval date, edition, parser |
@@ -46,10 +47,10 @@ the rules.
 | `data/spelling_pairs.tsv` | Proposed spelling pairs, each decided by hand |
 | `data/transcription_slips.tsv` | Known transcription slips; passages containing one are not used |
 | `data/pairs/` | The dataset `pairs.jsonl`; `candidates.jsonl`, `sample.json`, `checks.json` and `transcription_check.json` behind it; the milestone 1 pilot, `pilot.jsonl`, built from `selection.json` |
-| `src/` | Download, alignment, runner and scoring code |
+| `src/` | Download, alignment, runner, scoring and results-page code |
 | `tests/` | Tests; run with `.venv/bin/python -I -m pytest` |
 | `results/` | Baselines, model judgments (`judgments.csv`), scores, reason themes (`reasons.csv`), `summary.md`, the run log; the reply cache `results/cache/` stays out of git |
-| `site/` | Static results page |
+| `site/` | The results page, `site/index.html`, built by `src/page.py`; one self-contained file |
 
 ## Working style
 
@@ -131,13 +132,28 @@ every pair, for $6.28 in all; the owner set a $12 budget for Sonnet and Opus.
 - **Reasons.** `src/reasons.py` counts the reason themes and splits T2 by whether a
   reply speaks of revision.
 
-Next: milestone 5, the results page and the methods note.
+Milestone 5 finished on 2026-12-17.
+- `src/page.py` builds `site/index.html` from the results files. The page is one
+  self-contained file, with no fonts, scripts or images loaded from elsewhere.
+  - The page leads with one figure: T1 and T2 side by side, by author, with both bars.
+  - It has a worked James example chosen by a fixed rule, and the method, limits and
+    cost.
+  - Each claim in its prose is checked when it is built, and the build stops if the
+    data no longer support one.
+  - A test fails if the committed page differs from a fresh build.
+- `docs/methods.md` is the methods note. It compares T2 with Chakrabarty, Laban and Wu
+  (2025): there, untrained judges often preferred unedited text; here, the models side
+  with the author's revision 59% to 68% of the time, except for James.
+  - Within an author, a reply that speaks of a revision prefers the later version no
+    more often than other replies.
+
+All five milestones are done. Possible extensions are in `docs/spec.md`, section 10.
 
 Rebuild order after any change: `src/candidates.py`, `src/transcheck.py`,
 `src/sample.py`, `src/editioncheck.py`, `src/build.py`, then `src/surface.py` (with
 and without `--levelled`), `src/baselines.py`, any model runs on new pairs,
-`src/score.py` and `src/reasons.py`. After a model run, only `src/score.py` and
-`src/reasons.py`.
+`src/score.py`, `src/reasons.py` and `src/page.py`. After a model run, only
+`src/score.py`, `src/reasons.py` and `src/page.py`.
 
 Tests: run them with `.venv/bin/python -I -m pytest`. The virtual environment is
 gitignored and built from the system `python3` with pytest pinned in

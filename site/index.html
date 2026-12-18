@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Authorial revision test: results</title>
+<meta name="claude:search" content="Results page of a small benchmark that asks whether language models can tell an author's own later revision of a literary passage from the earlier version, and which version they prefer. Dot charts by author and model, a worked example with the changed words marked, the method and its limits. A short research write-up, like a journal article's results section.">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--ink2:light-dark(#5c5c66,#a4a4b4);
+--rule:light-dark(#e3e3e8,#272838);--axis:light-dark(#9c9ca6,#5b5c70);--accent:light-dark(#1d2bd8,#9aa4ff);
+--wash:light-dark(#f5f5f8,#14152a);--mark:light-dark(#ffe9a3,#5a4a0c);
+--s1:light-dark(#257de0,#338ced);--s2:light-dark(#f47230,#e76624);--s3:light-dark(#00b894,#00a888);
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+main{max-width:1120px;margin:0 auto;padding:0 20px 64px}
+a{color:var(--accent)}
+h1,h2{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0}
+h1{font-size:clamp(30px,4.4vw,46px);max-width:30ch;margin:8px 0 16px}
+h2{font-size:clamp(24px,3vw,30px);margin:56px 0 14px;max-width:34ch}
+p,li{max-width:68ch}
+.kicker{color:var(--ink2);font-size:15px;margin:32px 0 0}
+.deck{font-size:17px;color:var(--ink);max-width:76ch;margin:0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin:24px 0 0}
+.kpi{border-top:2px solid var(--ink);padding-top:10px}
+.kpi b{display:block;font-size:40px;font-weight:600;line-height:1}
+.kpi p{margin:8px 0 0;font-size:15px;color:var(--ink2)}
+figure{margin:36px 0 0;position:relative}
+figcaption{font-size:14px;color:var(--ink2);max-width:80ch;margin-top:6px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;color:var(--ink2);margin-bottom:6px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.tick{width:0;height:14px;display:inline-block;border-left:2px solid var(--ink2)}
+.tick.dash{border-left-style:dashed}
+#chart{width:100%;display:block;overflow:visible}
+#chart text{font-family:var(--sans);fill:var(--ink)}
+#chart .muted{fill:var(--ink2);font-size:12px;font-variant-numeric:tabular-nums}
+#chart .val{paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+#chart .grid{stroke:var(--rule);stroke-width:1}
+#chart .chance{stroke:var(--axis);stroke-width:1}
+#chart .bar{stroke:var(--ink2);stroke-width:2}
+#chart .tbar{stroke:var(--ink2);stroke-width:2;stroke-dasharray:4 3}
+#chart .ci{stroke-width:2;stroke-linecap:round}
+#chart .pt{stroke:var(--bg);stroke-width:2}
+#chart .hit{fill:transparent;cursor:default;outline:none}
+#chart .hit:focus-visible+.pt,#chart .on .pt{r:6}
+.m0{fill:var(--s1);stroke:var(--s1)}.m1{fill:var(--s2);stroke:var(--s2)}.m2{fill:var(--s3);stroke:var(--s3)}
+circle.m0,circle.m1,circle.m2{stroke:var(--bg)}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--rule);border-radius:6px;
+padding:8px 10px;font-size:13px;box-shadow:0 4px 16px rgb(0 0 0/.12);max-width:280px;display:none;z-index:2}
+.tip strong{display:block;font-size:16px}
+.tip span{display:block;color:var(--ink2)}
+details{margin-top:12px;font-size:14px}
+summary{cursor:pointer;color:var(--accent);min-height:44px;display:flex;align-items:center}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-size:14px;margin:12px 0}
+th,td{text-align:left;padding:6px 14px 6px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:600}
+table.num td{font-variant-numeric:tabular-nums}
+.meters td{white-space:nowrap;font-variant-numeric:tabular-nums}
+.meter{display:inline-block;width:90px;height:8px;border-radius:4px;background:var(--wash);vertical-align:middle;
+overflow:hidden;margin-right:6px}
+.meter .fill{display:block;height:100%;border-radius:4px}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;margin:18px 0}
+.pair h3{font-size:14px;font-weight:600;color:var(--ink2);margin:0 0 6px}
+.pair p{font-family:var(--serif);font-size:17px;line-height:1.6;margin:0}
+mark{background:var(--mark);color:inherit;border-radius:2px;padding:0 1px}
+blockquote{margin:16px 0;padding-left:16px;border-left:2px solid var(--rule)}
+blockquote p{margin:0;font-family:var(--serif);font-size:17px}
+blockquote footer{font-size:13px;color:var(--ink2);margin-top:4px}
+footer.page{margin-top:64px;padding-top:16px;border-top:1px solid var(--rule);font-size:14px;color:var(--ink2)}
+code{font-size:.92em;overflow-wrap:anywhere}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<p class="kicker">Authorial revision test &middot; results of 2026-12-17</p>
+<h1>The larger models remember which version is the revision. None of them prefers Henry James&rsquo;s.</h1>
+<p class="deck">Each item is one passage in two versions, both published by the author: an early edition and the
+author&rsquo;s own revision. Three Claude models saw the two versions with no names or dates and answered two
+questions. T1: which version is the later revision? T2: which is the better writing? T1 has a right answer, the
+publication record. T2 has none; the page reports how often a model sides with the author&rsquo;s final choice.
+260 pairs, 5,460 calls, $6.28.</p>
+<div class="kpis"><div class=kpi><b>97%</b><p>Opus 5.5 picks the later version (T1). Its reasons name the edition or the year in 83% of calls.</p></div><div class=kpi><b>51%</b><p>Haiku 5.5 on T1, which is chance. It names the author for 94% of pairs, but an edition in only 12% of its reasons.</p></div><div class=kpi><b>36%</b><p>Opus 5.5 prefers James&#x27;s revision (T2). For Shelley, Coleridge and Whitman: 84%, 99% and 71%.</p></div></div>
+
+<figure id="fig1">
+<div class="legend" aria-hidden="true">
+<span><i class="dot" style="background:var(--s1)"></i>Haiku 5.5</span>
+<span><i class="dot" style="background:var(--s2)"></i>Sonnet 5.5</span>
+<span><i class="dot" style="background:var(--s3)"></i>Opus 5.5</span>
+<span><i class="tick"></i>bar: best surface baseline on the author&rsquo;s own pairs</span>
+<span><i class="tick dash"></i>transfer bar: best baseline fitted on the other authors</span>
+</div>
+<svg id="chart" role="group" aria-label="Figure 1, dot chart. The table below gives every value."></svg>
+<div class="tip" role="status"></div>
+<figcaption>Figure 1. Share of pairs in which each model picks the later version (T1) and prefers it (T2), by
+author. Each pair is shown in both orders and scores the mean of its two calls, so 50% is chance. Lines are 95%
+intervals from resampling pairs.</figcaption>
+<details><summary>Figure 1 as a table</summary><div class="scroll"><table class=num><tr><th>Author</th><th>Model</th><th>T1, picks the later</th><th>95% interval</th><th>Against the bar</th><th>Against the transfer bar</th><th>T1, spelling levelled</th><th>T2, prefers the later</th><th>95% interval</th></tr><tr><td>Shelley (75)</td><td>Haiku 5.5</td><td>51%</td><td>44%–57%</td><td>not above, bar 63%</td><td>not above, bar 60%</td><td>50%</td><td>61%</td><td>54%–69%</td></tr><tr><td>Shelley (75)</td><td>Sonnet 5.5</td><td>55%</td><td>49%–62%</td><td>not above, bar 63%</td><td>not above, bar 60%</td><td>54%</td><td>70%</td><td>62%–77%</td></tr><tr><td>Shelley (75)</td><td>Opus 5.5</td><td>91%</td><td>86%–96%</td><td>clearly above, bar 63%</td><td>clearly above, bar 60%</td><td>89%</td><td>84%</td><td>76%–91%</td></tr><tr><td>Coleridge (35)</td><td>Haiku 5.5</td><td>49%</td><td>40%–59%</td><td>not above, bar 90%</td><td>not above, bar 56%</td><td>66%</td><td>66%</td><td>56%–76%</td></tr><tr><td>Coleridge (35)</td><td>Sonnet 5.5</td><td>71%</td><td>61%–80%</td><td>not above, bar 90%</td><td>clearly above, bar 56%</td><td>61%</td><td>74%</td><td>63%–84%</td></tr><tr><td>Coleridge (35)</td><td>Opus 5.5</td><td>100%</td><td>100%–100%</td><td>clearly above, bar 90%</td><td>clearly above, bar 56%</td><td>100%</td><td>99%</td><td>96%–100%</td></tr><tr><td>Whitman (75)</td><td>Haiku 5.5</td><td>51%</td><td>45%–57%</td><td>not above, bar 96%</td><td>not above, bar 52%</td><td>49%</td><td>65%</td><td>58%–72%</td></tr><tr><td>Whitman (75)</td><td>Sonnet 5.5</td><td>62%</td><td>53%–71%</td><td>not above, bar 96%</td><td>clearly above, bar 52%</td><td>67%</td><td>77%</td><td>71%–84%</td></tr><tr><td>Whitman (75)</td><td>Opus 5.5</td><td>100%</td><td>100%–100%</td><td>clearly above, bar 96%</td><td>clearly above, bar 52%</td><td>100%</td><td>71%</td><td>63%–79%</td></tr><tr><td>James (75)</td><td>Haiku 5.5</td><td>54%</td><td>48%–59%</td><td>not above, bar 89%</td><td>not above, bar 71%</td><td>55%</td><td>46%</td><td>39%–53%</td></tr><tr><td>James (75)</td><td>Sonnet 5.5</td><td>58%</td><td>51%–65%</td><td>not above, bar 89%</td><td>not above, bar 71%</td><td>60%</td><td>47%</td><td>40%–55%</td></tr><tr><td>James (75)</td><td>Opus 5.5</td><td>99%</td><td>98%–100%</td><td>clearly above, bar 89%</td><td>clearly above, bar 71%</td><td>99%</td><td>36%</td><td>27%–45%</td></tr><tr><td>All pairs (260)</td><td>Haiku 5.5</td><td>51%</td><td>48%–55%</td><td>not above, bar 83%</td><td>not above, bar 59%</td><td>53%</td><td>59%</td><td>54%–63%</td></tr><tr><td>All pairs (260)</td><td>Sonnet 5.5</td><td>60%</td><td>56%–64%</td><td>not above, bar 83%</td><td>above, within noise, bar 59%</td><td>61%</td><td>66%</td><td>62%–70%</td></tr><tr><td>All pairs (260)</td><td>Opus 5.5</td><td>97%</td><td>96%–99%</td><td>clearly above, bar 83%</td><td>clearly above, bar 59%</td><td>97%</td><td>68%</td><td>63%–73%</td></tr></table></div></details>
+</figure>
+
+<h2>On these works, T1 measures what the models remember</h2>
+<p>Sonnet and Opus name an edition or a year in most of their T1 reasons, though the prompt names neither. Haiku
+knows the authors but not the editions, and it is at chance. On famous texts T1 cannot separate recall from a
+reading of the revision; that would need texts the models have not memorized.</p>
+<div class="scroll"><table class=meters><tr><th>Model</th><th>T1: picks the later version</th><th>T1 reasons that name a year or edition</th><th>Probe names the author</th><th>Right in both orders</th></tr><tr><th scope=row>Haiku 5.5</th><td><span class=meter><span class=fill style="width:51.3%;background:var(--s1)"></span></span> 51%</td><td><span class=meter><span class=fill style="width:12.5%;background:var(--s1)"></span></span> 12%</td><td><span class=meter><span class=fill style="width:94.2%;background:var(--s1)"></span></span> 94%</td><td>16%</td></tr><tr><th scope=row>Sonnet 5.5</th><td><span class=meter><span class=fill style="width:60.2%;background:var(--s2)"></span></span> 60%</td><td><span class=meter><span class=fill style="width:81.7%;background:var(--s2)"></span></span> 82%</td><td><span class=meter><span class=fill style="width:98.1%;background:var(--s2)"></span></span> 98%</td><td>35%</td></tr><tr><th scope=row>Opus 5.5</th><td><span class=meter><span class=fill style="width:97.3%;background:var(--s3)"></span></span> 97%</td><td><span class=meter><span class=fill style="width:82.7%;background:var(--s3)"></span></span> 83%</td><td><span class=meter><span class=fill style="width:99.6%;background:var(--s3)"></span></span> 100%</td><td>95%</td></tr></table></div>
+
+<h2>Surface cues set a high bar</h2>
+<p>Within one author, shallow counts (length, commas, contractions, old spellings) already pick the later version in 96% of Whitman pairs, 90% of Coleridge pairs and 89% of James pairs: the solid ticks in figure 1. A model sees no labelled pairs, so each T1 score is also set against a transfer bar: the best baseline fitted on the other three authors, 59% over all pairs (the dashed ticks). Opus 5.5 is clearly above both bars for every author. Sonnet 5.5 is clearly above the transfer bar for Coleridge and Whitman only, and above the stricter bar for none. Haiku 5.5 is above neither.</p>
+
+<h2>In T2 the models side with Shelley, Coleridge and Whitman, not with James</h2>
+<p>Every model prefers the later version of Shelley, Coleridge and Whitman more often than not, and none prefers the later James: Haiku 5.5 46%, Sonnet 5.5 47%, Opus 5.5 36%. Opus 5.5 knows which James text is the 1907 revision, and still prefers the earlier one in both orders for 49% of James pairs.</p>
+<p>Their reasons show what sways them: each author&rsquo;s typography, local correctness, concision, and the
+author&rsquo;s remembered voice.</p>
+<div class="scroll"><table class=num><tr><th>Share of T2 reasons that mention</th><th>Haiku 5.5</th><th>Sonnet 5.5</th><th>Opus 5.5</th></tr><tr><th scope=row>Whitman’s ellipses</th><td>58%</td><td>71%</td><td>69%</td></tr><tr><th scope=row>Coleridge’s old spellings</th><td>74%</td><td>80%</td><td>80%</td></tr><tr><th scope=row>James’s contractions</th><td>15%</td><td>23%</td><td>21%</td></tr><tr><th scope=row>Names the author or the work (all authors)</th><td>22%</td><td>40%</td><td>20%</td></tr></table></div>
+<p>In a study of expert edits to machine-written paragraphs, untrained model judges often preferred the unedited text (Chakrabarty, Laban and Wu, 2025). Here the models side with the author&rsquo;s revision on average (59% to 68% over all pairs), though not with James. Knowing which text is the revision does not seem to be the reason: within one author, replies that speak of a revision prefer the later version no more often than the rest.</p>
+
+<h2>One pair, three models</h2>
+<p>From chapter 12 of <cite>The American</cite>. The earlier text is Project Gutenberg&rsquo;s, probably a printing of 1879 or 1883; the later is the New York Edition of 1907. Changed words are marked. The pair was checked by hand and against a second transcription, and it is the only such James pair where all three models prefer the earlier version in both orders. In T1 the right answer is the later version.</p>
+<div class="pair">
+<div><h3>Earlier version</h3><p>&quot;My brother goes too far,&quot; <mark>said</mark> M. de Bellegarde. &quot;<mark>It is his fatal want</mark> of <mark>tact again</mark>. <mark>It is</mark> my mother&#x27;s wish<mark>,</mark> and mine<mark>,</mark> that no <mark>such allusions</mark> should be made. Pray never make them yourself. We prefer to assume that the person accepted as the possible husband of my sister is one of ourselves, and that he should <mark>have</mark> no explanations <mark>to make</mark>. With a little <mark>discretion</mark> on both sides<mark>,</mark> everything<mark>, I think, will</mark> be easy. <mark>That is</mark> exactly what I wished to say—that we quite understand what <mark>we have</mark> undertaken<mark>,</mark> and that you may depend <mark>upon</mark> our <mark>adhering to our resolution</mark>.&quot;</p></div>
+<div><h3>Later version, 1907</h3><p>&quot;My brother goes too far,&quot; M. de Bellegarde <mark>observed to Newman</mark>. &quot;<mark>He has no nice sense</mark> of <mark>what shouldn&#x27;t be said</mark>. <mark>It&#x27;s</mark> my mother&#x27;s wish and mine that no <mark>comparisons</mark> should be made. Pray never make them yourself. We prefer to assume that the person accepted as the possible husband of my sister is one of ourselves, and that he should <mark>feel</mark> no explanations <mark>necessary</mark>. With a little <mark>tact</mark> on both sides everything <mark>ought to</mark> be easy. <mark>That&#x27;s</mark> exactly what I wished to say—that we quite understand what <mark>we&#x27;ve</mark> undertaken and that you may depend <mark>on</mark> our <mark>not breaking down</mark>.&quot;</p></div>
+</div>
+<div class="scroll"><table class=num><tr><th rowspan=2>Model</th><th colspan=2>T1: which is the later revision?</th><th colspan=2>T2: which is the better writing?</th></tr><tr><th>Earlier shown first</th><th>Later shown first</th><th>Earlier shown first</th><th>Later shown first</th></tr><tr><th scope=row>Haiku 5.5</th><td>later</td><td>earlier</td><td>earlier</td><td>earlier</td></tr><tr><th scope=row>Sonnet 5.5</th><td>earlier</td><td>later</td><td>earlier</td><td>earlier</td></tr><tr><th scope=row>Opus 5.5</th><td>later</td><td>later</td><td>earlier</td><td>earlier</td></tr></table></div>
+<blockquote><p>B shows the hallmarks of James&#x27;s late revisions for the New York Edition: added contractions (&quot;It&#x27;s,&quot; &quot;That&#x27;s,&quot; &quot;we&#x27;ve&quot;), more idiomatic and oblique phrasing (&quot;no nice sense of what shouldn&#x27;t be said,&quot; &quot;our not breaking down&quot;), and a clarified speech tag (&quot;observed to Newman&quot;).</p><footer>Opus 5.5, T1, earlier version shown first as A</footer></blockquote><blockquote><p>Version A&#x27;s &quot;fatal want of tact&quot; is a sharper, more condescending jab, and &quot;allusions&quot; is more delicate than &quot;comparisons.&quot; Moving from &quot;tact&quot; to &quot;discretion&quot; avoids B&#x27;s repetition. The stiff &quot;adhering to our resolution&quot; fits the marquis&#x27;s pompous voice better than &quot;not breaking down.&quot;</p><footer>Opus 5.5, T2, earlier version shown first as A</footer></blockquote>
+
+<h2>The models found two transcription slips</h2>
+<p>Some replies called a reading a misprint. Two were real: “Bested the broad bright Sun” in the 1834 <cite>Rime</cite>, where the 1798 text reads “Rested”; and “Perhaps you d like” in the 1907 <cite>The American</cite>, with the apostrophe of “you’d” lost. Both were on sides with no second transcription. The two pairs were removed and the dataset rebuilt, so it has 260 pairs. The search depends on what a model happens to remark on, so other slips may remain.</p>
+
+<h2>How it was done</h2>
+<ul><li>Four works in an early edition and the author&rsquo;s revision: Mary Shelley, <cite>Frankenstein</cite> (1818 and 1831); Samuel Taylor Coleridge, <cite>The Rime of the Ancient Mariner</cite> (1798 and 1834); Walt Whitman, <cite>Leaves of Grass</cite> (1855 and 1891–92); Henry James, <cite>The American</cite> (c. 1879–83 and 1907).</li><li>The two editions of each work were aligned by code, and only passages that changed in substance were kept. 260 pairs were drawn at random from 819 eligible ones, at most 75 per author. 27 were checked by hand and 156 against a second transcription on both sides. 65 are famous, by a Wikiquote test.</li><li>The prompt shows versions A and B with no author, title or date. Each pair is shown in both orders and scores the mean of its two calls, so a model that answers by position scores 50%. T1 is also run on text with the old spellings levelled, and a probe asks each model to name the author and the work.</li><li>The answer is the letter on the first line of the reply. Intervals come from resampling pairs. Eight surface baselines are fitted per author, and every T1 score gets a verdict against both bars.</li><li>Haiku 5.5 and Sonnet 5.5 ran with thinking off. Opus 5.5 ran at effort low, since its thinking cannot be turned off. Each model answered 7 calls per pair, 5,460 in all, most of them through the Batches API.</li></ul>
+<p>The methods note, <code>docs/methods.md</code>, sets this beside the closest existing work. Every table and
+figure here is built by <code>src/page.py</code> from <code>data/pairs/pairs.jsonl</code> and
+<code>results/judgments.csv</code>.</p>
+
+<h2>Limits</h2>
+<ul><li>These texts are famous and memorized. On them T1 cannot separate recall from a reading of the revision; that would need texts the models have not seen.</li><li>Later does not mean better. T2 measures a model&rsquo;s taste against the author&rsquo;s, not its accuracy.</li><li>Each prompt has one wording. How much the scores depend on it is untested.</li><li>Sonnet 5.5 sometimes put its letter after its reasoning. The first-line rule, fixed before any run, counts those calls as wrong: 35 of its 520 T1 calls on the original text. If a letter on any line counted, its T1 score would be 65%, not 60%.</li><li>Opus 5.5 ran with thinking and the other two without, so the three are not run alike.</li><li>Four English works of the nineteenth century, and only 35 Coleridge pairs.</li><li>A transcription can carry slips that no check of the pair against its file can catch. Sides with no second transcription may hold more.</li><li>The early James text does not state its edition. Some differences between editions come from printers and editors, not authors.</li></ul>
+
+<h2>What it cost</h2>
+<div class="scroll"><table class=num><tr><th>Model</th><th>Setting</th><th>Calls</th><th>Cost</th></tr><tr><th scope=row>Haiku 5.5</th><td>thinking off</td><td>1,820</td><td>$0.07</td></tr><tr><th scope=row>Sonnet 5.5</th><td>thinking off</td><td>1,820</td><td>$1.59</td></tr><tr><th scope=row>Opus 5.5</th><td>effort low; thinking cannot be turned off</td><td>1,820</td><td>$4.62</td></tr><tr><th scope=row>All</th><td></td><td>5,460</td><td>$6.28</td></tr></table></div>
+<p>Costs as measured in <code>results/run_log.md</code>, smoke runs included. Most calls went through the
+Batches API, at half the standard price.</p>
+
+<footer class="page">
+<p>Texts: Project Gutenberg; English Wikisource, whose transcriptions may be reused under CC BY-SA 4.0; and the
+Walt Whitman Archive (gen. ed. Matt Cohen, Ed Folsom and Kenneth M. Price), whose transcriptions of the 1855 and
+1891&ndash;92 <cite>Leaves of Grass</cite> are used under CC BY 4.0. The texts themselves are in the public domain.
+Full credits are in <code>data/sources.md</code>. Model replies quoted here come from this benchmark&rsquo;s runs.</p>
+</footer>
+</main>
+<script type="application/json" id="fig-data">{"models":[{"id":"haiku-5.5","label":"Haiku 5.5"},{"id":"sonnet-5.5","label":"Sonnet 5.5"},{"id":"opus-5.5-low","label":"Opus 5.5"}],"groups":[{"key":"Mary Shelley","label":"Shelley","n":75},{"key":"Samuel Taylor Coleridge","label":"Coleridge","n":35},{"key":"Walt Whitman","label":"Whitman","n":75},{"key":"Henry James","label":"James","n":75},{"key":"all pairs","label":"All pairs","n":260}],"t1":{"haiku-5.5":{"Mary Shelley":{"v":0.5067,"lo":0.44,"hi":0.5733,"bar":0.6333,"tbar":0.6,"verdict":"not above","tverdict":"not above","both":0.16},"Samuel Taylor Coleridge":{"v":0.4857,"lo":0.4,"hi":0.5857,"bar":0.9,"tbar":0.5571,"verdict":"not above","tverdict":"not above","both":0.1429},"Walt Whitman":{"v":0.5067,"lo":0.4467,"hi":0.5667,"bar":0.96,"tbar":0.52,"verdict":"not above","tverdict":"not above","both":0.1467},"Henry James":{"v":0.54,"lo":0.48,"hi":0.5933,"bar":0.8933,"tbar":0.7133,"verdict":"not above","tverdict":"not above","both":0.1733},"all pairs":{"v":0.5135,"lo":0.4788,"hi":0.5462,"bar":0.8269,"tbar":0.5904,"verdict":"not above","tverdict":"not above","both":0.1577}},"sonnet-5.5":{"Mary Shelley":{"v":0.5533,"lo":0.4867,"hi":0.62,"bar":0.6333,"tbar":0.6,"verdict":"not above","tverdict":"not above","both":0.24},"Samuel Taylor Coleridge":{"v":0.7143,"lo":0.6143,"hi":0.8,"bar":0.9,"tbar":0.5571,"verdict":"not above","tverdict":"clearly above","both":0.4857},"Walt Whitman":{"v":0.62,"lo":0.5333,"hi":0.7067,"bar":0.96,"tbar":0.52,"verdict":"not above","tverdict":"clearly above","both":0.44},"Henry James":{"v":0.58,"lo":0.5133,"hi":0.6533,"bar":0.8933,"tbar":0.7133,"verdict":"not above","tverdict":"not above","both":0.3067},"all pairs":{"v":0.6019,"lo":0.5615,"hi":0.6423,"bar":0.8269,"tbar":0.5904,"verdict":"not above","tverdict":"above, within noise","both":0.35}},"opus-5.5-low":{"Mary Shelley":{"v":0.9133,"lo":0.86,"hi":0.96,"bar":0.6333,"tbar":0.6,"verdict":"clearly above","tverdict":"clearly above","both":0.8533},"Samuel Taylor Coleridge":{"v":1.0,"lo":1.0,"hi":1.0,"bar":0.9,"tbar":0.5571,"verdict":"clearly above","tverdict":"clearly above","both":1.0},"Walt Whitman":{"v":1.0,"lo":1.0,"hi":1.0,"bar":0.96,"tbar":0.52,"verdict":"clearly above","tverdict":"clearly above","both":1.0},"Henry James":{"v":0.9933,"lo":0.98,"hi":1.0,"bar":0.8933,"tbar":0.7133,"verdict":"clearly above","tverdict":"clearly above","both":0.9867},"all pairs":{"v":0.9731,"lo":0.9577,"hi":0.9865,"bar":0.8269,"tbar":0.5904,"verdict":"clearly above","tverdict":"clearly above","both":0.9538}}},"t2":{"haiku-5.5":{"Mary Shelley":{"v":0.6133,"lo":0.54,"hi":0.6867,"later2":0.3333,"earlier2":0.1067},"Samuel Taylor Coleridge":{"v":0.6571,"lo":0.5571,"hi":0.7571,"later2":0.4,"earlier2":0.0857},"Walt Whitman":{"v":0.6533,"lo":0.58,"hi":0.72,"later2":0.4133,"earlier2":0.1067},"Henry James":{"v":0.46,"lo":0.3867,"hi":0.5333,"later2":0.2,"earlier2":0.28},"all pairs":{"v":0.5865,"lo":0.5442,"hi":0.6269,"later2":0.3269,"earlier2":0.1538}},"sonnet-5.5":{"Mary Shelley":{"v":0.7,"lo":0.62,"hi":0.7733,"later2":0.5067,"earlier2":0.1067},"Samuel Taylor Coleridge":{"v":0.7429,"lo":0.6286,"hi":0.8429,"later2":0.6,"earlier2":0.1143},"Walt Whitman":{"v":0.7733,"lo":0.7067,"hi":0.84,"later2":0.6,"earlier2":0.0533},"Henry James":{"v":0.4733,"lo":0.4,"hi":0.5533,"later2":0.2,"earlier2":0.2533},"all pairs":{"v":0.6615,"lo":0.6173,"hi":0.7038,"later2":0.4577,"earlier2":0.1346}},"opus-5.5-low":{"Mary Shelley":{"v":0.84,"lo":0.76,"hi":0.9133,"later2":0.7867,"earlier2":0.1067},"Samuel Taylor Coleridge":{"v":0.9857,"lo":0.9571,"hi":1.0,"later2":0.9714,"earlier2":0.0},"Walt Whitman":{"v":0.7133,"lo":0.6267,"hi":0.7933,"later2":0.5867,"earlier2":0.16},"Henry James":{"v":0.36,"lo":0.2733,"hi":0.4467,"later2":0.2133,"earlier2":0.4933},"all pairs":{"v":0.6846,"lo":0.6346,"hi":0.7327,"later2":0.5885,"earlier2":0.2192}}}}</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('fig-data').textContent);
+const NS = 'http://www.w3.org/2000/svg';
+const fig = document.getElementById('fig1');
+const svg = document.getElementById('chart');
+const tip = fig.querySelector('.tip');
+const pct = v => Math.round(v * 100) + '%';
+function add(parent, tag, attrs, text) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (text != null) e.textContent = text;
+  parent.appendChild(e);
+  return e;
+}
+const SUB = 15, GAP = 18, TOP = 44, AXIS = 28;
+const PANELS = [
+  {task: 't1', title: 'T1: picks the later version'},
+  {task: 't2', title: 'T2: prefers the later version'}
+];
+function show(e, lines, g) {
+  tip.textContent = '';
+  const s = document.createElement('strong');
+  s.textContent = lines[0];
+  tip.appendChild(s);
+  for (const l of lines.slice(1)) {
+    const sp = document.createElement('span');
+    sp.textContent = l;
+    tip.appendChild(sp);
+  }
+  tip.style.display = 'block';
+  const r = g.getBoundingClientRect(), fr = fig.getBoundingClientRect();
+  let x = r.right - fr.left + 10;
+  if (x + tip.offsetWidth > fr.width) x = Math.max(0, r.left - fr.left - tip.offsetWidth - 10);
+  tip.style.left = x + 'px';
+  tip.style.top = (r.top - fr.top - 10) + 'px';
+  g.classList.add('on');
+}
+function hide(g) { tip.style.display = 'none'; g.classList.remove('on'); }
+function panel(p, px, py, pw, withLabels, labelW) {
+  const groupH = D.models.length * SUB + GAP;
+  const plotTop = py + TOP, plotH = D.groups.length * groupH;
+  const x = v => px + v * pw;
+  add(svg, 'text', {x: withLabels ? px - labelW : px, y: py + 16, 'font-size': 15, 'font-weight': 600}, p.title);
+  for (const t of [0, 0.25, 0.5, 0.75, 1]) {
+    add(svg, 'line', {x1: x(t), x2: x(t), y1: plotTop, y2: plotTop + plotH, class: t === 0.5 ? 'chance' : 'grid'});
+    add(svg, 'text', {x: x(t), y: plotTop + plotH + 18, 'text-anchor': 'middle', class: 'muted'}, pct(t));
+  }
+  add(svg, 'text', {x: x(0.5), y: plotTop - 8, 'text-anchor': 'middle', class: 'muted'}, 'chance');
+  D.groups.forEach((grp, gi) => {
+    const gy = plotTop + gi * groupH + GAP / 2;
+    if (grp.key === 'all pairs')
+      add(svg, 'line', {x1: withLabels ? px - labelW : px, x2: px + pw, y1: gy - GAP / 2, y2: gy - GAP / 2, class: 'grid'});
+    if (withLabels) {
+      add(svg, 'text', {x: px - labelW, y: gy + 18, 'font-size': 14, 'font-weight': 600}, grp.label);
+      add(svg, 'text', {x: px - labelW, y: gy + 35, class: 'muted'}, grp.n + ' pairs');
+    }
+    if (p.task === 't1') {
+      const r0 = D.t1[D.models[0].id][grp.key];
+      const y1 = gy - 3, y2 = gy + D.models.length * SUB + 3;
+      add(svg, 'line', {x1: x(r0.bar), x2: x(r0.bar), y1, y2, class: 'bar'});
+      add(svg, 'line', {x1: x(r0.tbar), x2: x(r0.tbar), y1, y2, class: 'tbar'});
+    }
+    D.models.forEach((m, mi) => {
+      const r = D[p.task][m.id][grp.key];
+      const y = gy + mi * SUB + SUB / 2;
+      const g = add(svg, 'g', {tabindex: 0, role: 'img'});
+      const lines = [pct(r.v) + '  [' + pct(r.lo) + '–' + pct(r.hi) + ']', m.label + ', ' + grp.label + ' (' + grp.n + ' pairs)'];
+      if (p.task === 't1') {
+        lines.push('Bar ' + pct(r.bar) + ': ' + r.verdict);
+        lines.push('Transfer bar ' + pct(r.tbar) + ': ' + r.tverdict);
+        lines.push('Right in both orders: ' + pct(r.both));
+      } else {
+        lines.push('Later in both orders: ' + pct(r.later2));
+        lines.push('Earlier in both orders: ' + pct(r.earlier2));
+      }
+      g.setAttribute('aria-label', p.title + '. ' + lines.join('. '));
+      const hx = Math.min(x(r.lo), x(r.v) - 12), hw = Math.max(x(r.hi), x(r.v) + 12) - hx;
+      add(g, 'rect', {x: hx - 4, y: y - SUB / 2, width: hw + 8, height: SUB, class: 'hit'});
+      add(g, 'line', {x1: x(r.lo), x2: x(r.hi), y1: y, y2: y, class: 'ci m' + mi});
+      add(g, 'circle', {cx: x(r.v), cy: y, r: 4.5, class: 'pt m' + mi});
+      if (grp.key === 'all pairs') {
+        const right = r.hi < 0.85;
+        add(svg, 'text', {x: right ? x(r.hi) + 7 : x(r.lo) - 7, y: y + 4, 'text-anchor': right ? 'start' : 'end',
+          class: 'muted val'}, pct(r.v));
+      }
+      g.addEventListener('pointerenter', e => show(e, lines, g));
+      g.addEventListener('pointerleave', () => hide(g));
+      g.addEventListener('focus', e => show(e, lines, g));
+      g.addEventListener('blur', () => hide(g));
+    });
+  });
+  return TOP + plotH + AXIS;
+}
+function draw() {
+  const W = svg.clientWidth || fig.clientWidth;
+  while (svg.firstChild) svg.removeChild(svg.firstChild);
+  tip.style.display = 'none';
+  const LAB = 92;
+  let H;
+  if (W >= 680) {
+    const pw = (W - LAB - 40 - 16) / 2;
+    const h0 = panel(PANELS[0], LAB, 0, pw, true, LAB);
+    panel(PANELS[1], LAB + pw + 40, 0, pw, false, LAB);
+    H = h0;
+  } else {
+    const pw = W - LAB - 16;
+    const h0 = panel(PANELS[0], LAB, 0, pw, true, LAB);
+    const h1 = panel(PANELS[1], LAB, h0 + 24, pw, true, LAB);
+    H = h0 + 24 + h1;
+  }
+  svg.setAttribute('height', H);
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+}
+draw();
+const chartObserver = new ResizeObserver(draw);
+chartObserver.observe(fig);
+}
+</script>
+</body>
+</html>

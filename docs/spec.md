@@ -323,6 +323,8 @@ bar means beating the cues a model could use without labelled pairs.
 5. **Results page and methods note.** A static page in `site/` and a one-page
    methods note with limitations. The methods note cites the closest existing work
    listed in `docs/prior-art.md` and compares the T2 result with it.
+   - Done on 2026-12-17. `src/page.py` builds `site/index.html` from the results
+     files, and `docs/methods.md` is the methods note.
 
 ## 9. Known weaknesses
 

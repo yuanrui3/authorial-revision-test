@@ -11,7 +11,10 @@ survive in an early and a revised edition.
 - `CLAUDE.md` has the working rules for Claude Code.
 - `docs/first-prompt.md` has the prompt that starts milestone 1.
 
-Status: milestones 1 to 4 of 5 are done; the results page is next.
+Status: all five milestones are done.
+- The results page is `site/index.html`. It is one self-contained file: open it in a
+  browser.
+- The methods note is `docs/methods.md`.
 - The dataset has 260 pairs from four authors (Shelley, Coleridge, Whitman, James),
   drawn at random from 819 eligible aligned passages.
 - 27 pairs were checked by hand, and 156 against a second transcription on both
@@ -54,6 +57,7 @@ python3 -I src/run.py --model haiku-5.5 --estimate   # cost of a model run; send
 python3 -I src/run.py --model haiku-5.5 --batch      # submit, then rerun to collect
 python3 -I src/score.py        # scores and results/summary.md
 python3 -I src/reasons.py      # themes in the models' reasons, results/reasons.csv
+python3 -I src/page.py         # the results page, site/index.html
 .venv/bin/python -I -m pytest  # tests
 ```
 
@@ -79,7 +83,8 @@ Wikiquote pages are used only to decide which passages are famous, and the Frank
 Variorum, Wikisource's 1798 *Lyrical Ballads* and the Internet Archive's 1877 scan of
 *The American* only to check transcriptions; none of their text is in the dataset. Raw files are not stored in this repository.
 
-- `docs/milestone-1-report.md`, `docs/milestone-2-report.md` and
-  `docs/milestone-3-report.md` have what each milestone found.
+- `docs/milestone-1-report.md` to `docs/milestone-4-report.md` have what each
+  milestone found.
+- `docs/methods.md` is the methods note.
 - `docs/prior-art.md` compares this benchmark with the closest existing work.
 - `docs/decisions.md` logs the judgment calls.
